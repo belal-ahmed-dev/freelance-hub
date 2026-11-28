@@ -153,7 +153,7 @@
     <div class="stats">
       <div>مشاريع: <b id="stat-count">—</b></div>
       <div>آخر تحديث: <b id="stat-updated">—</b></div>
-      <div>المصادر: <b>مستقل · خمسات · Freelancer · PeoplePerHour</b></div>
+      <div>المصادر: <b id="stat-src">مستقل · خمسات · Freelancer · PeoplePerHour</b></div>
     </div>
   </div>
 </header>
@@ -243,6 +243,7 @@ function render(){
   const m = hash.match(/^#\/job\/(.+)$/);
   document.getElementById("stat-count").textContent = JOBS.length;
   document.getElementById("stat-updated").textContent = DATA_UPDATED_LABEL;
+  document.getElementById("stat-src").textContent = ["مستقل","خمسات","Freelancer","PeoplePerHour"].map(p=>p+" ("+JOBS.filter(j=>j.platform===p).length+")").join(" · ");
   const tb = document.querySelector(".toolbar"); if(tb) tb.style.display = m ? "none" : "";
   if(m){ renderDetail(decodeURIComponent(m[1])); return; }
   renderList();
