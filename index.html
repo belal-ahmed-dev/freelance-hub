@@ -241,6 +241,9 @@ function setStepDone(id,i,v){try{localStorage.setItem(stepKey(id,i), v?"1":"0")}
 function render(){
   const hash = location.hash || "";
   const m = hash.match(/^#\/job\/(.+)$/);
+  document.getElementById("stat-count").textContent = JOBS.length;
+  document.getElementById("stat-updated").textContent = DATA_UPDATED_LABEL;
+  const tb = document.querySelector(".toolbar"); if(tb) tb.style.display = m ? "none" : "";
   if(m){ renderDetail(decodeURIComponent(m[1])); return; }
   renderList();
 }
