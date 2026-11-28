@@ -136,11 +136,11 @@
 <header class="top">
   <div class="wrap">
     <div class="brand"><span class="dot"></span> مركز المشاريع</div>
-    <div class="sub">مشاريع من مستقل وخمسات، ومع كل مشروع: خطة تنفيذ، أسئلة قبل العرض، مسودة عرض، وأول نسخة شغل — كلها لمراجعتك.</div>
+    <div class="sub">مشاريع من مستقل وخمسات وFreelancer وPeoplePerHour — ومع كل مشروع: خطة تنفيذ، سعر مقترح، مسودة عرض، وأول نسخة شغل، كلها لمراجعتك قبل ما تبعت.</div>
     <div class="stats">
       <div>مشاريع: <b id="stat-count">—</b></div>
       <div>آخر تحديث: <b id="stat-updated">—</b></div>
-      <div>المصادر: <b>مستقل · خمسات</b></div>
+      <div>المصادر: <b>مستقل · خمسات · Freelancer · PeoplePerHour</b></div>
     </div>
   </div>
 </header>
@@ -331,13 +331,13 @@ function renderDetail(id){
     <p class="hint">قراءة صريحة للمشروع: مزايا ومنافسة ومخاطر تقنية أو تعاقدية.</p>
     <ul class="clean">${(j.fitWhy||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
     <div style="display:grid;gap:8px;margin-top:14px">
-      ${(j.risks||[]).map((r,i)=>`<div class="risk ${i===0?"":"bad"}" style="border-color:var(--warn)">${esc(r)}</div>`).join("")}
+      ${(j.risks||[]).map((r,i)=>`<div class="risk ${i===0?"":"bad"}" >${esc(r)}</div>`).join("")}
     </div>
   </section>
 
   <section class="block">
     <h2>قبل ما تعرض: اجمع المعلومات دي</h2>
-    <p class="hint">ابعت الأسئلة دي في أول رسالة. الرد عليها هو اللي بيخلي عرضك رقم حقيقي مش تخمين.</p>
+    <p class="hint">اختار أهم سؤال أو اتنين وضيفهم جوه نص العرض نفسه. في مستقل وFreelancer مش بتقدر تبعت رسالة للعميل قبل ما يرد على عرضك، والسؤال الذكي جوه العرض هو اللي بيميّزك عن العروض المنسوخة.</p>
     ${questions}
     <div class="copyrow">
       <button class="btn ghost small" onclick="copyText('${j.id}-questions')">انسخ الأسئلة كلها</button>
