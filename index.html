@@ -196,11 +196,26 @@ function fitClass(f){return f>=65?"hi":(f>=50?"mid":"lo");}
 function fitLabel(f){return f>=65?"مناسب":(f>=50?"متوسط":"صعب");}
 
 function tracked(id){ try{return JSON.parse(localStorage.getItem("tracked")||"{}")[id]}catch(e){return null} }
+const SB_URL="https://jkdpkmrparecalyarkso.supabase.co/rest/v1/job_status";
+const SB_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImprZHBrbXJwYXJlY2FseWFya3NvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NDg2MTUsImV4cCI6MjExMTQyNDYxNX0.y50hxmXcX3GbVcbHXKVuwsCWYGYr8PWPJ4WmaQl8RWA";
+const SB_H={apikey:SB_KEY,"Content-Type":"application/json"};
+function saveLocalTracked(t){try{localStorage.setItem("tracked",JSON.stringify(t))}catch(e){}}
 function toggleTracked(id){
   let t={}; try{t=JSON.parse(localStorage.getItem("tracked")||"{}")}catch(e){}
-  if(t[id]) delete t[id]; else t[id]={at:new Date().toISOString()};
-  localStorage.setItem("tracked", JSON.stringify(t));
+  const on=!t[id];
+  if(on) t[id]={at:new Date().toISOString()}; else delete t[id];
+  saveLocalTracked(t);
   render();
+  fetch(SB_URL,{method:"POST",headers:Object.assign({Prefer:"resolution=merge-duplicates"},SB_H),
+    body:JSON.stringify({job_id:id,status:on?"sent":"new",updated_at:new Date().toISOString()})}).catch(()=>{});
+}
+function syncTracked(){
+  fetch(SB_URL+"?select=job_id,status,updated_at",{headers:SB_H}).then(r=>r.json()).then(rows=>{
+    if(!Array.isArray(rows))return;
+    const t={};
+    rows.forEach(r=>{if(r.status&&r.status!=="new")t[r.job_id]={at:r.updated_at,status:r.status}});
+    saveLocalTracked(t); try{render()}catch(e){}
+  }).catch(()=>{});
 }
 function stepKey(id,i){return "step:"+id+":"+i}
 function isStepDone(id,i){try{return localStorage.getItem(stepKey(id,i))==="1"}catch(e){return false}}
@@ -407,6 +422,7 @@ function boot(data){
   render();
 }
 
+syncTracked();
 fetch("jobs.json", {cache:"no-store"})
   .then(r=>{ if(!r.ok) throw new Error("no data"); return r.json(); })
   .then(boot)
