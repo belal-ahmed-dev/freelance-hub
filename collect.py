@@ -23,6 +23,11 @@ SOURCES = [
     ("mostaql", "https://mostaql.com/projects/design"),
     ("mostaql", "https://mostaql.com/projects/ai-machine-learning"),
     ("khamsat", "https://khamsat.com/community/requests"),
+    ("freelancer", "https://www.freelancer.com/jobs/python/"),
+    ("freelancer", "https://www.freelancer.com/jobs/graphic-design/"),
+    ("freelancer", "https://www.freelancer.com/jobs/website-design/"),
+    ("pph", "https://www.peopleperhour.com/freelance-jobs/technology-programming"),
+    ("pph", "https://www.peopleperhour.com/freelance-jobs/design"),
 ]
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -157,6 +162,83 @@ def parse_khamsat(html):
     return out
 
 
+
+PRICE_RE = re.compile(r"\$\s?[\d,]+(?:\.\d+)?(?:\s?-\s?\$?\s?[\d,]+)?")
+
+def first_price(block):
+    m = PRICE_RE.search(text_of(block))
+    return m.group(0).replace(" ", "") if m else ""
+
+
+# ---------- Freelancer.com ----------
+
+def parse_freelancer(html):
+    out, seen = [], set()
+    parts = html.split('class="JobSearchCard-item-inner"')[1:]
+    for block in parts:
+        block = block[:6000]
+        a = re.search(r'href="(/projects/[^"]+)"[^>]*class="JobSearchCard-primary-heading-link"[^>]*>([\s\S]*?)</a>', block)
+        if not a:
+            a = re.search(r'class="JobSearchCard-primary-heading-link"[^>]*href="(/projects/[^"]+)"[^>]*>([\s\S]*?)</a>', block)
+        if not a:
+            continue
+        path, title = a.group(1), text_of(a.group(2))
+        if not title or path in seen:
+            continue
+        seen.add(path)
+        desc = re.search(r'class="JobSearchCard-primary-description"[^>]*>([\s\S]*?)</p>', block)
+        price = re.search(r'class="JobSearchCard-(?:primary|secondary)-price[^"]*"[^>]*>([\s\S]{0,200}?)</div>', block)
+        days = re.search(r'class="JobSearchCard-primary-heading-days"[^>]*>([\s\S]*?)</span>', block)
+        bids = re.search(r'(\d+)\s*(?:bids|Bids)', block)
+        out.append({
+            "platform": "Freelancer",
+            "id": "freelancer-" + path.strip("/").split("/")[-1],
+            "url": "https://www.freelancer.com" + path,
+            "title": title[:140],
+            "client_name": "",
+            "published_iso": "",
+            "age": text_of(days.group(1)) if days else "",
+            "bids": int(bids.group(1)) if bids else None,
+            "budgetText": text_of(price.group(1))[:60] if price and "$" in text_of(price.group(1)) else first_price(block),
+            "snippet": text_of(desc.group(1))[:400] if desc else "",
+        })
+    return out
+
+
+# ---------- PeoplePerHour ----------
+
+def parse_pph(html):
+    out, seen = [], set()
+    parts = html.split('class="list__item')[1:]
+    for block in parts:
+        block = block[:7000]
+        a = re.search(r'class="item__url[^"]*"[^>]*href="([^"]+)"[^>]*>([\s\S]*?)</a>', block)
+        if not a:
+            continue
+        url, title = a.group(1), text_of(a.group(2))
+        jid = re.search(r'-(\d{5,})$', url.rstrip("/"))
+        if not jid or jid.group(1) in seen:
+            continue
+        seen.add(jid.group(1))
+        desc = re.search(r'class="item__desc[^"]*"[^>]*>([\s\S]*?)</p>', block)
+        price = re.search(r'class="[^"]*card__price[^"]*"[^>]*>([\s\S]{0,120}?)</div>\s*</div>', block)
+        age = re.search(r'<span>([^<]{3,25}ago)</span>', block)
+        props = re.search(r'(\d+)\s*<!-- -->\s*<!-- -->proposals', block)
+        user = re.search(r'class="card__username[^"]*"[^>]*>([\s\S]*?)</span>', block)
+        out.append({
+            "platform": "PeoplePerHour",
+            "id": "pph-" + jid.group(1),
+            "url": url,
+            "title": title[:140],
+            "client_name": text_of(user.group(1)).strip(". ").strip("\u00a0 ") if user else "",
+            "published_iso": "",
+            "age": text_of(age.group(1)) if age else "",
+            "bids": int(props.group(1)) if props else None,
+            "budgetText": text_of(price.group(1))[:40] if price and "$" in text_of(price.group(1)) else first_price(block),
+            "snippet": text_of(desc.group(1))[:400] if desc else "",
+        })
+    return out
+
 # ---------- تجهيز الخطة ----------
 
 def classify(job):
@@ -279,7 +361,7 @@ def main():
         if a == "--limit" and i + 1 < len(sys.argv):
             limit = int(sys.argv[i + 1])
 
-    db = {"updated": "", "sources": ["مستقل", "خمسات"], "jobs": []}
+    db = {"updated": "", "sources": ["مستقل", "خمسات", "Freelancer", "PeoplePerHour"], "jobs": []}
     if os.path.exists(DATA):
         with open(DATA, encoding="utf-8") as f:
             db = json.load(f)
@@ -290,7 +372,14 @@ def main():
     for name, url in SOURCES:
         try:
             html = fetch(url)
-            items = parse_mostaql(html) if name == "mostaql" else parse_khamsat(html)
+            if name == "mostaql":
+                items = parse_mostaql(html)
+            elif name == "khamsat":
+                items = parse_khamsat(html)
+            elif name == "freelancer":
+                items = parse_freelancer(html)
+            else:
+                items = parse_pph(html)
             found.extend(items)
             print("  %-8s %-55s %d عنصر" % (name, url.split("//")[1], len(items)))
         except Exception as e:
@@ -310,8 +399,18 @@ def main():
             continue
         new.append(item)
 
-    # الأحدث الأول
+    # الأحدث الأول، مع توزيع بين المنصات عشان كل مصدر ياخد فرصته
     new.sort(key=lambda x: x.get("published_iso") or "", reverse=True)
+    by_plat, mixed = {}, []
+    for it in new:
+        by_plat.setdefault(it["platform"], []).append(it)
+    while any(by_plat.values()):
+        for p in list(by_plat):
+            if by_plat[p]:
+                mixed.append(by_plat[p].pop(0))
+            if not by_plat[p]:
+                del by_plat[p]
+    new = mixed
     added = 0
     for item in new:
         if added >= limit:
@@ -323,7 +422,7 @@ def main():
             "title": item["title"],
             "cat": "برمجة",
             "budget": item.get("budget"),
-            "budgetText": "غير معلن",
+            "budgetText": item.get("budgetText") or "غير معلن",
             "duration": "غير محدد",
             "bids": item.get("bids"),
             "age": item.get("age") or "",
@@ -332,6 +431,13 @@ def main():
             "client": {"name": item.get("client_name") or "غير معروف", "role": "", "since": "", "hire": "", "open": ""},
             "snippet": item.get("snippet", ""),
         }
+        if item["platform"] in ("Freelancer", "PeoplePerHour") and item.get("budgetText"):
+            bm = re.search(r"\$\s?([\d,]+(?:\.\d+)?)", item["budgetText"])
+            if bm:
+                try:
+                    job["budget"] = float(bm.group(1).replace(",", ""))
+                except ValueError:
+                    pass
         if item["platform"] == "مستقل" and item.get("url"):
             try:
                 d = parse_mostaql_detail(fetch(item["url"]))
