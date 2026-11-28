@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مركز المشاريع — خطط وعروض جاهزة للمراجعة</title>
+<meta name="description" content="مشاريع مستقل وخمسات المجمّعة، ومع كل مشروع خطة تنفيذ ومسودة عرض وأول نسخة شغل، جاهزة لمراجعتك قبل الإرسال.">
+<style>
+  :root{
+    --bg:#f4f6f8; --card:#ffffff; --ink:#111827; --muted:#5b6472;
+    --line:#e3e7ec; --accent:#0f766e; --accent-soft:#e6f4f1;
+    --warn:#b45309; --warn-soft:#fdf3e3; --bad:#b91c1c; --bad-soft:#fdeaea;
+    --good:#15803d; --good-soft:#e8f5ec;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
+    line-height:1.7; font-size:16px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+
+  header.top{background:#0b2b28;color:#e8f5f2;padding:26px 0 22px}
+  header.top .wrap{display:flex;flex-direction:column;gap:8px}
+  .brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:700;letter-spacing:.2px}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:#34d399;display:inline-block}
+  .sub{color:#a7c7c1;font-size:14px}
+  .stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:6px;font-size:13px;color:#cfe5e0}
+  .stats b{color:#fff;font-size:15px}
+
+  .notice{
+    margin:16px auto 0;background:#fff8e6;border:1px solid #f2e0b6;color:#6b4b0a;
+    padding:12px 14px;border-radius:12px;font-size:14px;
+  }
+
+  .toolbar{position:sticky;top:0;z-index:10;background:rgba(244,246,248,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:12px 0}
+  .toolbar .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  input[type=search], select{
+    font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);
+  }
+  input[type=search]{flex:1 1 240px;min-width:180px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font:inherit;font-size:14px;color:var(--muted)
+  }
+  .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+  main{padding:22px 0 60px}
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:820px){ .grid{grid-template-columns:1fr 1fr} }
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;
+    display:flex;flex-direction:column;gap:10px;transition:box-shadow .15s ease, transform .15s ease;
+  }
+  .card:hover{box-shadow:0 8px 22px rgba(15,23,42,.07);transform:translateY(-1px)}
+  .card .head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+  .card h3{margin:0;font-size:17px;line-height:1.5}
+  .badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+  .badge{font-size:12px;padding:3px 9px;border-radius:999px;background:#eef1f5;color:var(--muted)}
+  .badge.plat{background:var(--accent-soft);color:var(--accent)}
+  .fit{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
+  .fit.hi{background:var(--good-soft);color:var(--good)}
+  .fit.mid{background:var(--warn-soft);color:var(--warn)}
+  .fit.lo{background:var(--bad-soft);color:var(--bad)}
+  .card p.sum{margin:0;color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
+  .meta b{color:var(--ink);font-weight:600}
+  .btn{
+    display:inline-block;background:var(--accent);color:#fff;border:none;border-radius:10px;padding:10px 16px;
+    font:inherit;font-size:14px;cursor:pointer;text-align:center
+  }
+  .btn:hover{text-decoration:none;filter:brightness(1.05)}
+  .btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  .btn.small{padding:7px 12px;font-size:13px}
+  .card .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+
+  /* detail */
+  .back{display:inline-flex;align-items:center;gap:6px;font-size:14px;margin-bottom:14px}
+  .detail-head{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .detail-head h1{font-size:22px;margin:6px 0 10px;line-height:1.45}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+  @media(min-width:700px){ .facts{grid-template-columns:repeat(4,1fr)} }
+  .fact{background:#f8fafb;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .fact .k{font-size:12px;color:var(--muted)}
+  .fact .v{font-size:15px;font-weight:600}
+
+  section.block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:14px}
+  section.block h2{font-size:17px;margin:0 0 4px;display:flex;align-items:center;gap:8px}
+  section.block .hint{color:var(--muted);font-size:13px;margin:0 0 12px}
+  ul.clean{margin:0;padding-inline-start:20px}
+  ul.clean li{margin-bottom:8px}
+  ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+  ol.steps li{position:relative;padding-inline-start:38px;margin-bottom:12px}
+  ol.steps li::before{
+    counter-increment:s;content:counter(s);position:absolute;inset-inline-start:0;top:2px;
+    width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center
+  }
+  ol.steps .t{font-weight:600;display:block;margin-bottom:2px}
+  ol.steps .d{color:var(--muted);font-size:14px}
+
+  .check{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line)}
+  .check:last-child{border-bottom:none}
+  .check input{margin-top:6px;width:17px;height:17px;accent-color:var(--accent);flex:none}
+  .check label{font-size:14.5px;cursor:pointer}
+  .check input:checked + label{color:var(--muted);text-decoration:line-through}
+
+  .proposal{
+    white-space:pre-wrap;background:#f8fafb;border:1px solid var(--line);border-radius:12px;
+    padding:16px;font-size:14.5px;line-height:1.9;max-height:520px;overflow:auto
+  }
+  .copyrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+  .copied{color:var(--good);font-size:13px}
+
+  .price-box{display:grid;gap:10px}
+  .price-box .line{background:#f8fafb;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14.5px}
+  .price-box .line b{display:block;font-size:12px;color:var(--muted);font-weight:600;margin-bottom:2px}
+
+  .risk{border-inline-start:4px solid var(--warn);background:var(--warn-soft);padding:10px 14px;border-radius:8px;font-size:14px}
+  .risk.bad{border-color:var(--bad);background:var(--bad-soft)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13px}
+  footer .wrap{display:grid;gap:8px}
+
+  .empty{background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:30px;text-align:center;color:var(--muted)}
+  .tracked{background:var(--good-soft);color:var(--good);border:1px solid #c9e6d3}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span> مركز المشاريع</div>
+    <div class="sub">مشاريع من مستقل وخمسات، ومع كل مشروع: خطة تنفيذ، أسئلة قبل العرض، مسودة عرض، وأول نسخة شغل — كلها لمراجعتك.</div>
+    <div class="stats">
+      <div>مشاريع: <b id="stat-count">—</b></div>
+      <div>آخر تحديث: <b id="stat-updated">—</b></div>
+      <div>المصادر: <b>مستقل · خمسات</b></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="notice">
+    مفيش أي عرض بيتقدّم لوحده. الموقع بيجمع ويجهّز، وأنت اللي تراجع وتبعت من حسابك على المنصة. الدفع دايمًا جوه المنصة.
+  </div>
+</div>
+
+<div class="toolbar">
+  <div class="wrap row">
+    <input type="search" id="q" placeholder="ابحث بالكلمة المفتاحية… (مثال: متجر، تصميم، PDF)">
+    <div class="chips" id="chips">
+      <button class="chip on" data-cat="الكل">الكل</button>
+      <button class="chip" data-cat="برمجة">برمجة</button>
+      <button class="chip" data-cat="تصميم وصور">تصميم وصور</button>
+    </div>
+    <select id="sort">
+      <option value="fit">الأفضل مطابقة</option>
+      <option value="new">الأحدث</option>
+      <option value="fewbids">أقل منافسة</option>
+      <option value="budget">أعلى ميزانية</option>
+    </select>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="view"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>إزاي الموقع بيتحدّث:</b> ملف <code>jobs.json</code> هو مصدر البيانات. سكربت <code>collect.py</code> بيجمع المشاريع الجديدة من صفحات مستقل وخمسات ويجهّز الخطة تلقائيًا، وGitHub Actions بيشغّله كل ٣ ساعات.</div>
+    <div><b>حدود النسخة التلقائية:</b> الخطط اللي بيولّدها السكربت عامة (قالب). الخطط المكتوبة بالتفصيل هنا اتكتبت مراجعة على الطلب نفسه.</div>
+    <div>الأسعار والعروض والمهل بتتغيّر — راجع صفحة المشروع الأصلية قبل أي قرار.</div>
+  </div>
+</footer>
+
+<script>
+const PLATFORM_LABEL = {mostaql:"مستقل", khamsat:"خمسات"};
+let JOBS = [];
+let state = {cat:"الكل", q:"", sort:"fit"};
+
+function norm(s){
+  return (s||"")
+    .replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+    .replace(/[أإآا]/g,"ا").replace(/[ىي]/g,"ي").replace(/ة/g,"ه")
+    .toLowerCase().trim();
+}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function fitClass(f){return f>=65?"hi":(f>=50?"mid":"lo");}
+function fitLabel(f){return f>=65?"مناسب":(f>=50?"متوسط":"صعب");}
+
+function tracked(id){ try{return JSON.parse(localStorage.getItem("tracked")||"{}")[id]}catch(e){return null} }
+function toggleTracked(id){
+  let t={}; try{t=JSON.parse(localStorage.getItem("tracked")||"{}")}catch(e){}
+  if(t[id]) delete t[id]; else t[id]={at:new Date().toISOString()};
+  localStorage.setItem("tracked", JSON.stringify(t));
+  render();
+}
+function stepKey(id,i){return "step:"+id+":"+i}
+function isStepDone(id,i){try{return localStorage.getItem(stepKey(id,i))==="1"}catch(e){return false}}
+function setStepDone(id,i,v){try{localStorage.setItem(stepKey(id,i), v?"1":"0")}catch(e){}}
+
+function render(){
+  const hash = location.hash || "";
+  const m = hash.match(/^#\/job\/(.+)$/);
+  if(m){ renderDetail(decodeURIComponent(m[1])); return; }
+  renderList();
+}
+
+function renderList(){
+  let list = JOBS.slice();
+  if(state.cat!=="الكل") list = list.filter(j=>j.cat===state.cat);
+  const q = norm(state.q);
+  if(q) list = list.filter(j=> norm(j.title+" "+j.summary+" "+(j.fitWhy||[]).join(" ")+" "+j.cat).includes(q));
+  const sorters = {
+    fit:(a,b)=>b.fit-a.fit,
+    new:(a,b)=>String(b.published).localeCompare(String(a.published)) || b.bids-a.bids,
+    fewbids:(a,b)=>(a.bids==null?999:a.bids)-(b.bids==null?999:b.bids),
+    budget:(a,b)=>(b.budget||0)-(a.budget||0)
+  };
+  list.sort(sorters[state.sort]||sorters.fit);
+
+  document.getElementById("stat-count").textContent = JOBS.length;
+  document.getElementById("stat-updated").textContent = DATA_UPDATED_LABEL;
+
+  const v = document.getElementById("view");
+  if(!list.length){
+    v.innerHTML = '<div class="empty">مفيش مشاريع مطابقة للفلتر ده. جرّب كلمة تانية أو اختار «الكل».</div>';
+    return;
+  }
+  v.innerHTML = '<div class="grid">' + list.map(j=>{
+    const tr = tracked(j.id);
+    return `
+    <article class="card">
+      <div class="head">
+        <div>
+          <h3>${esc(j.title)}</h3>
+          <div class="badges">
+            <span class="badge plat">${esc(j.platform)}</span>
+            <span class="badge">${esc(j.cat)}</span>
+            <span class="badge">${esc(j.age)}</span>
+            ${tr?'<span class="badge tracked">تم التقديم</span>':''}
+          </div>
+        </div>
+        <span class="fit ${fitClass(j.fit)}">${fitLabel(j.fit)} · ${j.fit}</span>
+      </div>
+      <p class="sum">${esc(j.summary)}</p>
+      <div class="meta">
+        <div>الميزانية: <b>${esc(j.budgetText)}</b></div>
+        <div>المدة: <b>${esc(j.duration)}</b></div>
+        <div>العروض: <b>${j.bids==null?"—":j.bids}</b></div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#/job/${encodeURIComponent(j.id)}">افتح الخطة والعرض</a>
+        <a class="btn ghost small" href="${esc(j.url)}" target="_blank" rel="noopener">صفحة المشروع ↗</a>
+      </div>
+    </article>`;
+  }).join("") + "</div>";
+  window.scrollTo({top:0,behavior:"instant"});
+}
+
+function renderDetail(id){
+  const j = JOBS.find(x=>x.id===id);
+  const v = document.getElementById("view");
+  if(!j){ v.innerHTML = '<div class="empty">المشروع مش موجود. <a href="#">ارجع للقائمة</a></div>'; return; }
+  const tr = tracked(j.id);
+  const questions = (j.questions||[]).map((q,i)=>`
+    <div class="check">
+      <input type="checkbox" id="q${i}" ${isStepDone(j.id,"q"+i)?"checked":""} onchange="setStepDone('${j.id}','q${i}',this.checked)">
+      <label for="q${i}">${esc(q)}</label>
+    </div>`).join("");
+  const plan = (j.plan||[]).map((p,i)=>`<li><span class="t">${esc(p.t)}</span><span class="d">${esc(p.d)}</span></li>`).join("");
+  const next = (j.next||[]).map((n,i)=>`
+    <div class="check">
+      <input type="checkbox" id="n${i}" ${isStepDone(j.id,"n"+i)?"checked":""} onchange="setStepDone('${j.id}','n'+${i},this.checked)">
+      <label for="n${i}">${esc(n)}</label>
+    </div>`).join("");
+
+  v.innerHTML = `
+  <a class="back" href="#">→ رجوع لكل المشاريع</a>
+
+  <div class="detail-head">
+    <div class="badges">
+      <span class="badge plat">${esc(j.platform)}</span>
+      <span class="badge">${esc(j.cat)}</span>
+      <span class="badge">${esc(j.type)}</span>
+      <span class="fit ${fitClass(j.fit)}">${fitLabel(j.fit)} · ${j.fit}</span>
+      ${tr?'<span class="badge tracked">تم التقديم</span>':''}
+    </div>
+    <h1>${esc(j.title)}</h1>
+    <div class="facts">
+      <div class="fact"><div class="k">الميزانية</div><div class="v">${esc(j.budgetText)}</div></div>
+      <div class="fact"><div class="k">مدة التنفيذ</div><div class="v">${esc(j.duration)}</div></div>
+      <div class="fact"><div class="k">عدد العروض</div><div class="v">${j.bids==null?"—":j.bids}</div></div>
+      <div class="fact"><div class="k">تاريخ النشر</div><div class="v">${esc(j.age)}</div></div>
+    </div>
+    <div class="actions" style="margin-top:14px">
+      <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">افتح المشروع على ${esc(j.platform)} ↗</a>
+      <button class="btn ghost" onclick="toggleTracked('${j.id}')">${tr?"إلغاء علامة التقديم":"علّم كـ «تم التقديم»"}</button>
+    </div>
+  </div>
+
+  <section class="block">
+    <h2>الطلب في ٣٠ ثانية</h2>
+    <p style="margin:0">${esc(j.summary)}</p>
+  </section>
+
+  <section class="block">
+    <h2>ليه مناسب ليك — وفين الخطر</h2>
+    <p class="hint">قراءة صريحة للمشروع: مزايا ومنافسة ومخاطر تقنية أو تعاقدية.</p>
+    <ul class="clean">${(j.fitWhy||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+    <div style="display:grid;gap:8px;margin-top:14px">
+      ${(j.risks||[]).map((r,i)=>`<div class="risk ${i===0?"":"bad"}" style="border-color:var(--warn)">${esc(r)}</div>`).join("")}
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>قبل ما تعرض: اجمع المعلومات دي</h2>
+    <p class="hint">ابعت الأسئلة دي في أول رسالة. الرد عليها هو اللي بيخلي عرضك رقم حقيقي مش تخمين.</p>
+    ${questions}
+    <div class="copyrow">
+      <button class="btn ghost small" onclick="copyText('${j.id}-questions')">انسخ الأسئلة كلها</button>
+      <span class="copied" id="copy-${j.id}-questions"></span>
+    </div>
+    <textarea id="txt-${j.id}-questions" style="display:none">${esc((j.questions||[]).map((q,i)=>`${i+1}. ${q}`).join("\n"))}</textarea>
+  </section>
+
+  <section class="block">
+    <h2>خطة التنفيذ</h2>
+    <p class="hint">مراحل مرتبة بالوقت من لحظة الاتفاق لحد التسليم.</p>
+    <ol class="steps">${plan}</ol>
+  </section>
+
+  <section class="block">
+    <h2>مسودة العرض</h2>
+    <p class="hint">نص جاهز تبعت بيه. عدّل أسلوبك وأضف اسمك قبل الإرسال — العرض بيتبعت من حسابك انت.</p>
+    <div class="proposal">${esc(j.proposal)}</div>
+    <div class="copyrow">
+      <button class="btn small" onclick="copyText('${j.id}-proposal')">انسخ العرض</button>
+      <span class="copied" id="copy-${j.id}-proposal"></span>
+    </div>
+    <textarea id="txt-${j.id}-proposal" style="display:none">${esc(j.proposal)}</textarea>
+  </section>
+
+  <section class="block">
+    <h2>أول نسخة شغل — ابدأ من هنا</h2>
+    <p class="hint">لو العميل وافق، دي أول حاجة تبنيها عشان تسلّم بسرعة وتوريه قيمة بدري.</p>
+    <ul class="clean">${(j.starter||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+  </section>
+
+  <section class="block">
+    <h2>السعر والوقت</h2>
+    <div class="price-box">
+      <div class="line"><b>السعر المقترح</b>${esc(j.price.suggest)}</div>
+      <div class="line"><b>ليه</b>${esc(j.price.why)}</div>
+      <div class="line"><b>أقل حد</b>${esc(j.price.floor)}</div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>شروط ومخاطر لازم تتفق عليها</h2>
+    <ul class="clean">${(j.terms||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+  </section>
+
+  <section class="block">
+    <h2>خطواتك دلوقتي</h2>
+    <p class="hint">بالترتيب. آخر خطوة (إرسال العرض) بتعملها انت من حسابك على المنصة.</p>
+    ${next}
+  </section>
+  `;
+  window.scrollTo({top:0,behavior:"instant"});
+}
+
+function copyText(key){
+  const el = document.getElementById("txt-"+key);
+  const out = document.getElementById("copy-"+key);
+  if(!el) return;
+  const text = el.value;
+  const done = ()=>{ if(out){ out.textContent="اتنسخ ✓"; setTimeout(()=>out.textContent="",2200); } };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done).catch(()=>{ el.style.display="block"; el.select(); document.execCommand("copy"); done(); el.style.display="none"; });
+  } else {
+    el.style.display="block"; el.select(); document.execCommand("copy"); done(); el.style.display="none";
+  }
+}
+
+let DATA_UPDATED_LABEL = "—";
+
+function boot(data){
+  JOBS = (data.jobs||[]).slice();
+  const u = data.updated ? new Date(data.updated) : null;
+  DATA_UPDATED_LABEL = u && !isNaN(u) ? u.toLocaleString("ar-EG",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}) : "—";
+  document.getElementById("q").addEventListener("input", e=>{state.q=e.target.value; renderList();});
+  document.getElementById("sort").addEventListener("change", e=>{state.sort=e.target.value; renderList();});
+  document.getElementById("chips").addEventListener("click", e=>{
+    const b = e.target.closest(".chip"); if(!b) return;
+    [...document.querySelectorAll(".chip")].forEach(c=>c.classList.remove("on"));
+    b.classList.add("on"); state.cat = b.dataset.cat; renderList();
+  });
+  window.addEventListener("hashchange", render);
+  render();
+}
+
+fetch("jobs.json", {cache:"no-store"})
+  .then(r=>{ if(!r.ok) throw new Error("no data"); return r.json(); })
+  .then(boot)
+  .catch(()=>{
+    document.getElementById("view").innerHTML =
+      '<div class="empty">مش قادر أحمّل ملف البيانات <code>jobs.json</code>. لو بتفتح الملف من جهازك، افتحه من رابط الموقع على GitHub Pages.</div>';
+  });
+</script>
+</body>
+</html>
