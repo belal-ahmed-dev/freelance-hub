@@ -114,6 +114,19 @@
     white-space:pre-wrap;background:#f8fafb;border:1px solid var(--line);border-radius:12px;
     padding:16px;font-size:14.5px;line-height:1.9;max-height:520px;overflow:auto
   }
+  textarea.proposal{
+    display:block;width:100%;min-height:260px;max-height:none;resize:vertical;
+    font-family:inherit;font-size:14.5px;line-height:1.9;color:var(--ink);
+    box-sizing:border-box
+  }
+  .decision{background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--accent);
+    border-radius:12px;padding:14px 16px;display:grid;gap:10px}
+  .decision .rec{font-weight:700;font-size:16px;margin:0}
+  .decision .row{font-size:14px;margin:0}
+  .decision .row b{display:block;font-size:12px;color:var(--muted);font-weight:600;margin-bottom:1px}
+  .sticky-bar{position:sticky;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);
+    padding:10px 12px;display:flex;gap:8px;margin:18px -12px 0;box-shadow:0 -4px 16px rgba(15,23,42,.08)}
+  .sticky-bar .btn{flex:1;padding:12px 6px;text-align:center;font-size:14px}
   .copyrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
   .copied{color:var(--good);font-size:13px}
 
@@ -217,6 +230,10 @@ function syncTracked(){
     saveLocalTracked(t); try{render()}catch(e){}
   }).catch(()=>{});
 }
+function autoGrow(el){ el.style.height="auto"; el.style.height=Math.max(260, el.scrollHeight)+"px"; }
+function saveProposal(id,v){ try{ localStorage.setItem("prop:"+id, v) }catch(e){} }
+function savedProposal(id){ try{ return localStorage.getItem("prop:"+id) }catch(e){ return null } }
+function resetProposal(id){ try{ localStorage.removeItem("prop:"+id) }catch(e){} render(); }
 function stepKey(id,i){return "step:"+id+":"+i}
 function isStepDone(id,i){try{return localStorage.getItem(stepKey(id,i))==="1"}catch(e){return false}}
 function setStepDone(id,i,v){try{localStorage.setItem(stepKey(id,i), v?"1":"0")}catch(e){}}
@@ -290,6 +307,11 @@ function renderDetail(id){
       <input type="checkbox" id="q${i}" ${isStepDone(j.id,"q"+i)?"checked":""} onchange="setStepDone('${j.id}','q${i}',this.checked)">
       <label for="q${i}">${esc(q)}</label>
     </div>`).join("");
+  const fitTxt = j.fit>=65 ? "مناسب للتقديم" : (j.fit>=50 ? "مناسب بحذر — اقرأ المخاطر الأول" : "صعب — قدّم بس لو عندك شغل قريب منه");
+  const compTxt = j.bids==null ? "مش معروف" : (j.bids<=25 ? "منافسة قليلة ("+j.bids+" عرض)" : (j.bids<=60 ? "منافسة متوسطة ("+j.bids+" عرض)" : "منافسة عالية ("+j.bids+" عرض)"));
+  const whyFirst = (j.fitWhy||[])[0] || "";
+  const riskFirst = (j.risks||[])[0] || "";
+  const propText = savedProposal(j.id) || j.proposal || "";
   const plan = (j.plan||[]).map((p,i)=>`<li><span class="t">${esc(p.t)}</span><span class="d">${esc(p.d)}</span></li>`).join("");
   const next = (j.next||[]).map((n,i)=>`
     <div class="check">
@@ -315,11 +337,19 @@ function renderDetail(id){
       <div class="fact"><div class="k">عدد العروض</div><div class="v">${j.bids==null?"—":j.bids}</div></div>
       <div class="fact"><div class="k">تاريخ النشر</div><div class="v">${esc(j.age)}</div></div>
     </div>
+    <p class="hint" style="margin:10px 0 0">الملاءمة ${j.fit} من 100 — بتقيس قرب المشروع من مهاراتك (برمجة أو تصميم)، وميزانيته، وعدد العروض المنافسة. كل ما الرقم أعلى، أولى إنك تبعت.</p>
     <div class="actions" style="margin-top:14px">
       <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">افتح المشروع على ${esc(j.platform)} ↗</a>
       <button class="btn ghost" onclick="toggleTracked('${j.id}')">${tr?"إلغاء علامة التقديم":"علّم كـ «تم التقديم»"}</button>
     </div>
   </div>
+
+  <section class="block decision">
+    <p class="rec">قرار سريع: ${esc(fitTxt)}</p>
+    <p class="row"><b>ليه</b>${esc(whyFirst)}</p>
+    <p class="row"><b>خلي بالك</b>${esc(riskFirst || "مفيش مخاطر واضحة من البيانات المتاحة — اقرأ صفحة المشروع.")}</p>
+    <p class="row"><b>المنافسة</b>${esc(compTxt)}</p>
+  </section>
 
   <section class="block">
     <h2>الطلب في ٣٠ ثانية</h2>
@@ -355,12 +385,12 @@ function renderDetail(id){
   <section class="block">
     <h2>مسودة العرض</h2>
     <p class="hint">نص جاهز تبعت بيه. عدّل أسلوبك وأضف اسمك قبل الإرسال — العرض بيتبعت من حسابك انت.</p>
-    <div class="proposal">${esc(j.proposal)}</div>
+    <textarea class="proposal" id="txt-${j.id}-proposal" oninput="autoGrow(this);saveProposal('${j.id}',this.value)">${esc(propText)}</textarea>
     <div class="copyrow">
-      <button class="btn small" onclick="copyText('${j.id}-proposal')">انسخ العرض</button>
+      <button class="btn small" onclick="copyText('${j.id}-proposal')">انسخ العرض المعدّل</button>
+      <button class="btn ghost small" onclick="resetProposal('${j.id}')">رجّع المسودة الأصلية</button>
       <span class="copied" id="copy-${j.id}-proposal"></span>
     </div>
-    <textarea id="txt-${j.id}-proposal" style="display:none">${esc(j.proposal)}</textarea>
   </section>
 
   <section class="block">
@@ -398,6 +428,12 @@ function renderDetail(id){
     <p class="hint">بالترتيب. آخر خطوة (إرسال العرض) بتعملها انت من حسابك على المنصة.</p>
     ${next}
   </section>
+
+  <div class="sticky-bar">
+    <button class="btn" onclick="copyText('${j.id}-proposal')">انسخ العرض</button>
+    <a class="btn ghost" href="${esc(j.url)}" target="_blank" rel="noopener">افتح المشروع ↗</a>
+    <button class="btn ghost" onclick="toggleTracked('${j.id}')">${tr?"إلغاء التقديم":"تم التقديم"}</button>
+  </div>
   `;
   window.scrollTo({top:0,behavior:"instant"});
 }
