@@ -359,6 +359,9 @@ def main():
     if dry:
         print(json.dumps(db["jobs"][:2], ensure_ascii=False, indent=2)[:1500])
         return
+    if added == 0:
+        print("مفيش مشاريع جديدة — مفيش كتابة")
+        return
     with open(DATA, "w", encoding="utf-8") as f:
         json.dump(db, f, ensure_ascii=False, indent=2)
     print("كتب", DATA)
