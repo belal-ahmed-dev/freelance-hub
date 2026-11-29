@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:02:31+00:00",
+  "updated": "2026-11-29T03:56:36+00:00",
   "sources": [
     "مستقل",
     "خمسات"
@@ -227,6 +227,85 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: تحويل من pdf الي word.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "غير معلن",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-telegram-support-chatbot-40838783",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/telegram-support-chatbot-40838783",
+      "title": "Telegram AI Support Chatbot",
+      "cat": "برمجة",
+      "budget": 414.0,
+      "budgetText": "$414",
+      "duration": "غير محدد",
+      "bids": 248,
+      "age": "5 days left",
+      "published": "2026-11-29",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I need an AI-driven Telegram bot that becomes the first point of contact for my customers. The bot must: &bull; Answer common product and service questions in natural language, pulling live information from my existing online system through its REST API. &bull; Guide users through placing an order or booking a service, confirming details in real time. &bull; Collect key customer details (name, pho",
+      "fit": 53,
+      "summary": "I need an AI-driven Telegram bot that becomes the first point of contact for my customers. The bot must: &bull; Answer common product and service questions in natural language, pulling live information from my existing online system through its REST API. &bull; Guide users through placing an order or booking a service, confirming details in real time. &bull; Collect key customer details (name, pho",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Telegram AI Support Chatbot.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $414، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$414",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -480,6 +559,85 @@
       "auto": true
     },
     {
+      "id": "freelancer-customer-support-automation-build",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/customer-support-automation-build",
+      "title": "AI Customer Support Automation Build and graphic designer",
+      "cat": "برمجة",
+      "budget": 239.0,
+      "budgetText": "$239",
+      "duration": "غير محدد",
+      "bids": 96,
+      "age": "5 days left",
+      "published": "2026-11-29",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I want to replace our manual inbox triage with an AI-driven workflow that instantly handles customer messages on three fronts&mdash;our website chat widget, WhatsApp, and Facebook/Instagram DMs. Key objectives &bull; Answer common questions instantly in natural language, 24/7. &bull; Collect each visitor&rsquo;s name, email or phone, and any order details, then pass that information to my team in ",
+      "fit": 47,
+      "summary": "I want to replace our manual inbox triage with an AI-driven workflow that instantly handles customer messages on three fronts&mdash;our website chat widget, WhatsApp, and Facebook/Instagram DMs. Key objectives &bull; Answer common questions instantly in natural language, 24/7. &bull; Collect each visitor&rsquo;s name, email or phone, and any order details, then pass that information to my team in",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: AI Customer Support Automation Build and graphic designer.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $239، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$239",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "freelancer-telegram-faq-support-bot",
       "platform": "Freelancer",
       "url": "https://www.freelancer.com/projects/ai-chatbot/telegram-faq-support-bot",
@@ -543,6 +701,164 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: AI Telegram FAQ Support Bot.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $218، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$218",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-telegram-support-chatbot-build",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/telegram-support-chatbot-build",
+      "title": "AI Telegram Support Chatbot Build",
+      "cat": "برمجة",
+      "budget": 10.0,
+      "budgetText": "$10",
+      "duration": "غير محدد",
+      "bids": 90,
+      "age": "5 days left",
+      "published": "2026-11-29",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I need a Telegram-based customer support assistant that can answer routine questions, look up order or account details when a user provides an order number, and smoothly escalate anything beyond its scope to a human agent. All of the reference material it draws from will live in internal PDFs and Word documents; there is no public help-centre site, so I&rsquo;ll provide those files during developm",
+      "fit": 43,
+      "summary": "I need a Telegram-based customer support assistant that can answer routine questions, look up order or account details when a user provides an order number, and smoothly escalate anything beyond its scope to a human agent. All of the reference material it draws from will live in internal PDFs and Word documents; there is no public help-centre site, so I&rsquo;ll provide those files during developm",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: AI Telegram Support Chatbot Build.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $10، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$10",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-accelerated-python-dev-web-scraping",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/python/accelerated-python-dev-web-scraping",
+      "title": "AI-Accelerated Python Dev: Web Scraping, Automation & Web Apps",
+      "cat": "برمجة",
+      "budget": 74.0,
+      "budgetText": "$74",
+      "duration": "غير محدد",
+      "bids": 108,
+      "age": "6 days left",
+      "published": "2026-11-29",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "Looking for a fast, hands-on Python developer for a long-term collaboration covering web scraping, browser automation, backend scripting, and full-stack web app development. You must actively build with modern AI coding tools (Claude / Claude Code, OpenAI Codex, Groq/Grok) as part of your daily workflow. I want a developer who uses AI to multiply shipping speed while still owning architecture, deb",
+      "fit": 40,
+      "summary": "Looking for a fast, hands-on Python developer for a long-term collaboration covering web scraping, browser automation, backend scripting, and full-stack web app development. You must actively build with modern AI coding tools (Claude / Claude Code, OpenAI Codex, Groq/Grok) as part of your daily workflow. I want a developer who uses AI to multiply shipping speed while still owning architecture, deb",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: AI-Accelerated Python Dev: Web Scraping, Automation & Web Apps.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $74، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$74",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -4599,9 +4915,9 @@
     }
   ],
   "last_run": {
-    "found": 139,
+    "found": 138,
     "added": 4,
-    "skipped": 4,
+    "skipped": 3,
     "errors": []
   }
 }
