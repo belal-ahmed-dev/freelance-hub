@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:10:01+00:00",
+  "updated": "2026-11-30T04:08:29+00:00",
   "sources": [
     "مستقل",
     "خمسات"
@@ -401,6 +401,164 @@
       "auto": true
     },
     {
+      "id": "freelancer-agentic-amazon-style-shopping-app",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/api-developmet/agentic-amazon-style-shopping-app",
+      "title": "Agentic Amazon-Style Shopping App",
+      "cat": "برمجة",
+      "budget": 9.0,
+      "budgetText": "$9",
+      "duration": "غير محدد",
+      "bids": 26,
+      "age": "6 days left",
+      "published": "2026-11-30",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "The goal is to craft the first release of an Amazon-like marketplace using modern agentic coding practices. For this opening milestone I need the Customer shopping app with product search and checkout fully working. Scope of this build &bull; Handle all three catalog types&mdash;physical products that need shipping, digital products, and service bookings&mdash;in a single unified storefront. &bull",
+      "fit": 50,
+      "summary": "The goal is to craft the first release of an Amazon-like marketplace using modern agentic coding practices. For this opening milestone I need the Customer shopping app with product search and checkout fully working. Scope of this build &bull; Handle all three catalog types&mdash;physical products that need shipping, digital products, and service bookings&mdash;in a single unified storefront. &bull",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Agentic Amazon-Style Shopping App.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $9، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$9",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-powered-social-content-drafts",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/ai-content-creation/powered-social-content-drafts",
+      "title": "AI-Powered Social Content Drafts",
+      "cat": "برمجة",
+      "budget": 258.0,
+      "budgetText": "$258",
+      "duration": "غير محدد",
+      "bids": 191,
+      "age": "6 days left",
+      "published": "2026-11-30",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I need a small, dependable AI agent that can pump out ready-to-tweak post drafts for my personal brand. The tool should take a simple prompt or bullet list from me and turn it into three polished variations per idea for LinkedIn, Instagram, and X (Twitter). Primary focus &bull; Tone must sound like me&mdash;conversational yet authoritative. &bull; Content mix: educational how-to tips, behind-the-s",
+      "fit": 48,
+      "summary": "I need a small, dependable AI agent that can pump out ready-to-tweak post drafts for my personal brand. The tool should take a simple prompt or bullet list from me and turn it into three polished variations per idea for LinkedIn, Instagram, and X (Twitter). Primary focus &bull; Tone must sound like me&mdash;conversational yet authoritative. &bull; Content mix: educational how-to tips, behind-the-s",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: AI-Powered Social Content Drafts.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $258، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$258",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "freelancer-compliant-bulk-contact-finder",
       "platform": "Freelancer",
       "url": "https://www.freelancer.com/projects/api-integration/compliant-bulk-contact-finder",
@@ -480,6 +638,85 @@
       "auto": true
     },
     {
+      "id": "freelancer-business-website-build-full-stack",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/laravel/business-website-build-full-stack",
+      "title": "Business Website Build &ndash; Full Stack",
+      "cat": "برمجة",
+      "budget": 74.0,
+      "budgetText": "$74",
+      "duration": "غير محدد",
+      "bids": 137,
+      "age": "6 days left",
+      "published": "2026-11-30",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "Job Overview We are looking for an experienced and skilled Full Stack Web Developer to join our team for ongoing website development, customization, and web application projects. The ideal candidate should have strong knowledge of frontend and backend technologies, experience working with multiple frameworks, and the ability to develop high-quality, scalable, and secure web solutions. Required Ski",
+      "fit": 40,
+      "summary": "Job Overview We are looking for an experienced and skilled Full Stack Web Developer to join our team for ongoing website development, customization, and web application projects. The ideal candidate should have strong knowledge of frontend and backend technologies, experience working with multiple frameworks, and the ability to develop high-quality, scalable, and secure web solutions. Required Ski",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Business Website Build &ndash; Full Stack.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $74، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$74",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "pph-4532573",
       "platform": "PeoplePerHour",
       "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-redesign-and-development-for-an-independent-coffee-s-4532573",
@@ -543,6 +780,85 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: Website Redesign and Development for an Independent Coffee Shop.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $1.1، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$1.1",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-automation-for-property-cloud",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/ai-automation/automation-for-property-cloud",
+      "title": "AI Automation for Property & Cloud",
+      "cat": "برمجة",
+      "budget": 18.0,
+      "budgetText": "$18",
+      "duration": "غير محدد",
+      "bids": 104,
+      "age": "6 days left",
+      "published": "2026-11-30",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I&rsquo;m building a remote-first, part-time role focused on bringing real, day-to-day automation to both sides of my business: residential property management and the cloud services that keep our internal apps running. On the property side, the immediate win is a system that can step in as the first line of tenant support. I need it to recognise and answer the recurring questions we receive about",
+      "fit": 38,
+      "summary": "I&rsquo;m building a remote-first, part-time role focused on bringing real, day-to-day automation to both sides of my business: residential property management and the cloud services that keep our internal apps running. On the property side, the immediate win is a system that can step in as the first line of tenant support. I need it to recognise and answer the recurring questions we receive about",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: AI Automation for Property & Cloud.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $18، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$18",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -4208,7 +4524,7 @@
     }
   ],
   "last_run": {
-    "found": 139,
+    "found": 138,
     "added": 4,
     "skipped": 2,
     "errors": []
