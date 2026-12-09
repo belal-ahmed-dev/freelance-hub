@@ -1,10 +1,326 @@
 {
-  "updated": "2026-12-08T21:56:07+00:00",
+  "updated": "2026-12-09T01:17:21+00:00",
   "sources": [
     "مستقل",
     "خمسات"
   ],
   "jobs": [
+    {
+      "id": "freelancer-car-wrapping-materials-website",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/graphic-design/car-wrapping-materials-website",
+      "title": "Car Wrapping Materials Website",
+      "cat": "برمجة",
+      "budget": 526.0,
+      "budgetText": "$526 - $1053",
+      "duration": "غير محدد",
+      "bids": 70,
+      "age": "23 hours left",
+      "published": "2026-12-09",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I&#039;m looking for a website to promote my brand and dealer locations for car wrapping materials in the Philippines. The site should be visually appealing and easy to navigate, showcasing our product categories and available colours. Key Requirements: - Dealer Information: Each dealer&#039;s section should include their address, map, and contact details. - Product Display: The main focus of the ",
+      "fit": 53,
+      "summary": "I&#039;m looking for a website to promote my brand and dealer locations for car wrapping materials in the Philippines. The site should be visually appealing and easy to navigate, showcasing our product categories and available colours. Key Requirements: - Dealer Information: Each dealer&#039;s section should include their address, map, and contact details. - Product Display: The main focus of the",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Car Wrapping Materials Website.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $526 - $1053، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$526 - $1053",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-retro-motorcycle-club-shirt-design",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/adobe-illustrator/retro-motorcycle-club-shirt-design",
+      "title": "Retro Motorcycle Club Shirt Design",
+      "cat": "برمجة",
+      "budget": 89.0,
+      "budgetText": "$89",
+      "duration": "غير محدد",
+      "bids": 126,
+      "age": "6 days left",
+      "published": "2026-12-09",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I&#039;m looking for a talented graphic designer to create a retro motorcycle club shirt design. I also have a mock up design for the intended art direction. Also some reference pictures of other designs with the similar aesthetic I&#039;m looking for Design Elements: Create a detailed vintage Americana illustration intended for a large back graphic on a premium streetwear T-shirt. The artwork sho",
+      "fit": 41,
+      "summary": "I&#039;m looking for a talented graphic designer to create a retro motorcycle club shirt design. I also have a mock up design for the intended art direction. Also some reference pictures of other designs with the similar aesthetic I&#039;m looking for Design Elements: Create a detailed vintage Americana illustration intended for a large back graphic on a premium streetwear T-shirt. The artwork sho",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Retro Motorcycle Club Shirt Design.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $89، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$89",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-dynamic-website-monitoring-scraper",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/database-management/dynamic-website-monitoring-scraper",
+      "title": "Dynamic Website Monitoring Scraper",
+      "cat": "برمجة",
+      "budget": 59.0,
+      "budgetText": "$59",
+      "duration": "غير محدد",
+      "bids": 138,
+      "age": "6 days left",
+      "published": "2026-12-09",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I need a Python-based web scraping solution to monitor websites for changes or updates. The scraper must work with dynamic content that loads as users scroll or click, using Playwright, python, langraph for reliable browser automation. Please use LangGraph where appropriate to structure the scraping and monitoring workflow. The final solution should capture the required updates and store the colle",
+      "fit": 40,
+      "summary": "I need a Python-based web scraping solution to monitor websites for changes or updates. The scraper must work with dynamic content that loads as users scroll or click, using Playwright, python, langraph for reliable browser automation. Please use LangGraph where appropriate to structure the scraping and monitoring workflow. The final solution should capture the required updates and store the colle",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Dynamic Website Monitoring Scraper.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $59، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$59",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-flyer-for-blue-mountains-tours",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/content-creation/flyer-for-blue-mountains-tours",
+      "title": "DL Flyer for Blue Mountains Tours",
+      "cat": "برمجة",
+      "budget": 54.0,
+      "budgetText": "$54",
+      "duration": "غير محدد",
+      "bids": 197,
+      "age": "6 days left",
+      "published": "2026-12-09",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I need a compelling DL flyer that encourages people to book one of my three Sydney to Blue Mountains tours. The design should make it easy to compare each tour, clearly showing: - Price, length and main stops - Included activities, meals and transport - Whether each option is best for families, couples or solo travellers Please create a polished, travel-focused layout that highlights the differenc",
+      "fit": 40,
+      "summary": "I need a compelling DL flyer that encourages people to book one of my three Sydney to Blue Mountains tours. The design should make it easy to compare each tour, clearly showing: - Price, length and main stops - Included activities, meals and transport - Whether each option is best for families, couples or solo travellers Please create a polished, travel-focused layout that highlights the differenc",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: DL Flyer for Blue Mountains Tours.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $54، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$54",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
     {
       "id": "mostaql-1297855",
       "platform": "مستقل",
@@ -11517,325 +11833,12 @@
         "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
       ],
       "auto": true
-    },
-    {
-      "id": "freelancer-windows-app-reverse-engineering-40844577",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/reverse-engineering/windows-app-reverse-engineering-40844577",
-      "title": "Windows App Reverse Engineering Automation",
-      "cat": "برمجة",
-      "budget": 239.0,
-      "budgetText": "$239",
-      "duration": "غير محدد",
-      "bids": 22,
-      "age": "6 days left",
-      "published": "2026-12-01",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "there is option in netflix coming in netlix while i open main proffile to add phone number , i havee another 5 accounts i want that option in those accounts too , i talk to someone he said you just have to copy server states value from that account and implement on other account which does not have any that option that option appear on that too. can you help me to apply that ??",
-      "fit": 67,
-      "summary": "there is option in netflix coming in netlix while i open main proffile to add phone number , i havee another 5 accounts i want that option in those accounts too , i talk to someone he said you just have to copy server states value from that account and implement on other account which does not have any that option that option appear on that too. can you help me to apply that ??",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Windows App Reverse Engineering Automation.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $239، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$239",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "mostaql-1296398",
-      "platform": "مستقل",
-      "url": "https://mostaql.com/project/1296398-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D9%88%D9%8A%D8%A8-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9",
-      "title": "تطوير نظام ويب لإدارة العقود والدورات الشهرية والاعتمادات بين المشاريع",
-      "cat": "تصميم وصور",
-      "budget": 250.0,
-      "budgetText": "$250 مبلغ ثابت",
-      "duration": "5 أيام",
-      "bids": 50,
-      "age": "منذ 38 دقيقة",
-      "published": "2026-12-01",
-      "type": "مبلغ ثابت",
-      "client": {
-        "name": "أمل ا.",
-        "role": "",
-        "since": "27 سبتمبر 2022",
-        "hire": "50.00%",
-        "open": ""
-      },
-      "snippet": "نبحث عن مطور ويب لبناء نظام إداري داخلي بالعربي (من اليمين لليسار)، يدير دورة شهرية تبدأ من تسجيل العقد وتنتهي بتحويل المستحقات للمالية. أهم الوظائف: إدارة الجهات المتعاقدة والعقود، وجدول أسعار لكل عقد. سجل رئيسي للبنود المرتبطة بكل مشروع، مع الإضافة والاستبعاد والنقل بين المشاريع. دورة شهرية لكل مشروع: مستخدم المشروع يرفع البيانات، ومدير المشروع يعتمد أو يرجع، ثم مدير النظام يراجع ويطابق. مطابقة تلقائية تظهر الفروقات عن السجل، وحساب المبالغ والض...",
-      "description": "نبحث عن مطوّر ويب لبناء نظام إداري داخلي بالعربي (من اليمين لليسار)، يدير دورة شهرية تبدأ من تسجيل العقد وتنتهي بتحويل المستحقات للمالية. أهم الوظائف: إدارة الجهات المتعاقدة والعقود، وجدول أسعار لكل عقد. سجل رئيسي للبنود المرتبطة بكل مشروع، مع الإضافة والاستبعاد والنقل بين المشاريع. دورة شهرية لكل مشروع: مستخدم المشروع يرفع البيانات، ومدير المشروع يعتمد أو يرجع، ثم مدير النظام يراجع ويطابق. مطابقة تلقائية تُظهر الفروقات عن السجل، وحساب المبالغ والضريبة ١٥٪ تلقائيًا. إصدار مستند شهري برقم مرجعي (PDF وExcel)، ورفع الفواتير ومطابقتها، وتسجيل التحويل للمالية والصرف. صلاحيات حسب الدور: مستخدم المشروع، ومدير المشروع، ومدير النظام، والمالية، والإدارة. تنبيهات بالمواعيد والتواريخ المنتهية، وسجل لكل الإجراءات (من عدّل وإيش ومتى). داشبورد بالمؤشرات، وتقرير شهري PDF بشعار الشركة. المتطلبات: واجهة عربية متجاوبة تشتغل على الجوال. قاعدة بيانات آمنة وتسجيل دخول بالصلاحيات. رفع الملفات وإرفاقها بالسجلات. التصدير إلى Excel وPDF. نقل بيانات موجودة حاليًا في ملفات Excel إلى النظام. المطلوب في العرض: أعمال سابقة في أنظمة إدارية أو لوحات تحكم. التقنيات المقترحة وطريقة الاستضافة. المدة والتكلفة، مقسمة على مراحل. فترة الدعم والصيانة بعد التسليم.",
-      "fit": 65,
-      "summary": "نبحث عن مطور ويب لبناء نظام إداري داخلي بالعربي (من اليمين لليسار)، يدير دورة شهرية تبدأ من تسجيل العقد وتنتهي بتحويل المستحقات للمالية. أهم الوظائف: إدارة الجهات المتعاقدة والعقود، وجدول أسعار لكل عقد. سجل رئيسي للبنود المرتبطة بكل مشروع، مع الإضافة والاستبعاد والنقل بين المشاريع. دورة شهرية لكل مشروع: مستخدم المشروع يرفع البيانات، ومدير المشروع يعتمد أو يرجع، ثم مدير النظام يراجع ويطابق. مطابقة…",
-      "fitWhy": [
-        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
-        "قارن عدد العروض قبل ما تبعت — كل ما قل، فرصتك أكبر.",
-        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
-        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
-        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
-        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
-        },
-        {
-          "t": "التسليم",
-          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
-        }
-      ],
-      "starter": [
-        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
-        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
-        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: تطوير نظام ويب لإدارة العقود والدورات الشهرية والاعتمادات بين المشاريع.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $250 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$250 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-polymarket-crypto-trading-bot-signals",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/api/polymarket-crypto-trading-bot-signals",
-      "title": "Polymarket & Crypto Trading Bot Signals",
-      "cat": "برمجة",
-      "budget": 476.0,
-      "budgetText": "$476",
-      "duration": "غير محدد",
-      "bids": 36,
-      "age": "6 days left",
-      "published": "2026-12-01",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I&rsquo;m building an automation layer that watches both Polymarket and the major crypto exchanges, decides when a trade looks attractive, then pings me for approval before any order is actually sent. The core need is a bot that can connect to Polymarket&rsquo;s API alongside exchange REST/WebSocket endpoints such as Binance or Kraken, ingest real-time order-book data, apply my rule set, and deliv",
-      "fit": 65,
-      "summary": "I&rsquo;m building an automation layer that watches both Polymarket and the major crypto exchanges, decides when a trade looks attractive, then pings me for approval before any order is actually sent. The core need is a bot that can connect to Polymarket&rsquo;s API alongside exchange REST/WebSocket endpoints such as Binance or Kraken, ingest real-time order-book data, apply my rule set, and deliv",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Polymarket & Crypto Trading Bot Signals.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $476، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$476",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "pph-4532868",
-      "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/erp-crm-development/zoho-crm-to-monday-com-crm-4532868",
-      "title": "Zoho CRM to Monday.com CRM",
-      "cat": "برمجة",
-      "budget": 656.0,
-      "budgetText": "$656",
-      "duration": "غير محدد",
-      "bids": 39,
-      "age": "2 hours ago",
-      "published": "2026-11-30",
-      "type": "غير محدد",
-      "client": {
-        "name": "by Michael B",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "We currently run Zoho CRM and are looking to change to Monday.com CRM. We are requesting pricing for all our data from Zoho to Monday.com to be migrated across once we have created our Monday.com account.",
-      "fit": 65,
-      "summary": "We currently run Zoho CRM and are looking to change to Monday.com CRM. We are requesting pricing for all our data from Zoho to Monday.com to be migrated across once we have created our Monday.com account.",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "شوف عدد العروض: لو أقل من ٢٥، فرصتك معقولة.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Zoho CRM to Monday.com CRM.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $656، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$656",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
     }
   ],
   "last_run": {
-    "found": 139,
+    "found": 137,
     "added": 4,
-    "skipped": 3,
+    "skipped": 2,
     "errors": []
   }
 }
