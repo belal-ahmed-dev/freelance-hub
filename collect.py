@@ -59,14 +59,24 @@ PLATFORM_CAP = {"مستقل": 40, "خمسات": 40, "كاف": 30, "Freelancer": 
 MAX_AGE_DAYS = 14
 
 
-def fetch(url, timeout=25):
+def fetch(url, timeout=40, retries=2):
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
         "Accept-Language": "ar,en;q=0.8",
         "Accept": "text/html,application/xhtml+xml",
     })
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        raw = r.read()
+    last = None
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = r.read()
+            break
+        except Exception as e:
+            last = e
+            if attempt < retries:
+                time.sleep(3)
+    else:
+        raise last
     try:
         return raw.decode("utf-8")
     except UnicodeDecodeError:
@@ -466,6 +476,7 @@ def main():
         with open(DATA, encoding="utf-8") as f:
             db = json.load(f)
     jobs = db.get("jobs", [])
+    db["sources"] = ["مستقل", "خمسات", "كاف", "Freelancer", "PeoplePerHour"]
     # المشاريع التلقائية بتتجدد خطتها كل مرة بكود النهاردة (المكتوبة بإيد مش بتتلمس)
     for j in jobs:
         if j.get("auto"):
@@ -589,7 +600,9 @@ def main():
     db["jobs"] = kept
     db["updated"] = datetime.datetime.now().astimezone().replace(microsecond=0).isoformat()
     db["last_run"] = {"found": len(found), "added": added, "skipped": skipped,
-                      "counts": counts, "kept": per, "errors": errors}
+                      "counts": counts, "kept": per, "errors": errors,
+                      "zero": [k for k in ("mostaql", "khamsat", "kafiil", "freelancer", "pph")
+                               if counts.get(k, 0) == 0]}
 
     print("اتلقى %d، اتضاف %d، اتجاهل %d، إجمالي %d" % (len(found), added, skipped, len(db["jobs"])))
     if dry:
