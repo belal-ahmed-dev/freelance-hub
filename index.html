@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مركز المشاريع — خطط وعروض جاهزة للمراجعة</title>
-<meta name="description" content="مشاريع مستقل وخمسات المجمّعة، ومع كل مشروع خطة تنفيذ ومسودة عرض وأول نسخة شغل، جاهزة لمراجعتك قبل الإرسال.">
+<meta name="description" content="مشاريع مستقل وخمسات وكاف المجمّعة، ومع كل مشروع خطة تنفيذ ومسودة عرض وأول نسخة شغل، جاهزة لمراجعتك قبل الإرسال.">
 <style>
   :root{
     --bg:#f4f6f8; --card:#ffffff; --ink:#111827; --muted:#5b6472;
@@ -149,11 +149,11 @@
 <header class="top">
   <div class="wrap">
     <div class="brand"><span class="dot"></span> مركز المشاريع</div>
-    <div class="sub">مشاريع من مستقل وخمسات وFreelancer وPeoplePerHour — ومع كل مشروع: خطة تنفيذ، سعر مقترح، مسودة عرض، وأول نسخة شغل، كلها لمراجعتك قبل ما تبعت.</div>
+    <div class="sub">مشاريع من مستقل وخمسات وكاف وFreelancer وPeoplePerHour — ومع كل مشروع: خطة تنفيذ، سعر مقترح، مسودة عرض، وأول نسخة شغل، كلها لمراجعتك قبل ما تبعت.</div>
     <div class="stats">
       <div>مشاريع: <b id="stat-count">—</b></div>
       <div>آخر تحديث: <b id="stat-updated">—</b></div>
-      <div>المصادر: <b id="stat-src">مستقل · خمسات · Freelancer · PeoplePerHour</b></div>
+      <div>المصادر: <b id="stat-src">مستقل · خمسات · كاف · Freelancer · PeoplePerHour</b></div>
     </div>
   </div>
 </header>
@@ -187,14 +187,14 @@
 
 <footer>
   <div class="wrap">
-    <div><b>المشاريع دي جاية منين؟</b> بتتجمع من صفحات مستقل وخمسات وFreelancer وPeoplePerHour كل كام ساعة، وبتتحدّث لوحدها.</div>
+    <div><b>المشاريع دي جاية منين؟</b> بتتجمع من صفحات مستقل وخمسات وكاف وFreelancer وPeoplePerHour كل كام ساعة، وبتتحدّث لوحدها.</div>
     <div><b>الخطة والسعر والمسودة نقطة بداية</b> — عدّلها على مزاجك وأسلوبك، وراجع تفاصيل الطلب على صفحة المشروع الأصلية قبل ما تبعت.</div>
     <div>مفيش أي عرض بيتبعت من هنا. الإرسال دايمًا من حسابك انت على المنصة.</div>
   </div>
 </footer>
 
 <script>
-const PLATFORM_LABEL = {mostaql:"مستقل", khamsat:"خمسات"};
+const PLATFORM_LABEL = {mostaql:"مستقل", khamsat:"خمسات", kafiil:"كاف"};
 let JOBS = [];
 let state = {cat:"الكل", q:"", sort:"fit"};
 
@@ -243,7 +243,7 @@ function render(){
   const m = hash.match(/^#\/job\/(.+)$/);
   document.getElementById("stat-count").textContent = JOBS.length;
   document.getElementById("stat-updated").textContent = DATA_UPDATED_LABEL;
-  document.getElementById("stat-src").textContent = ["مستقل","خمسات","Freelancer","PeoplePerHour"].map(p=>p+" ("+JOBS.filter(j=>j.platform===p).length+")").join(" · ");
+  document.getElementById("stat-src").textContent = ["مستقل","خمسات","كاف","Freelancer","PeoplePerHour"].map(p=>p+" ("+JOBS.filter(j=>j.platform===p).length+")").join(" · ");
   const tb = document.querySelector(".toolbar"); if(tb) tb.style.display = m ? "none" : "";
   if(m){ renderDetail(decodeURIComponent(m[1])); return; }
   renderList();

@@ -23,6 +23,9 @@ SOURCES = [
     ("mostaql", "https://mostaql.com/projects/design"),
     ("mostaql", "https://mostaql.com/projects/ai-machine-learning"),
     ("khamsat", "https://khamsat.com/community/requests"),
+    ("kafiil", "https://kafiil.com/projects"),
+    ("kafiil", "https://kafiil.com/projects?page=2"),
+    ("kafiil", "https://kafiil.com/projects?page=3"),
     ("freelancer", "https://www.freelancer.com/jobs/python/"),
     ("freelancer", "https://www.freelancer.com/jobs/graphic-design/"),
     ("freelancer", "https://www.freelancer.com/jobs/website-design/"),
@@ -47,7 +50,13 @@ SKIP_WORDS = [
     "معلمة", "معلم ", "مدرس", "تدريب", "أخصائي", "أخصائية", "نفسي",
     "هندسة", "معماري", "محاسبة", "إدخال بيانات", "ادخال بيانات", "مختبر",
     "seo", "إدارة حساب", "ادارة حساب", "لعبة", "طباعة", "رواية",
+    "واجبات", "شحن", "وسيط دفع", "لايكات", "قناة واتس", "media buyer", "homework",
 ]
+
+
+# سقف عدد المشاريع اللي تفضل معروضة لكل منصة، وعمر أقصى للمشروع
+PLATFORM_CAP = {"مستقل": 40, "خمسات": 40, "كاف": 30, "Freelancer": 30, "PeoplePerHour": 20}
+MAX_AGE_DAYS = 14
 
 
 def fetch(url, timeout=25):
@@ -163,6 +172,84 @@ def parse_khamsat(html):
 
 
 
+AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+
+
+def age_to_iso(age_text):
+    """حوّل عمر المشروع النسبي (منذ ٥ أيام) لتاريخ تقريبي."""
+    t = (age_text or "").translate(AR_DIGITS)
+    if "أسبوعين" in t or "اسبوعين" in t:
+        return (datetime.date.today() - datetime.timedelta(days=14)).isoformat()
+    if "شهرين" in t:
+        return (datetime.date.today() - datetime.timedelta(days=60)).isoformat()
+    if "يومين" in t:
+        return (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
+    m = re.search(r"(\d+)", t)
+    n = int(m.group(1)) if m else 1
+    if any(w in t for w in ("شهر", "أشهر", "اشهر")):
+        days = n * 30
+    elif any(w in t for w in ("أسبوع", "اسبوع", "أسابيع", "اسابيع")):
+        days = n * 7
+    elif any(w in t for w in ("يوم", "أيام", "ايام")):
+        days = n
+    else:
+        days = 0
+    return (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+
+
+# ---------- كاف (Kafiil) ----------
+
+def parse_kafiil(html):
+    out, seen = [], set()
+    parts = html.split('class="project-box')[1:]
+    for block in parts:
+        block = block[:8000]
+        a = re.search(r'href="(https://kafiil\.com/project/(\d+)-[^"]*)"[^>]*class="name bold-text[^"]*"[^>]*>([\s\S]*?)</a>', block)
+        if not a:
+            continue
+        url, pid, raw = a.group(1), a.group(2), a.group(3)
+        if pid in seen:
+            continue
+        seen.add(pid)
+        status = re.search(r'<span class="tag">([^<]*)</span>', raw)
+        title = text_of(re.sub(r'<span class="tag">[^<]*</span>', ' ', raw))[:160]
+        if not title:
+            continue
+        # المشاريع المقفولة أو المكتملة مش بتتحسب — بس المفتوح
+        if status and status.group(1).strip() not in ("مفتوح", ""):
+            continue
+        if not status and re.match(r"^(مكتمل|قيد التنفيذ|مغلق|ملغي|منتهي)", title):
+            continue
+        title = re.sub(r"^(مكتمل|قيد التنفيذ|مغلق|ملغي|منتهي)\s*", "", title).strip()
+        client = re.search(r'class="text user">([\s\S]*?)</a>', block)
+        age = re.search(r'fa-clock"></i>([\s\S]*?)</span>', block)
+        bids = re.search(r'fa-hand-holding-usd"></i>([\s\S]*?)</span>', block)
+        price = re.search(r'class="price"[^>]*>([\s\S]*?)</p>', block)
+        desc = re.search(r'class="info-content">([\s\S]*?)</p>', block)
+        age_text = text_of(age.group(1)) if age else ""
+        price_text = text_of(price.group(1)) if price else ""
+        budget = None
+        nums = [float(x.replace(",", "")) for x in re.findall(r"[\d,]+\.?\d*", price_text) if x.strip(",")]
+        if nums:
+            budget = round(sum(nums) / len(nums), 2)
+        bids_m = re.search(r"(\d+)", (bids.group(1) if bids else "").translate(AR_DIGITS))
+        out.append({
+            "platform": "كاف",
+            "id": "kafiil-" + pid,
+            "url": url,
+            "title": title,
+            "client_name": text_of(re.sub(r'<i[^>]*></i>', ' ', client.group(1))).strip(". \u00a0") if client else "",
+            "published_iso": age_to_iso(age_text),
+            "age": age_text,
+            "bids": int(bids_m.group(1)) if bids_m else None,
+            "budget": budget,
+            "budgetText": price_text or "غير معلن",
+            "snippet": text_of(desc.group(1))[:400] if desc else "",
+            "open": (status.group(1).strip() if status else ""),
+        })
+    return out
+
+
 PRICE_RE = re.compile(r"\$\s?[\d,]+(?:\.\d+)?(?:\s?-\s?\$?\s?[\d,]+)?")
 
 def first_price(block):
@@ -273,6 +360,18 @@ def prep(job):
     job["fit"] = score(job)
     job["summary"] = snippet or "طلب جديد — افتح الصفحة الأصلية لقراءة التفاصيل."
 
+    # سطر المنافسة بيتكلم بأرقام المشروع نفسه
+    bids = job.get("bids")
+    if bids is None:
+        comp = "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ."
+    elif bids <= 10:
+        comp = "عدد العروض %d — منافسة قليلة، دي فرصة تبعتها بسرعة." % bids
+    elif bids <= 30:
+        comp = "عدد العروض %d — منافسة متوسطة، العرض المميز بيفرق." % bids
+    else:
+        comp = ("عدد العروض %d — منافسة عالية، ابعت بس لو معاك حاجة تفرق "
+                "(نموذج شغل قريب من المطلوب أو خطة واضحة)." % bids)
+
     if cat == "تصميم وصور":
         job["fitWhy"] = [
             "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
@@ -322,6 +421,7 @@ def prep(job):
         ]
 
     budget_txt = job.get("budgetText") or "غير معلن"
+    job["fitWhy"][1] = comp
     job["proposal"] = (
         "السلام عليكم،\n\n"
         "قرأت طلبك: " + (job.get("title") or "") + ".\n\n"
@@ -361,14 +461,18 @@ def main():
         if a == "--limit" and i + 1 < len(sys.argv):
             limit = int(sys.argv[i + 1])
 
-    db = {"updated": "", "sources": ["مستقل", "خمسات", "Freelancer", "PeoplePerHour"], "jobs": []}
+    db = {"updated": "", "sources": ["مستقل", "خمسات", "كاف", "Freelancer", "PeoplePerHour"], "jobs": []}
     if os.path.exists(DATA):
         with open(DATA, encoding="utf-8") as f:
             db = json.load(f)
     jobs = db.get("jobs", [])
+    # المشاريع التلقائية بتتجدد خطتها كل مرة بكود النهاردة (المكتوبة بإيد مش بتتلمس)
+    for j in jobs:
+        if j.get("auto"):
+            prep(j)
     known = {j["id"] for j in jobs}
 
-    found, errors = [], []
+    found, errors, counts = [], [], {}
     for name, url in SOURCES:
         try:
             html = fetch(url)
@@ -376,11 +480,14 @@ def main():
                 items = parse_mostaql(html)
             elif name == "khamsat":
                 items = parse_khamsat(html)
+            elif name == "kafiil":
+                items = parse_kafiil(html)
             elif name == "freelancer":
                 items = parse_freelancer(html)
             else:
                 items = parse_pph(html)
             found.extend(items)
+            counts[name] = counts.get(name, 0) + len(items)
             print("  %-8s %-55s %d عنصر" % (name, url.split("//")[1], len(items)))
         except Exception as e:
             errors.append("%s: %s" % (url, e))
@@ -457,9 +564,32 @@ def main():
         added += 1
 
     jobs.sort(key=lambda j: (j.get("published") or "", j.get("fit") or 0), reverse=True)
-    db["jobs"] = jobs[:150]
+
+    # تقليم: مشروع قديم أكتر من MAX_AGE_DAYS يوم بيتشال، وكمان سقف لكل منصة
+    # عشان مستقل/خمسات/كاف ميتزحموش من كتر مشاريع Freelancer
+    today = datetime.date.today()
+    fresh = []
+    for j in jobs:
+        try:
+            d = datetime.date.fromisoformat(str(j.get("published") or "")[:10])
+        except ValueError:
+            fresh.append(j)
+            continue
+        if (today - d).days <= MAX_AGE_DAYS:
+            fresh.append(j)
+    fresh.sort(key=lambda j: (j.get("published") or "", j.get("fit") or 0), reverse=True)
+    per, kept = {}, []
+    for j in fresh:
+        p = j.get("platform")
+        cap = PLATFORM_CAP.get(p, 30)
+        if per.get(p, 0) >= cap:
+            continue
+        per[p] = per.get(p, 0) + 1
+        kept.append(j)
+    db["jobs"] = kept
     db["updated"] = datetime.datetime.now().astimezone().replace(microsecond=0).isoformat()
-    db["last_run"] = {"found": len(found), "added": added, "skipped": skipped, "errors": errors}
+    db["last_run"] = {"found": len(found), "added": added, "skipped": skipped,
+                      "counts": counts, "kept": per, "errors": errors}
 
     print("اتلقى %d، اتضاف %d، اتجاهل %d، إجمالي %d" % (len(found), added, skipped, len(db["jobs"])))
     if dry:
