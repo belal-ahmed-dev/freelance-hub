@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:36:00+02:00",
+  "updated": "2026-12-11T16:33:07+00:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -3329,6 +3329,86 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: Build UAE Peppol E-Invoicing Platform.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $5000 - $10000، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$5000 - $10000",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-pin-web-application-improvements-mobile-40861898",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/flutter/pin-web-application-improvements-mobile-40861898",
+      "title": "PIN Web Application Improvements, Mobile App, WordPress Website & AI Automation Support - 2",
+      "cat": "برمجة",
+      "budget": 393.0,
+      "budgetText": "$393",
+      "duration": "غير محدد",
+      "bids": 231,
+      "age": "6 days left",
+      "published": "2026-12-11",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "We are looking for an experienced developer/team to continue development and technical support for our existing PIN application, which was already built using **PHP and Laravel. The work includes improving the current Laravel web application, adding new features, fixing bugs, optimizing performance, managing database-related tasks, improving admin panel functionality, and supporting API developmen",
+      "fit": 53,
+      "summary": "We are looking for an experienced developer/team to continue development and technical support for our existing PIN application, which was already built using **PHP and Laravel. The work includes improving the current Laravel web application, adding new features, fixing bugs, optimizing performance, managing database-related tasks, improving admin panel functionality, and supporting API developmen",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 231 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-17",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: PIN Web Application Improvements, Mobile App, WordPress Website & AI Automation Support - 2.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $393، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$393",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -6737,86 +6817,6 @@
       "auto": true
     },
     {
-      "id": "freelancer-senior-engineer-for-production-systems",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/machine-learning/senior-engineer-for-production-systems",
-      "title": "Senior AI/ML Engineer for Production Systems",
-      "cat": "برمجة",
-      "budget": 134.0,
-      "budgetText": "$134",
-      "duration": "غير محدد",
-      "bids": 167,
-      "age": "6 days left",
-      "published": "2026-12-11",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "We are seeking an experienced Senior AI/ML Engineer or AI development team to design, build, and deploy scalable, production-grade AI applications spanning LLMs, deep learning, computer vision, and predictive analytics from initial architecture and model training through full-stack API integration, optimization, and ongoing maintenance. The ideal partner brings advanced Python skills (PyTorch/Tens",
-      "fit": 43,
-      "summary": "We are seeking an experienced Senior AI/ML Engineer or AI development team to design, build, and deploy scalable, production-grade AI applications spanning LLMs, deep learning, computer vision, and predictive analytics from initial architecture and model training through full-stack API integration, optimization, and ongoing maintenance. The ideal partner brings advanced Python skills (PyTorch/Tens",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 167 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Senior AI/ML Engineer for Production Systems.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $134، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$134",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true,
-      "deadline": "2026-12-17"
-    },
-    {
       "id": "mostaql-1298319",
       "platform": "مستقل",
       "url": "https://mostaql.com/project/1298319-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%88%D9%82%D8%B9-%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9",
@@ -9516,15 +9516,15 @@
     }
   ],
   "last_run": {
-    "found": 302,
-    "added": 20,
-    "skipped": 38,
+    "found": 165,
+    "added": 4,
+    "skipped": 9,
     "counts": {
-      "mostaql": 75,
-      "khamsat": 25,
-      "kafiil": 21,
-      "freelancer": 141,
-      "pph": 40
+      "mostaql": 0,
+      "khamsat": 0,
+      "kafiil": 20,
+      "freelancer": 145,
+      "pph": 0
     },
     "kept": {
       "مستقل": 34,
@@ -9534,6 +9534,10 @@
       "خمسات": 30
     },
     "errors": [],
-    "zero": []
+    "zero": [
+      "mostaql",
+      "khamsat",
+      "pph"
+    ]
   }
 }
