@@ -59,3 +59,8 @@ python3 -m http.server 8000
 
 - مستقل: https://mostaql.com/projects/development ، https://mostaql.com/projects/design ، https://mostaql.com/projects/ai-machine-learning
 - خمسات: https://khamsat.com/community/requests
+- كاف (Kafiil): https://kafiil.com/projects (٣ صفحات)
+- Freelancer: https://www.freelancer.com/jobs/python/ ، graphic-design ، website-design
+- PeoplePerHour: technology-programming ، design
+
+كل منصة ليها سقف عدد مشاريع، وأي مشروع أقدم من ١٤ يوم بيتشال من الموقع.
