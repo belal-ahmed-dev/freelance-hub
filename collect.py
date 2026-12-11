@@ -260,6 +260,52 @@ def parse_kafiil(html):
     return out
 
 
+def parse_days(text):
+    """أول مدة في نص (10 أيام / 6 days left / أسبوع) → عدد أيام تقريبي، أو None"""
+    t = (text or "").translate(AR_DIGITS).lower()
+    if not t or "غير محدد" in t:
+        return None
+    m = re.search(r"(\d+)", t)
+    n = int(m.group(1)) if m else None
+    if any(w in t for w in ("ساعة", "ساعات", "ساعتين", "hour")):
+        return 0
+    if any(w in t for w in ("يوم", "أيام", "ايام", "يومين", "day")):
+        return n if n is not None else 1
+    if any(w in t for w in ("أسبوع", "اسبوع", "أسابيع", "اسبوعين", "week")):
+        return (n or 1) * 7
+    if any(w in t for w in ("شهر", "أشهر", "اشهر", "شهرين", "month")):
+        return (n or 1) * 30
+    return None
+
+
+def compute_deadline(job):
+    """آخر موعد طلبه صاحب المشروع = تاريخ النشر + المدة المطلوبة (أو X days left)."""
+    if job.get("deadline"):
+        return job["deadline"]
+    days = parse_days(job.get("duration"))
+    if days is None and "left" in (job.get("age") or "").lower():
+        days = parse_days(job.get("age"))
+    if days is None:
+        return None
+    try:
+        base = datetime.date.fromisoformat(str(job.get("published") or "")[:10])
+    except ValueError:
+        base = datetime.date.today()
+    return (base + datetime.timedelta(days=days)).isoformat()
+
+
+def parse_kafiil_detail(html):
+    t = text_of(html)
+    d = {}
+    m = re.search(r"تاريخ النشر\s*(\d{4}-\d{2}-\d{2})", t)
+    if m:
+        d["published"] = m.group(1)
+    m = re.search(r"مدة المشروع\s*(.{1,25}?)\s*(?:عدد العروض|متوسط العروض|$)", t)
+    if m:
+        d["duration"] = re.sub(r"\s+", " ", m.group(1)).strip()
+    return d
+
+
 PRICE_RE = re.compile(r"\$\s?[\d,]+(?:\.\d+)?(?:\s?-\s?\$?\s?[\d,]+)?")
 
 def first_price(block):
@@ -430,6 +476,11 @@ def prep(job):
             "أي مفاتيح API في متغيرات بيئة، مش في الكود.",
         ]
 
+    if not job.get("deadline"):
+        dl = compute_deadline(job)
+        if dl:
+            job["deadline"] = dl
+
     budget_txt = job.get("budgetText") or "غير معلن"
     job["fitWhy"][1] = comp
     job["proposal"] = (
@@ -556,6 +607,16 @@ def main():
                     job["budget"] = float(bm.group(1).replace(",", ""))
                 except ValueError:
                     pass
+        if item["platform"] == "كاف" and item.get("url"):
+            try:
+                kd = parse_kafiil_detail(fetch(item["url"]))
+                if kd.get("duration"):
+                    job["duration"] = kd["duration"]
+                if kd.get("published"):
+                    job["published"] = kd["published"]
+                time.sleep(1)
+            except Exception as e:
+                print("  تفاصيل %s: %s" % (item["id"], e), file=sys.stderr)
         if item["platform"] == "مستقل" and item.get("url"):
             try:
                 d = parse_mostaql_detail(fetch(item["url"]))
@@ -581,6 +642,17 @@ def main():
     today = datetime.date.today()
     fresh = []
     for j in jobs:
+        dl = j.get("deadline")
+        if dl:
+            # المشروع بيقعد لحد آخر موعد طلبه صاحبه، وبعدها بيتشال
+            try:
+                if datetime.date.fromisoformat(str(dl)[:10]) < today:
+                    continue
+            except ValueError:
+                pass
+            fresh.append(j)
+            continue
+        # مفيش موعد معلن → قاعدة الـ14 يوم
         try:
             d = datetime.date.fromisoformat(str(j.get("published") or "")[:10])
         except ValueError:

@@ -290,6 +290,7 @@ function renderList(){
       <div class="meta">
         <div>الميزانية: <b>${esc(j.budgetText)}</b></div>
         <div>المدة: <b>${esc(j.duration)}</b></div>
+        ${j.deadline?`<div>آخر موعد: <b>${esc(j.deadline)}</b></div>`:""}
         <div>العروض: <b>${j.bids==null?"—":j.bids}</b></div>
       </div>
       <div class="actions">
@@ -338,6 +339,7 @@ function renderDetail(id){
     <div class="facts">
       <div class="fact"><div class="k">الميزانية</div><div class="v">${esc(j.budgetText)}</div></div>
       <div class="fact"><div class="k">مدة التنفيذ</div><div class="v">${esc(j.duration)}</div></div>
+      ${j.deadline?`<div class="fact"><div class="k">آخر موعد</div><div class="v">${esc(j.deadline)}</div></div>`:""}
       <div class="fact"><div class="k">عدد العروض</div><div class="v">${j.bids==null?"—":j.bids}</div></div>
       <div class="fact"><div class="k">تاريخ النشر</div><div class="v">${esc(j.age)}</div></div>
     </div>
