@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:38:56+02:00",
+  "updated": "2026-12-11T22:05:42+00:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -2312,6 +2312,86 @@
       "auto": true
     },
     {
+      "id": "freelancer-quotex-binary-bot",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/c-programming/quotex-binary-bot",
+      "title": "Quotex Binary Bot",
+      "cat": "برمجة",
+      "budget": 11.0,
+      "budgetText": "$11",
+      "duration": "غير محدد",
+      "bids": 8,
+      "age": "6 days left",
+      "published": "2026-12-11",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I need a highly accurate and reliable Binary Options prediction bot for Quotex. The bot must analyze the market in real time and display the probable next candle movement directly on its chart before the candle forms, allowing me to take entries based on the prediction. Key Requirements: It should be work on all otc pare of QUOTEX The bot must work specifically for Quotex. It should predict the ne",
+      "fit": 58,
+      "summary": "I need a highly accurate and reliable Binary Options prediction bot for Quotex. The bot must analyze the market in real time and display the probable next candle movement directly on its chart before the candle forms, allowing me to take entries based on the prediction. Key Requirements: It should be work on all otc pare of QUOTEX The bot must work specifically for Quotex. It should predict the ne",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 8 — منافسة قليلة، دي فرصة تبعتها بسرعة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-17",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Quotex Binary Bot.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $11، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$11",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "freelancer-create-personal-portfolio-website",
       "platform": "Freelancer",
       "url": "https://www.freelancer.com/projects/web-design/create-personal-portfolio-website",
@@ -2769,6 +2849,86 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: Image-to-AutoCAD Floor Plan Converter.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $43، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$43",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "kafiil-26848",
+      "platform": "كاف",
+      "url": "https://kafiil.com/project/26848-%D8%A3%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%85%D8%AA%D9%85%D9%83%D9%86-%D9%81%D9%8A-%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D9%84",
+      "title": "أبحث عن خبير متمكن في أدوات الذكاء الاصطناعي المحلية (Local AI)،",
+      "cat": "برمجة",
+      "budget": 37.5,
+      "budgetText": "$25 - $50",
+      "duration": "يوم",
+      "bids": 47,
+      "age": "منذ 6 ساعات",
+      "published": "2026-12-11",
+      "type": "غير محدد",
+      "client": {
+        "name": "Mostafa Nomir",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "أبحث عن خبير متمكن في أدوات الذكاء الاصطناعي المحلية (Local AI)، والأتمتة البسيطة (Automation)، وإضافات المتصفحات؛ لإعداد دليل عملي ومنظم يمكنني اتباعه خطوة بخطوة لتهيئة بيئة العمل لدي. المتطلبات المحددة: * أدوات الأتمتة ونصوص بايثو...",
+      "fit": 56,
+      "summary": "أبحث عن خبير متمكن في أدوات الذكاء الاصطناعي المحلية (Local AI)، والأتمتة البسيطة (Automation)، وإضافات المتصفحات؛ لإعداد دليل عملي ومنظم يمكنني اتباعه خطوة بخطوة لتهيئة بيئة العمل لدي. المتطلبات المحددة: * أدوات الأتمتة ونصوص بايثو...",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 47 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-12",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: أبحث عن خبير متمكن في أدوات الذكاء الاصطناعي المحلية (Local AI)،.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $25 - $50، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$25 - $50",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -7201,86 +7361,6 @@
       "deadline": "2026-12-13"
     },
     {
-      "id": "freelancer-premium-real-estate-website-development-40860274",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/web-development/premium-real-estate-website-development-40860274",
-      "title": "Premium Real Estate Website Development",
-      "cat": "برمجة",
-      "budget": 136.0,
-      "budgetText": "$136",
-      "duration": "غير محدد",
-      "bids": 73,
-      "age": "6 days left",
-      "published": "2026-12-11",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I am looking for an experienced and professional website developer to design and develop a modern, attractive, and fully responsive real estate company website. The website should have a premium, professional look and provide an excellent user experience for customers looking to buy, sell, or rent properties. Required Website Features Home Page: Modern design with attractive banners, company intro",
-      "fit": 48,
-      "summary": "I am looking for an experienced and professional website developer to design and develop a modern, attractive, and fully responsive real estate company website. The website should have a premium, professional look and provide an excellent user experience for customers looking to buy, sell, or rent properties. Required Website Features Home Page: Modern design with attractive banners, company intro",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 73 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Premium Real Estate Website Development.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $136، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$136",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true,
-      "deadline": "2026-12-17"
-    },
-    {
       "id": "pph-4534328",
       "platform": "PeoplePerHour",
       "url": "https://www.peopleperhour.com/freelance-jobs/design/web-design/developer-website-completion-conversion-optimisation-4534328",
@@ -10139,24 +10219,28 @@
     }
   ],
   "last_run": {
-    "found": 304,
-    "added": 20,
-    "skipped": 36,
+    "found": 164,
+    "added": 4,
+    "skipped": 10,
     "counts": {
-      "mostaql": 75,
-      "khamsat": 25,
-      "kafiil": 20,
-      "freelancer": 144,
-      "pph": 40
+      "mostaql": 0,
+      "khamsat": 0,
+      "kafiil": 21,
+      "freelancer": 143,
+      "pph": 0
     },
     "kept": {
       "مستقل": 38,
       "PeoplePerHour": 20,
       "Freelancer": 30,
-      "كاف": 6,
+      "كاف": 7,
       "خمسات": 34
     },
     "errors": [],
-    "zero": []
+    "zero": [
+      "mostaql",
+      "khamsat",
+      "pph"
+    ]
   }
 }
