@@ -155,6 +155,35 @@ def parse_mostaql_detail(html):
 
 def parse_khamsat(html):
     out, seen = [], set()
+    # التصميم الجديد للمنتدى (ديسمبر ٢٠٢٦): li.row-item > h3.row-name > a
+    new_pat = r'<li class="row-item" id="topic-(\d+)">([\s\S]{0,2500}?)</li>'
+    for m in re.finditer(new_pat, html):
+        rid, block = m.group(1), m.group(2)
+        if rid in seen:
+            continue
+        a = re.search(r'<h3 class="row-name[^"]*">\s*<a href="(/community/requests/[^"]+)"[^>]*>([\s\S]*?)</a>', block)
+        if not a:
+            continue
+        seen.add(rid)
+        title = text_of(a.group(2))[:120]
+        if not title:
+            continue
+        client = re.search(r'class="user-link"><bdi>([\s\S]*?)</bdi>', block)
+        tm = re.search(r'<time datetime="([^"]+)"', block)
+        age = re.search(r"منذ\s*([^<]{2,30})", block)
+        out.append({
+            "platform": "خمسات",
+            "id": "khamsat-" + rid,
+            "url": "https://khamsat.com" + a.group(1),
+            "title": title,
+            "client_name": text_of(client.group(1)).strip(". \u00a0") if client else "",
+            "published_iso": tm.group(1)[:10] if tm else "",
+            "age": ("منذ " + text_of(age.group(1)).strip()) if age else "",
+            "bids": None,
+            "snippet": "",
+        })
+    if out:
+        return out
     pat = r'<h3 class="details-head"><a[^>]*href="(/community/requests/(\d+)-[^"]+)"[^>]*>([\s\S]*?)</a>'
     for m in re.finditer(pat, html):
         path, rid, raw_title = m.group(1), m.group(2), m.group(3)
