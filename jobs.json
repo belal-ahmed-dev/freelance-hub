@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:36:41+00:00",
+  "updated": "2026-12-15T07:52:19+00:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -804,6 +804,86 @@
       "auto": true
     },
     {
+      "id": "freelancer-full-stack-devops-partner-needed",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/devops/full-stack-devops-partner-needed",
+      "title": "Full-Stack DevOps AI Partner Needed",
+      "cat": "برمجة",
+      "budget": 248.0,
+      "budgetText": "$248",
+      "duration": "غير محدد",
+      "bids": 105,
+      "age": "6 days left",
+      "published": "2026-12-15",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "Job Title: Full-Time Full-Stack Developer (DevOps & AI Engineering) Role Overview An independent sole proprietorship is seeking a dedicated, full-time Full-Stack Developer with strong expertise in DevOps and AI Engineering. You will work directly alongside the founder&mdash;an experienced Software Developer and AI Engineer&mdash;to build a distinctive personal brand presence, co-develop technical ",
+      "fit": 47,
+      "summary": "Job Title: Full-Time Full-Stack Developer (DevOps & AI Engineering) Role Overview An independent sole proprietorship is seeking a dedicated, full-time Full-Stack Developer with strong expertise in DevOps and AI Engineering. You will work directly alongside the founder&mdash;an experienced Software Developer and AI Engineer&mdash;to build a distinctive personal brand presence, co-develop technical",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 105 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-21",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Full-Stack DevOps AI Partner Needed.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $248، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$248",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "freelancer-build-women-safety-platform",
       "platform": "Freelancer",
       "url": "https://www.freelancer.com/projects/mobile-app-development/build-women-safety-platform",
@@ -868,6 +948,86 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: Build Women&rsquo;s Safety Platform.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $219، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$219",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-project-40866721",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/bot-development/project-40866721",
+      "title": "تطوير بوت للرومات الصوتية",
+      "cat": "برمجة",
+      "budget": 123.0,
+      "budgetText": "$123",
+      "duration": "غير محدد",
+      "bids": 57,
+      "age": "6 days left",
+      "published": "2026-12-15",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "أحتاج تطوير بوت يتصل بسيرفر تطبيق صوتي مباشرة، دون استخدام محاكي أو تشغيل التطبيق نفسه. يجب أن يدخل البوت إلى الرومات الصوتية كمستمع فقط، من دون إرسال صوت أو رسائل، وأن يبقى داخل الروم وفق آلية اتصال مستقرة. المطلوب أن يتنقل البوت تلقائياً بين كل الرومات المتاحة، مع الحفاظ على وضع الاستماع فقط طوال التشغيل. التسليم يشمل الكود المصدري وطريقة واضحة لتشغيل البوت وإعداده.",
+      "fit": 42,
+      "summary": "أحتاج تطوير بوت يتصل بسيرفر تطبيق صوتي مباشرة، دون استخدام محاكي أو تشغيل التطبيق نفسه. يجب أن يدخل البوت إلى الرومات الصوتية كمستمع فقط، من دون إرسال صوت أو رسائل، وأن يبقى داخل الروم وفق آلية اتصال مستقرة. المطلوب أن يتنقل البوت تلقائياً بين كل الرومات المتاحة، مع الحفاظ على وضع الاستماع فقط طوال التشغيل. التسليم يشمل الكود المصدري وطريقة واضحة لتشغيل البوت وإعداده.",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 57 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-21",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: تطوير بوت للرومات الصوتية.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $123، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$123",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -6045,166 +6205,6 @@
       "auto": true
     },
     {
-      "id": "freelancer-whatsapp-chatbot-for-english-course",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/chatbot-development/whatsapp-chatbot-for-english-course",
-      "title": "WhatsApp Chatbot for English Course",
-      "cat": "برمجة",
-      "budget": 130.0,
-      "budgetText": "$130",
-      "duration": "غير محدد",
-      "bids": 117,
-      "age": "6 days left",
-      "published": "2026-12-14",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I need a WhatsApp chatbot for an English course aimed at Mexican students. Its main purpose is to answer questions about the course clearly and naturally in Spanish. The chatbot should specifically handle inquiries about: - Prices, payment methods, and promotions It should provide accurate, easy-to-understand responses and create a smooth experience for prospective students contacting us through W",
-      "fit": 43,
-      "summary": "I need a WhatsApp chatbot for an English course aimed at Mexican students. Its main purpose is to answer questions about the course clearly and naturally in Spanish. The chatbot should specifically handle inquiries about: - Prices, payment methods, and promotions It should provide accurate, easy-to-understand responses and create a smooth experience for prospective students contacting us through W",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 117 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-20",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: WhatsApp Chatbot for English Course.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $130، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$130",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-harden-three-architectural-walkthrough",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/three-js/harden-three-architectural-walkthrough",
-      "title": "Harden Three.js Architectural Walkthrough Engine",
-      "cat": "برمجة",
-      "budget": 139.0,
-      "budgetText": "$139",
-      "duration": "غير محدد",
-      "bids": 144,
-      "age": "6 days left",
-      "published": "2026-12-14",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I need an experienced developer to finish and harden an existing architectural 3D walkthrough engine. Paid by milestone. THE PRODUCT The engine turns house drawings (site plan, floor plans, elevations, sections) into an interactive 3D walkthrough in the browser. Clients walk the site and interior, view sun and shadows, switch Main/Ambient night lighting, change cladding and finishes, and open door",
-      "fit": 43,
-      "summary": "I need an experienced developer to finish and harden an existing architectural 3D walkthrough engine. Paid by milestone. THE PRODUCT The engine turns house drawings (site plan, floor plans, elevations, sections) into an interactive 3D walkthrough in the browser. Clients walk the site and interior, view sun and shadows, switch Main/Ambient night lighting, change cladding and finishes, and open door",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 144 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-20",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Harden Three.js Architectural Walkthrough Engine.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $139، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$139",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
       "id": "pph-4533194",
       "platform": "PeoplePerHour",
       "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/c-net-developer-hyperliquid-lighter-4533194",
@@ -10780,14 +10780,14 @@
     }
   ],
   "last_run": {
-    "found": 160,
+    "found": 163,
     "added": 4,
-    "skipped": 7,
+    "skipped": 8,
     "counts": {
       "mostaql": 0,
       "khamsat": 0,
       "kafiil": 18,
-      "freelancer": 142,
+      "freelancer": 145,
       "pph": 0
     },
     "kept": {
