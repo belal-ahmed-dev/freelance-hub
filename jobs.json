@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:16:20+02:00",
+  "updated": "2026-12-20T21:45:30+00:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -2859,6 +2859,86 @@
       "auto": true
     },
     {
+      "id": "freelancer-building-long-term-network-freelance",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/software-development/building-long-term-network-freelance",
+      "title": "Building a Long-Term Network of Freelance Digital, AI & Software Specialists",
+      "cat": "برمجة",
+      "budget": 397.0,
+      "budgetText": "$397",
+      "duration": "غير محدد",
+      "bids": 215,
+      "age": "5 days left",
+      "published": "2026-12-20",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "PEAKY&reg; is a consulting company specializing in Artificial Intelligence, business automation, digital solutions and software development. We are building a network of talented and reliable freelancers to support our projects and help deliver digital solutions to businesses. What We Need We are looking for independent professionals and specialists in one or more of the following areas: 1. AI & A",
+      "fit": 53,
+      "summary": "PEAKY&reg; is a consulting company specializing in Artificial Intelligence, business automation, digital solutions and software development. We are building a network of talented and reliable freelancers to support our projects and help deliver digital solutions to businesses. What We Need We are looking for independent professionals and specialists in one or more of the following areas: 1. AI & A",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 215 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-25",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Building a Long-Term Network of Freelance Digital, AI & Software Specialists.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $397، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$397",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "mostaql-1300012",
       "platform": "مستقل",
       "url": "https://mostaql.com/project/1300012-%D8%AA%D8%AD%D8%AF%D9%8A%D8%ABendpoint-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A%D8%A9",
@@ -4445,31 +4525,31 @@
       "auto": true
     },
     {
-      "id": "pph-4534598",
+      "id": "pph-4535449",
       "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/cms-development/attendance-and-engagement-tracker-4534598",
-      "title": "Attendance and engagement tracker",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development/ios-in-house-distribution-4535449",
+      "title": "Ios in-house distribution",
       "cat": "برمجة",
-      "budget": 51.0,
-      "budgetText": "$51",
+      "budget": 1.0,
+      "budgetText": "$1",
       "duration": "غير محدد",
-      "bids": 65,
-      "age": "8 days ago",
+      "bids": 3,
+      "age": "7 hours ago",
       "published": "2026-12-20",
       "type": "غير محدد",
       "client": {
-        "name": "by Andrew M",
+        "name": "by Gao S",
         "role": "",
         "since": "",
         "hire": "",
         "open": ""
       },
-      "snippet": "I have an excel spreadsheet that captures if students attend virtual lessons and their engagement. I need a summary page to show me their overall attendance and their average engagement level.",
-      "fit": 45,
-      "summary": "I have an excel spreadsheet that captures if students attend virtual lessons and their engagement. I need a summary page to show me their overall attendance and their average engagement level.",
+      "snippet": "We are still seeking a skilled iOS Developer to build, optimize and maintain our enterprise-level iOS applications. This role focuses on native iOS development, enterprise app packaging & deployment, and performance iteration. Only candidates with a valid enterprise Apple developer account will be considered. Non-Negotiable Hard Requirement: Active, valid Apple Enterprise Developer Account (indivi",
+      "fit": 46,
+      "summary": "We are still seeking a skilled iOS Developer to build, optimize and maintain our enterprise-level iOS applications. This role focuses on native iOS development, enterprise app packaging & deployment, and performance iteration. Only candidates with a valid enterprise Apple developer account will be considered. Non-Negotiable Hard Requirement: Active, valid Apple Enterprise Developer Account (indivi",
       "fitWhy": [
         "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 65 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "عدد العروض 3 — منافسة قليلة، دي فرصة تبعتها بسرعة.",
         "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
       ],
       "questions": [
@@ -4505,9 +4585,9 @@
         "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
         "أي مفاتيح API في متغيرات بيئة، مش في الكود."
       ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Attendance and engagement tracker.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $51، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Ios in-house distribution.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $1، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
-        "suggest": "$51",
+        "suggest": "$1",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -6967,86 +7047,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: AWS Python Data Pipeline Engineer -- 2.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $12، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$12",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-automate-excel-report-updates",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/python/automate-excel-report-updates",
-      "title": "Automate Excel Report Updates",
-      "cat": "برمجة",
-      "budget": 10.0,
-      "budgetText": "$10",
-      "duration": "غير محدد",
-      "bids": 26,
-      "age": "5 days left",
-      "published": "2026-12-19",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "Overview Many small businesses prepare their sales, stock, salary and payment reports by hand. This takes time and can lead to mistakes. This project shows how a business can enter its data once and get ready reports automatically in Excel. The solution: six Excel templates Sales Dashboard: sales, profit, targets, top customers and products Stock and Inventory: present stock, stock value, low-stoc",
-      "fit": 55,
-      "summary": "Overview Many small businesses prepare their sales, stock, salary and payment reports by hand. This takes time and can lead to mistakes. This project shows how a business can enter its data once and get ready reports automatically in Excel. The solution: six Excel templates Sales Dashboard: sales, profit, targets, top customers and products Stock and Inventory: present stock, stock value, low-stoc",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 26 — منافسة متوسطة، العرض المميز بيفرق.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-24",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Automate Excel Report Updates.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $10، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$10",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -10774,14 +10774,14 @@
     }
   ],
   "last_run": {
-    "found": 296,
-    "added": 20,
-    "skipped": 32,
+    "found": 196,
+    "added": 4,
+    "skipped": 7,
     "counts": {
-      "mostaql": 74,
-      "khamsat": 25,
+      "mostaql": 0,
+      "khamsat": 0,
       "kafiil": 10,
-      "freelancer": 147,
+      "freelancer": 146,
       "pph": 40
     },
     "kept": {
@@ -10792,6 +10792,9 @@
       "كاف": 6
     },
     "errors": [],
-    "zero": []
+    "zero": [
+      "mostaql",
+      "khamsat"
+    ]
   }
 }
