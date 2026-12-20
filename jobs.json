@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:15:33+02:00",
+  "updated": "2026-12-20T15:35:35+00:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -2856,6 +2856,86 @@
       "auto": true
     },
     {
+      "id": "freelancer-data-analysis-portfolio-projects",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/data-analysis/data-analysis-portfolio-projects",
+      "title": "Data Analysis Portfolio Projects",
+      "cat": "برمجة",
+      "budget": 9.0,
+      "budgetText": "$9",
+      "duration": "غير محدد",
+      "bids": 51,
+      "age": "6 days left",
+      "published": "2026-12-20",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "1. Student Performance Analysis Analysed student marks and attendance to understand academic performance. Cleaned missing and duplicate data, calculated subject-wise and overall averages, identified top-performing students, and compared results across classes. Created charts to present subject averages, class performance, and result distribution. Technologies: Python, Pandas, NumPy, Matplotlib, SQ",
+      "fit": 50,
+      "summary": "1. Student Performance Analysis Analysed student marks and attendance to understand academic performance. Cleaned missing and duplicate data, calculated subject-wise and overall averages, identified top-performing students, and compared results across classes. Created charts to present subject averages, class performance, and result distribution. Technologies: Python, Pandas, NumPy, Matplotlib, SQ",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 51 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-26",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Data Analysis Portfolio Projects.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $9، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$9",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "pph-4535199",
       "platform": "PeoplePerHour",
       "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/cms-development/set-up-a-simple-cms-so-i-can-edit-my-own-website-4535199",
@@ -3891,6 +3971,85 @@
       "auto": true
     },
     {
+      "id": "pph-4535449",
+      "platform": "PeoplePerHour",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development/ios-in-house-distribution-4535449",
+      "title": "Ios in-house distribution",
+      "cat": "برمجة",
+      "budget": 1.0,
+      "budgetText": "$1",
+      "duration": "غير محدد",
+      "bids": null,
+      "age": "an hour ago",
+      "published": "2026-12-20",
+      "type": "غير محدد",
+      "client": {
+        "name": "by Gao S",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "We are still seeking a skilled iOS Developer to build, optimize and maintain our enterprise-level iOS applications. This role focuses on native iOS development, enterprise app packaging & deployment, and performance iteration. Only candidates with a valid enterprise Apple developer account will be considered. Non-Negotiable Hard Requirement: Active, valid Apple Enterprise Developer Account (indivi",
+      "fit": 38,
+      "summary": "We are still seeking a skilled iOS Developer to build, optimize and maintain our enterprise-level iOS applications. This role focuses on native iOS development, enterprise app packaging & deployment, and performance iteration. Only candidates with a valid enterprise Apple developer account will be considered. Non-Negotiable Hard Requirement: Active, valid Apple Enterprise Developer Account (indivi",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Ios in-house distribution.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $1، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$1",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "mostaql-1299782",
       "platform": "مستقل",
       "url": "https://mostaql.com/project/1299782-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%B1%D8%B3%D8%A7%D9%85-%D8%A3%D9%88-%D8%B1%D8%B3%D8%A7%D9%85%D8%A9-%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B3%D9%85%D9%83%D8%A9-%D9%88%D8%A7%D9%84%D8%AC%D8%B1%D9%81-the-fish-and-the-cliff",
@@ -4898,85 +5057,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: Optimised my Pet Cake brand on Shopify.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $346، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$346",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "pph-4535232",
-      "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/design/cards-stationery/paper-engineer-pop-up-cards-and-layered-overlay-artworks-4535232",
-      "title": "Paper engineer: pop-up cards and layered overlay artworks",
-      "cat": "برمجة",
-      "budget": 128.0,
-      "budgetText": "$128",
-      "duration": "غير محدد",
-      "bids": 12,
-      "age": "21 hours ago",
-      "published": "2026-12-19",
-      "type": "غير محدد",
-      "client": {
-        "name": "by Emalyn B",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "We are a small studio creating premium laser-cut stationery and paper art, including wedding invitations, keepsake cards, framed papercuts, and layered portraits. We seek an experienced paper engineer to design and physically build pop-up and layered pieces that open reliably, stand upright, and fold completely flat. Deliverables include CO2-laser-ready files with clearly marked cut and fold lines",
-      "fit": 63,
-      "summary": "We are a small studio creating premium laser-cut stationery and paper art, including wedding invitations, keepsake cards, framed papercuts, and layered portraits. We seek an experienced paper engineer to design and physically build pop-up and layered pieces that open reliably, stand upright, and fold completely flat. Deliverables include CO2-laser-ready files with clearly marked cut and fold lines",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 12 — منافسة متوسطة، العرض المميز بيفرق.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Paper engineer: pop-up cards and layered overlay artworks.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $128، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$128",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -6640,86 +6720,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: مطلوب نشر رابط موقع وظائف في 500 جروب توظيف كبير.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "غير معلن",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-frontend-technical-interviewer-needed",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/frontend-development/frontend-technical-interviewer-needed",
-      "title": "Frontend Technical Interviewer Needed",
-      "cat": "برمجة",
-      "budget": 14.0,
-      "budgetText": "$14",
-      "duration": "غير محدد",
-      "bids": 31,
-      "age": "5 days left",
-      "published": "2026-12-19",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I need support conducting software developer technical interviews focused on frontend and web development. You will help assess candidates&rsquo; practical knowledge, technical communication, and ability to handle frontend development challenges. Please bring experience with modern web technologies and structured technical interviewing. The expected deliverable is clear candidate feedback after ea",
-      "fit": 50,
-      "summary": "I need support conducting software developer technical interviews focused on frontend and web development. You will help assess candidates&rsquo; practical knowledge, technical communication, and ability to handle frontend development challenges. Please bring experience with modern web technologies and structured technical interviewing. The expected deliverable is clear candidate feedback after ea",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 31 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-24",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Frontend Technical Interviewer Needed.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $14، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$14",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -10770,14 +10770,14 @@
     }
   ],
   "last_run": {
-    "found": 296,
-    "added": 20,
-    "skipped": 26,
+    "found": 196,
+    "added": 4,
+    "skipped": 6,
     "counts": {
-      "mostaql": 73,
-      "khamsat": 25,
+      "mostaql": 0,
+      "khamsat": 0,
       "kafiil": 10,
-      "freelancer": 148,
+      "freelancer": 146,
       "pph": 40
     },
     "kept": {
@@ -10788,6 +10788,9 @@
       "كاف": 6
     },
     "errors": [],
-    "zero": []
+    "zero": [
+      "mostaql",
+      "khamsat"
+    ]
   }
 }
