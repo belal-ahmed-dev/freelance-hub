@@ -22,7 +22,7 @@ SOURCES = [
     ("mostaql", "https://mostaql.com/projects/development"),
     ("mostaql", "https://mostaql.com/projects/design"),
     ("mostaql", "https://mostaql.com/projects/ai-machine-learning"),
-    ("khamsat", "https://khamsat.com/community/requests"),
+    ("khamsat", "https://khamsat.com/requests"),
     ("kafiil", "https://kafiil.com/projects"),
     ("kafiil", "https://kafiil.com/projects?page=2"),
     ("kafiil", "https://kafiil.com/projects?page=3"),
@@ -155,13 +155,13 @@ def parse_mostaql_detail(html):
 
 def parse_khamsat(html):
     out, seen = [], set()
-    # التصميم الجديد للمنتدى (ديسمبر ٢٠٢٦): li.row-item > h3.row-name > a
-    new_pat = r'<li class="row-item" id="topic-(\d+)">([\s\S]{0,2500}?)</li>'
+    # التصميم الجديد (ديسمبر ٢٠٢٦): li.row-item#request-N > h3.row-name > a
+    new_pat = r'<li class="row-item" id="(?:request|topic)-(\d+)">([\s\S]{0,2500}?)</li>'
     for m in re.finditer(new_pat, html):
         rid, block = m.group(1), m.group(2)
         if rid in seen:
             continue
-        a = re.search(r'<h3 class="row-name[^"]*">\s*<a href="(/community/requests/[^"]+)"[^>]*>([\s\S]*?)</a>', block)
+        a = re.search(r'<h3 class="row-name[^"]*">\s*<a href="(/(?:community/)?requests/[^"]+)"[^>]*>([\s\S]*?)</a>', block)
         if not a:
             continue
         seen.add(rid)
@@ -171,6 +171,7 @@ def parse_khamsat(html):
         client = re.search(r'class="user-link"><bdi>([\s\S]*?)</bdi>', block)
         tm = re.search(r'<time datetime="([^"]+)"', block)
         age = re.search(r"منذ\s*([^<]{2,30})", block)
+        bids = re.search(r'<b class="num">(\d+)</b>\s*عروض', block)
         out.append({
             "platform": "خمسات",
             "id": "khamsat-" + rid,
@@ -179,7 +180,7 @@ def parse_khamsat(html):
             "client_name": text_of(client.group(1)).strip(". \u00a0") if client else "",
             "published_iso": tm.group(1)[:10] if tm else "",
             "age": ("منذ " + text_of(age.group(1)).strip()) if age else "",
-            "bids": None,
+            "bids": int(bids.group(1)) if bids else None,
             "snippet": "",
         })
     if out:
