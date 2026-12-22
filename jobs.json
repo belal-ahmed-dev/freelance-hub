@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:24:39+02:00",
+  "updated": "2026-12-22T21:33:48+00:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -5322,6 +5322,86 @@
       "auto": true
     },
     {
+      "id": "freelancer-tiktok-hashtag-data-scraper",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/data-collection/tiktok-hashtag-data-scraper",
+      "title": "TikTok Hashtag Data Scraper",
+      "cat": "برمجة",
+      "budget": 119.0,
+      "budgetText": "$119",
+      "duration": "غير محدد",
+      "bids": 91,
+      "age": "6 days left",
+      "published": "2026-12-22",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I need a web scraper focused on collecting TikTok hashtag and search result data. It should be able to retrieve results using both specific hashtags and keyword searches. The scraper should reliably capture the relevant TikTok search-result information in a usable, structured format. Please build it with clear setup and usage instructions so I can run searches and collect data efficiently.",
+      "fit": 42,
+      "summary": "I need a web scraper focused on collecting TikTok hashtag and search result data. It should be able to retrieve results using both specific hashtags and keyword searches. The scraper should reliably capture the relevant TikTok search-result information in a usable, structured format. Please build it with clear setup and usage instructions so I can run searches and collect data efficiently.",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 91 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-28",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: TikTok Hashtag Data Scraper.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $119، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$119",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "freelancer-migrate-python-erp-linux",
       "platform": "Freelancer",
       "url": "https://www.freelancer.com/projects/sqlite/migrate-python-erp-linux",
@@ -6970,86 +7050,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: رفع تطبيق على أبل.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $100 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$100 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-aurasync-macos-music-experience",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/app-designer/aurasync-macos-music-experience",
-      "title": "AuraSync macOS Music Experience",
-      "cat": "برمجة",
-      "budget": 238.0,
-      "budgetText": "$238",
-      "duration": "غير محدد",
-      "bids": 32,
-      "age": "6 days left",
-      "published": "2026-12-21",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "Introducing **AuraSync &mdash; Where Music Meets Your Desktop.** What if your desktop could adapt to the music you&#039;re listening to? I started building AuraSync, a native macOS application designed to transform the desktop into a dynamic, music-driven experience by combining software development, machine learning and audio signal processing. **Key features:** **Real-time Music Detection** &mda",
-      "fit": 59,
-      "summary": "Introducing **AuraSync &mdash; Where Music Meets Your Desktop.** What if your desktop could adapt to the music you&#039;re listening to? I started building AuraSync, a native macOS application designed to transform the desktop into a dynamic, music-driven experience by combining software development, machine learning and audio signal processing. **Key features:** **Real-time Music Detection** &mda",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 32 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-27",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: AuraSync macOS Music Experience.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $238، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$238",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -10603,14 +10603,14 @@
     }
   ],
   "last_run": {
-    "found": 282,
-    "added": 20,
-    "skipped": 31,
+    "found": 187,
+    "added": 4,
+    "skipped": 7,
     "counts": {
-      "mostaql": 73,
-      "khamsat": 20,
+      "mostaql": 0,
+      "khamsat": 0,
       "kafiil": 9,
-      "freelancer": 140,
+      "freelancer": 138,
       "pph": 40
     },
     "kept": {
@@ -10621,6 +10621,9 @@
       "كاف": 4
     },
     "errors": [],
-    "zero": []
+    "zero": [
+      "mostaql",
+      "khamsat"
+    ]
   }
 }
