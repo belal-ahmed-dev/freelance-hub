@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:31:44+02:00",
+  "updated": "2026-12-25T15:39:57+00:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -695,6 +695,85 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: تحويل الى ألعاب تعليمية.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "غير معلن",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "pph-4535757",
+      "platform": "PeoplePerHour",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development/pharmacy-website-and-app-4535757",
+      "title": "PHARMACY WEBSITE AND APP",
+      "cat": "برمجة",
+      "budget": 319.0,
+      "budgetText": "$319",
+      "duration": "غير محدد",
+      "bids": 53,
+      "age": "a day ago",
+      "published": "2026-12-25",
+      "type": "غير محدد",
+      "client": {
+        "name": "by Huzaifah M",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "UK Online Pharmacy Website Redesign & Telehealth Companion App Project Description: We need an experienced web and mobile app development team to redesign our UK online pharmacy (https://medicallpharmacy.co.uk/) and build a companion patient app (iOS & Android). As an independent UK Distance Selling Pharmacy offering NHS prescriptions and private treatments (weight management, men’s/women’s health",
+      "fit": 62,
+      "summary": "UK Online Pharmacy Website Redesign & Telehealth Companion App Project Description: We need an experienced web and mobile app development team to redesign our UK online pharmacy (https://medicallpharmacy.co.uk/) and build a companion patient app (iOS & Android). As an independent UK Distance Selling Pharmacy offering NHS prescriptions and private treatments (weight management, men’s/women’s health",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 53 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: PHARMACY WEBSITE AND APP.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $319، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$319",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -2600,6 +2679,86 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: مطلوب شخص فاهم يحل مشكلتي.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "غير معلن",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-python-android-app-junior-developer",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/python/python-android-app-junior-developer",
+      "title": "Python + Android app, Junior Developer needed From Pakistan",
+      "cat": "برمجة",
+      "budget": 4.0,
+      "budgetText": "$4",
+      "duration": "غير محدد",
+      "bids": 32,
+      "age": "6 days left",
+      "published": "2026-12-25",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "New Freelancer from Pakistan or India. New Junior Freelancer at LOW Budget. I need support with a Python and Android app project. The work may involve Android development, Python integration, and building or improving app functionality as requirements are clarified. Please be comfortable working with Python and Android app development, communicating progress clearly, and delivering clean, maintain",
+      "fit": 50,
+      "summary": "New Freelancer from Pakistan or India. New Junior Freelancer at LOW Budget. I need support with a Python and Android app project. The work may involve Android development, Python integration, and building or improving app functionality as requirements are clarified. Please be comfortable working with Python and Android app development, communicating progress clearly, and delivering clean, maintain",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 32 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-31",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Python + Android app, Junior Developer needed From Pakistan.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $4، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$4",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -4579,81 +4738,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: تعديلات على رسم تصميم عامود إنارة.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $50 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$50 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "pph-4535725",
-      "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/design/books-magazines/designer-for-a-minimalist-guided-journal-amazon-kdp-a5-ca-4535725",
-      "title": "Designer for a minimalist guided journal (Amazon KDP, A5, Canva)",
-      "cat": "تصميم وصور",
-      "budget": 128.0,
-      "budgetText": "$128",
-      "duration": "غير محدد",
-      "bids": 17,
-      "age": "10 hours ago",
-      "published": "2026-12-24",
-      "type": "غير محدد",
-      "client": {
-        "name": "by Chrissy",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I&#x27;m looking for a designer to lay out the pilot edition of a guided journal for women. The design is already largely decided. I need someone to bring it to life across the full book, to a high standard and to KDP specs. The look: extremely clean, stylish and understated. Think understated luxury, not overly decorated. Mock-ups of the cover, a day page and the weekly reflection pages, plus the",
-      "fit": 63,
-      "summary": "I&#x27;m looking for a designer to lay out the pilot edition of a guided journal for women. The design is already largely decided. I need someone to bring it to life across the full book, to a high standard and to KDP specs. The look: extremely clean, stylish and understated. Think understated luxury, not overly decorated. Mock-ups of the cover, a day page and the weekly reflection pages, plus the",
-      "fitWhy": [
-        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
-        "عدد العروض 17 — منافسة متوسطة، العرض المميز بيفرق.",
-        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
-        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
-        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
-        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
-        },
-        {
-          "t": "التسليم",
-          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
-        }
-      ],
-      "starter": [
-        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
-        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
-        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Designer for a minimalist guided journal (Amazon KDP, A5, Canva).\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $128، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$128",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -7766,86 +7850,6 @@
       "auto": true
     },
     {
-      "id": "freelancer-mini-crm-google-sheets-with",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/fastapi/mini-crm-google-sheets-with",
-      "title": "Mini CRM in Google Sheets with website lead capture and alerts",
-      "cat": "برمجة",
-      "budget": 126.0,
-      "budgetText": "$126",
-      "duration": "غير محدد",
-      "bids": 193,
-      "age": "6 days left",
-      "published": "2026-12-24",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I need a simple CRM in Google Sheets. Leads from my website form should be added to the sheet automatically, and the manager should be notified. Scope: - Connect the website form to Google Sheets (Apps Script webhook preferred) - Columns: date, name, phone, email, message, source, status, owner, notes - Statuses: New, Contacted, In progress, Won, Lost - Email notification to the manager for each n",
-      "fit": 43,
-      "summary": "I need a simple CRM in Google Sheets. Leads from my website form should be added to the sheet automatically, and the manager should be notified. Scope: - Connect the website form to Google Sheets (Apps Script webhook preferred) - Columns: date, name, phone, email, message, source, status, owner, notes - Statuses: New, Contacted, In progress, Won, Lost - Email notification to the manager for each n",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 193 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-30",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Mini CRM in Google Sheets with website lead capture and alerts.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $126، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$126",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
       "id": "mostaql-1300638",
       "platform": "مستقل",
       "url": "https://mostaql.com/project/1300638-%D9%85%D9%87%D9%86%D8%AF%D8%B3-%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA-%D9%8A%D8%AD%D8%B6%D8%B1-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%B3%D9%88%D8%B1%D8%B3-%D9%83%D9%88%D8%AF-%D9%88%D9%8A%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1",
@@ -10691,12 +10695,12 @@
     }
   ],
   "last_run": {
-    "found": 285,
-    "added": 20,
-    "skipped": 24,
+    "found": 195,
+    "added": 4,
+    "skipped": 5,
     "counts": {
-      "mostaql": 70,
-      "khamsat": 20,
+      "mostaql": 0,
+      "khamsat": 0,
       "kafiil": 9,
       "freelancer": 146,
       "pph": 40
@@ -10709,6 +10713,9 @@
       "كاف": 5
     },
     "errors": [],
-    "zero": []
+    "zero": [
+      "mostaql",
+      "khamsat"
+    ]
   }
 }
