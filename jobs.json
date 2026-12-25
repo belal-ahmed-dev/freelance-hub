@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:32:37+02:00",
+  "updated": "2026-12-25T21:35:00+00:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -4842,6 +4842,86 @@
       "auto": true
     },
     {
+      "id": "freelancer-python-developer-40883561",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/fastapi/python-developer-40883561",
+      "title": "Python Developer",
+      "cat": "برمجة",
+      "budget": 61.0,
+      "budgetText": "$61",
+      "duration": "غير محدد",
+      "bids": 69,
+      "age": "6 days left",
+      "published": "2026-12-25",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I need help automating repetitive tasks and connecting systems using Python, while also fixing errors or improving performance in an existing FastAPI backend. The work may involve building reliable integrations, improving API efficiency, and resolving issues within the current codebase. Please provide clean, maintainable Python code with clear documentation for any automation workflows, system con",
+      "fit": 40,
+      "summary": "I need help automating repetitive tasks and connecting systems using Python, while also fixing errors or improving performance in an existing FastAPI backend. The work may involve building reliable integrations, improving API efficiency, and resolving issues within the current codebase. Please provide clean, maintainable Python code with clear documentation for any automation workflows, system con",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 69 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-31",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Python Developer.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $61، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$61",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "pph-4535274",
       "platform": "PeoplePerHour",
       "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/erp-crm-development/software-development-4535274",
@@ -7774,86 +7854,6 @@
       "auto": true
     },
     {
-      "id": "freelancer-trading-application-programing-expert",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/python/trading-application-programing-expert",
-      "title": "Trading Application Programing expert",
-      "cat": "برمجة",
-      "budget": 14.0,
-      "budgetText": "$14",
-      "duration": "غير محدد",
-      "bids": 28,
-      "age": "5 days left",
-      "published": "2026-12-24",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I need a solid Python script that connects to my Brokers account through the official API, automates live order execution, and performs the data analysis I normally run by hand. Here&rsquo;s the flow I have in mind: I have code for zerodha broking account, that need to modifyed in mstock broker account Automate Options:(choose by tickbox) candle Buy(Red-Green) Candle Price Jump(Live 10Mins) candle",
-      "fit": 50,
-      "summary": "I need a solid Python script that connects to my Brokers account through the official API, automates live order execution, and performs the data analysis I normally run by hand. Here&rsquo;s the flow I have in mind: I have code for zerodha broking account, that need to modifyed in mstock broker account Automate Options:(choose by tickbox) candle Buy(Red-Green) Candle Price Jump(Live 10Mins) candle",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 28 — منافسة متوسطة، العرض المميز بيفرق.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-29",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Trading Application Programing expert.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $14، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$14",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
       "id": "khamsat-612736",
       "platform": "خمسات",
       "url": "https://khamsat.com/requests/612736-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-10-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8-%D9%85%D8%B3%D8%AA%D9%82%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A2%D9%8A%D9%81%D9%88%D9%86-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%B4%D8%B9%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B1%D8%AF",
@@ -10699,14 +10699,14 @@
     }
   ],
   "last_run": {
-    "found": 283,
-    "added": 20,
-    "skipped": 24,
+    "found": 192,
+    "added": 4,
+    "skipped": 6,
     "counts": {
-      "mostaql": 70,
-      "khamsat": 20,
+      "mostaql": 0,
+      "khamsat": 0,
       "kafiil": 9,
-      "freelancer": 144,
+      "freelancer": 143,
       "pph": 40
     },
     "kept": {
@@ -10717,6 +10717,9 @@
       "كاف": 5
     },
     "errors": [],
-    "zero": []
+    "zero": [
+      "mostaql",
+      "khamsat"
+    ]
   }
 }
