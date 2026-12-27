@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:52:26+00:00",
+  "updated": "2026-12-27T04:36:18+02:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -8,6 +8,86 @@
     "PeoplePerHour"
   ],
   "jobs": [
+    {
+      "id": "freelancer-model-for-dissertation",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/data-analysis/model-for-dissertation",
+      "title": "ML Model for Dissertation",
+      "cat": "برمجة",
+      "budget": 23.0,
+      "budgetText": "$23",
+      "duration": "غير محدد",
+      "bids": 25,
+      "age": "2 days left",
+      "published": "2026-12-27",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "**Python Developer for LearnFlow &mdash; Adaptive Learning Recommendation System (Coding Only)** ## Short description I am building **LearnFlow**, a dissertation project on adaptive learning-path recommendation. I am doing all research design, experiments, and evaluation myself. I need a developer for the **implementation only**. The system has five coding components: 1. **Knowledge base (SQLite)*",
+      "fit": 58,
+      "summary": "**Python Developer for LearnFlow &mdash; Adaptive Learning Recommendation System (Coding Only)** ## Short description I am building **LearnFlow**, a dissertation project on adaptive learning-path recommendation. I am doing all research design, experiments, and evaluation myself. I need a developer for the **implementation only**. The system has five coding components: 1. **Knowledge base (SQLite)*",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 25 — منافسة متوسطة، العرض المميز بيفرق.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-29",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: ML Model for Dissertation.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $23، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$23",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
     {
       "id": "freelancer-robotics-surat-mumbai",
       "platform": "Freelancer",
@@ -89,6 +169,483 @@
       "auto": true
     },
     {
+      "id": "freelancer-platform-development-aws",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/ai-development/platform-development-aws",
+      "title": "AI Platform Development on AWS",
+      "cat": "برمجة",
+      "budget": 599.0,
+      "budgetText": "$599",
+      "duration": "غير محدد",
+      "bids": 200,
+      "age": "3 days left",
+      "published": "2026-12-27",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I need an AI-based platform developed using Python and React, deployed on AWS, with thorough quality checks and AI integration throughout the solution. The platform will support routing intelligence, CRM workflows, supply chain logistics, and documentation processes. A key initial focus is documentation search, creation, and updates, with the remaining scope and workflow details to be discussed. T",
+      "fit": 53,
+      "summary": "I need an AI-based platform developed using Python and React, deployed on AWS, with thorough quality checks and AI integration throughout the solution. The platform will support routing intelligence, CRM workflows, supply chain logistics, and documentation processes. A key initial focus is documentation search, creation, and updates, with the remaining scope and workflow details to be discussed. T",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 200 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-30",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: AI Platform Development on AWS.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $599، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$599",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-build-jarvis-analytics-assistant",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/data-analytics/build-jarvis-analytics-assistant",
+      "title": "Build Jarvis AI Analytics Assistant",
+      "cat": "برمجة",
+      "budget": 264.0,
+      "budgetText": "$264",
+      "duration": "غير محدد",
+      "bids": 96,
+      "age": "3 days left",
+      "published": "2026-12-27",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I want to develop a professional, scalable, and customizable web-based AI data analytics assistant called &ldquo;Jarvis,&rdquo; designed primarily for data analysts who work with Excel, SQL, and Power BI. Jarvis should allow users to upload and analyze Excel, CSV, and other datasets, with initial support for Excel, CSV, and SQL databases. The application should automatically clean and preprocess d",
+      "fit": 53,
+      "summary": "I want to develop a professional, scalable, and customizable web-based AI data analytics assistant called &ldquo;Jarvis,&rdquo; designed primarily for data analysts who work with Excel, SQL, and Power BI. Jarvis should allow users to upload and analyze Excel, CSV, and other datasets, with initial support for Excel, CSV, and SQL databases. The application should automatically clean and preprocess d",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 96 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2026-12-30",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Build Jarvis AI Analytics Assistant.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $264، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$264",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "freelancer-quantum-optics-multiphoton-entanglement",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/quantum/quantum-optics-multiphoton-entanglement",
+      "title": "Quantum Optics &ndash; Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation",
+      "cat": "برمجة",
+      "budget": 130.0,
+      "budgetText": "$130",
+      "duration": "غير محدد",
+      "bids": 75,
+      "age": "5 days left",
+      "published": "2026-12-27",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "Quantum Optics &ndash; Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation I am looking for an experienced researcher specializing in quantum optics and nonlinear optics to carry out theoretical research extensions, mathematical derivations, and numerical simulations. The research focuses on multiphoton GHZ and W state generation based on path encoding and time multiplexi",
+      "fit": 43,
+      "summary": "Quantum Optics &ndash; Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation I am looking for an experienced researcher specializing in quantum optics and nonlinear optics to carry out theoretical research extensions, mathematical derivations, and numerical simulations. The research focuses on multiphoton GHZ and W state generation based on path encoding and time multiplexi",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 75 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2027-01-01",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Quantum Optics &ndash; Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $130، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$130",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "pph-4535435",
+      "platform": "PeoplePerHour",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/fix-a-php-contact-form-validation-bug-4535435",
+      "title": "Fix a PHP contact form validation bug",
+      "cat": "برمجة",
+      "budget": 50.0,
+      "budgetText": "$50",
+      "duration": "غير محدد",
+      "bids": 65,
+      "age": "7 days ago",
+      "published": "2026-12-27",
+      "type": "غير محدد",
+      "client": {
+        "name": "by James M",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "We have a small PHP contact form on our company website that sometimes fails to validate email addresses and shows a blank page. I need an experienced PHP developer to inspect the mail submission logic, correct the validation rules and confirm the form sends correctly on our staging server. Access will be provided via our test environment. The task should be quick for someone familiar with PHP for",
+      "fit": 40,
+      "summary": "We have a small PHP contact form on our company website that sometimes fails to validate email addresses and shows a blank page. I need an experienced PHP developer to inspect the mail submission logic, correct the validation rules and confirm the form sends correctly on our staging server. Access will be provided via our test environment. The task should be quick for someone familiar with PHP for",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 65 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Fix a PHP contact form validation bug.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $50، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$50",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "pph-4535711",
+      "platform": "PeoplePerHour",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/e-commerce-cms-development/shopify-website-completion-store-setup-4535711",
+      "title": "Shopify Website Completion & Store Setup",
+      "cat": "برمجة",
+      "budget": 38.0,
+      "budgetText": "$38",
+      "duration": "غير محدد",
+      "bids": 68,
+      "age": "3 days ago",
+      "published": "2026-12-27",
+      "type": "غير محدد",
+      "client": {
+        "name": "by Zoya W",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "Shopify Website Completion & Store Setup I am looking for an experienced Shopify freelancer to complete an existing website for a premium herbal and holistic wellness brand. The Shopify store, theme, branding, logos and product label designs are already established. Scope of work: - Complete website design, layout, navigation and mobile optimisation. - Set up approximately 12–15 product listings a",
+      "fit": 39,
+      "summary": "Shopify Website Completion & Store Setup I am looking for an experienced Shopify freelancer to complete an existing website for a premium herbal and holistic wellness brand. The Shopify store, theme, branding, logos and product label designs are already established. Scope of work: - Complete website design, layout, navigation and mobile optimisation. - Set up approximately 12–15 product listings a",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 68 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Shopify Website Completion & Store Setup.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $38، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$38",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "pph-4535274",
+      "platform": "PeoplePerHour",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/erp-crm-development/software-development-4535274",
+      "title": "Software Development",
+      "cat": "برمجة",
+      "budget": 38.0,
+      "budgetText": "$38",
+      "duration": "غير محدد",
+      "bids": 81,
+      "age": "9 days ago",
+      "published": "2026-12-27",
+      "type": "غير محدد",
+      "client": {
+        "name": "by Jonny A",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "LB Waste Management is a rapidly growing UK-based waste management brokerage. We are looking for an experienced full stack software developer to support the ongoing development, maintenance and enhancement of our bespoke CRM and business management system, LEO. LEO is an established, live, business-critical platform managing our sales, customer management, order processing, finance, supply chain a",
+      "fit": 39,
+      "summary": "LB Waste Management is a rapidly growing UK-based waste management brokerage. We are looking for an experienced full stack software developer to support the ongoing development, maintenance and enhancement of our bespoke CRM and business management system, LEO. LEO is an established, live, business-critical platform managing our sales, customer management, order processing, finance, supply chain a",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 81 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Software Development.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $38، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$38",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "khamsat-612830",
       "platform": "خمسات",
       "url": "https://khamsat.com/requests/612830-%D9%85%D8%AD%D8%AA%D8%A7%D8%AC-%D8%B3%D9%8A%D8%B1%D9%81%D8%B1-%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D9%8A",
@@ -152,6 +709,85 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: محتاج سيرفر امريكي.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "غير معلن",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "pph-4535700",
+      "platform": "PeoplePerHour",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-design-and-migration-4535700",
+      "title": "Website design and migration",
+      "cat": "برمجة",
+      "budget": 1.1,
+      "budgetText": "$1.1",
+      "duration": "غير محدد",
+      "bids": 121,
+      "age": "4 days ago",
+      "published": "2026-12-27",
+      "type": "غير محدد",
+      "client": {
+        "name": "by Aga P",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "We are a small local service business in Europe. Our website is built with Hostinger Website Builder and already performs well in Google. We need it rebuilt in WordPress, on the same domain and still hosted with Hostinger, without losing our search rankings. The new site must also be ready for AI search, such as Google&#x27;s AI results, ChatGPT and Perplexity. WHAT YOU WILL DO - Review the curren",
+      "fit": 26,
+      "summary": "We are a small local service business in Europe. Our website is built with Hostinger Website Builder and already performs well in Google. We need it rebuilt in WordPress, on the same domain and still hosted with Hostinger, without losing our search rankings. The new site must also be ready for AI search, such as Google&#x27;s AI results, ChatGPT and Perplexity. WHAT YOU WILL DO - Review the curren",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 121 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Website design and migration.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $1.1، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$1.1",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -553,6 +1189,164 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: Illustrator for a funny children&#x27;s activity book (no AI art).\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $321، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$321",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "mostaql-1301114",
+      "platform": "مستقل",
+      "url": "https://mostaql.com/project/1301114-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AF%D8%B1%D8%AF%D8%B4%D8%A9",
+      "title": "تطبيق دردشة",
+      "cat": "تصميم وصور",
+      "budget": 2500.0,
+      "budgetText": "$2500 مبلغ ثابت",
+      "duration": "15 يوم",
+      "bids": 32,
+      "age": "منذ 5 ساعات",
+      "published": "2026-12-26",
+      "type": "مبلغ ثابت",
+      "client": {
+        "name": "حمص ا.",
+        "role": "",
+        "since": "29 سبتمبر 2026",
+        "hire": "0.00%",
+        "open": ""
+      },
+      "snippet": "الشروط والتفاصيل الكاملة لتطبيق غرف الدردشة للأندرويد: 1. واجهة وتصميم التطبيق (UI/UX): - قالب الرسائل الثابت (Bubbles) مستطيل بزوايا دائرية. - عرض الصور الشخصية (Avatars) كمربعات بزوايا دائرية. - إظهار توقيت الرسائل جهة اليسار دائما. - شريط أدوات علوي بأزرار سريعة باللون الأزرق (إشعارات، قائمة الغرف، ملف شخصي، بريد، طلبات). - حقل سفلي ممتد لإرسال الرسائل والإيموجي والملفات مع نسخ الاسم السريع عند الضغط عليه. - إضافة ميزة وقائمة المتصلين لرؤية ال...",
+      "description": "",
+      "fit": 70,
+      "summary": "الشروط والتفاصيل الكاملة لتطبيق غرف الدردشة للأندرويد: 1. واجهة وتصميم التطبيق (UI/UX): - قالب الرسائل الثابت (Bubbles) مستطيل بزوايا دائرية. - عرض الصور الشخصية (Avatars) كمربعات بزوايا دائرية. - إظهار توقيت الرسائل جهة اليسار دائما. - شريط أدوات علوي بأزرار سريعة باللون الأزرق (إشعارات، قائمة الغرف، ملف شخصي، بريد، طلبات). - حقل سفلي ممتد لإرسال الرسائل والإيموجي والملفات مع نسخ الاسم السريع…",
+      "fitWhy": [
+        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
+        "عدد العروض 32 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
+        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
+        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
+        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
+        },
+        {
+          "t": "التسليم",
+          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
+        }
+      ],
+      "starter": [
+        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
+        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
+        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
+      ],
+      "deadline": "2027-01-10",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: تطبيق دردشة.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $2500 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$2500 مبلغ ثابت",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "mostaql-1300998",
+      "platform": "مستقل",
+      "url": "https://mostaql.com/project/1300998-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D8%B9%D9%84%D9%89-appsheet-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D9%81%D8%B1%D9%88%D8%B9-%D9%88%D9%85%D8%B5%D9%86%D8%B9",
+      "title": "تطوير نظام إدارة تشغيل متكامل على AppSheet لشركة حلويات (فروع ومصنع)",
+      "cat": "برمجة",
+      "budget": 10000.0,
+      "budgetText": "$10000 مبلغ ثابت",
+      "duration": "90 يوم",
+      "bids": 45,
+      "age": "منذ 16 ساعة",
+      "published": "2026-12-26",
+      "type": "مبلغ ثابت",
+      "client": {
+        "name": "المختصر ا.",
+        "role": "",
+        "since": "26 ديسمبر 2026",
+        "hire": "لم يحسب بعد",
+        "open": ""
+      },
+      "snippet": "نبحث عن مطور AppSheet محترف، يقدم عرض سعر ومدة لبناء نظام تشغيل متكامل لشركة حلويات عندها 5 فروع ومصنع مركزي. النظام مبني على Google Sheets، ويتكون من 6 تطبيقات مترابطة: 1. طلبات الفروع اليومية: الفرع يطلب من المصنع بأسلوب سلة مشتريات، ويختار القسم ثم الصنف بالصور. فيه وقت قفل يومي قابل للتعديل، وأوامر إنتاج لكل قسم بصيغة PDF، وشاشة تحميل للسائق فيها الأوزان الفعلية وخصم وزن الصحن. ويصدر لبرنامج محاسبي بملف Excel، وفيه تسجيل فتح الفرع بالصورة وال...",
+      "description": "نبحث عن مطور AppSheet محترف، يقدم عرض سعر ومدة لبناء نظام تشغيل متكامل لشركة حلويات عندها 5 فروع ومصنع مركزي. النظام مبني على Google Sheets، ويتكون من 6 تطبيقات مترابطة: 1. طلبات الفروع اليومية: الفرع يطلب من المصنع بأسلوب سلة مشتريات، ويختار القسم ثم الصنف بالصور. فيه وقت قفل يومي قابل للتعديل، وأوامر إنتاج لكل قسم بصيغة PDF، وشاشة تحميل للسائق فيها الأوزان الفعلية وخصم وزن الصحن. ويصدّر لبرنامج محاسبي بملف Excel، وفيه تسجيل فتح الفرع بالصورة والموقع، والمرتجعات. 2. حجوزات العملاء: حجوزات بمواعيد تسليم، وعرابين ودفعات بالكاش والشبكة والتحويل مع صورة الإيصال. تفاصيل كيك بالصور، وعروض صحون، وتوجيه كل صنف لقسمه في المصنع، وطاقة إنتاجية يومية. 3. التقفيل اليومي والعهد: تقفيل يومي لكل فرع فيه فواتير ودفعات، واستلام السائق للعهدة برقم سري وتوقيع. استلام الإدارة بالعد الأعمى، ثم اعتماد المحاسب، وفيه سجل تدقيق. 4. المستودع: خامات بماركات متعددة، وسندات استلام وصرف للأقسام بتوقيع ورقم سري، وجرد، وطلبات شراء. فيه تنبيهات نواقص، وباركود، ونقل بين المستودعات. 5. الرقابة والجودة: زيارات تفتيش للفروع ببنود موحدة وصور للمخالفات، ونتيجة وتقرير لكل زيارة، ومهام تصحيح. 6. الدليل التشغيلي: وصفات لكل قسم، وخطوات تشغيل، ومعايير جودة، وحساب تكلفة المنتج من أسعار الخامات. المطلوب في العرض: - سعر كل تطبي",
+      "fit": 70,
+      "summary": "نبحث عن مطور AppSheet محترف، يقدم عرض سعر ومدة لبناء نظام تشغيل متكامل لشركة حلويات عندها 5 فروع ومصنع مركزي. النظام مبني على Google Sheets، ويتكون من 6 تطبيقات مترابطة: 1. طلبات الفروع اليومية: الفرع يطلب من المصنع بأسلوب سلة مشتريات، ويختار القسم ثم الصنف بالصور. فيه وقت قفل يومي قابل للتعديل، وأوامر إنتاج لكل قسم بصيغة PDF، وشاشة تحميل للسائق فيها الأوزان الفعلية وخصم وزن الصحن. ويصدر لبرنامج…",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 45 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2027-03-26",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: تطوير نظام إدارة تشغيل متكامل على AppSheet لشركة حلويات (فروع ومصنع).\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $10000 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$10000 مبلغ ثابت",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -2081,6 +2875,83 @@
       "auto": true
     },
     {
+      "id": "mostaql-1300584",
+      "platform": "مستقل",
+      "url": "https://mostaql.com/project/1300584-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%B4%D8%B9%D8%A7%D8%B1-%D9%88%D9%87%D9%88%D9%8A%D8%A9-%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D9%83%D8%AA%D8%A7%D8%A8-%D9%82%D9%88%D8%A7%D9%84%D8%A8-%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7",
+      "title": "تطوير شعار وهوية بصرية متكاملة لأكاديمية كتاب + قوالب سوشيال ميديا",
+      "cat": "تصميم وصور",
+      "budget": 100.0,
+      "budgetText": "$100 مبلغ ثابت",
+      "duration": "10 أيام",
+      "bids": 45,
+      "age": "منذ 14 ساعة",
+      "published": "2026-12-26",
+      "type": "مبلغ ثابت",
+      "client": {
+        "name": "Ketab A.",
+        "role": "",
+        "since": "19 أغسطس 2025",
+        "hire": "0.00%",
+        "open": ""
+      },
+      "snippet": "السلام عليكم ورحمة الله وبركاته، نبحث في أكاديمية كتاب (أكاديمية متخصصة في تحفيظ القرآن الكريم وتعليم اللغة العربية للعرب أونلاين) عن مصمم/ة جرافيك محترف لتطوير هويتنا البصرية. المطلوب تنفيذه في هذا المشروع: 1. تطوير الشعار الحالي (Logo): تحديث الشعار ليكون عصريا، بسيطا، ويعكس الطابع التعليمي والإسلامي الراقي. 2. دليل الهوية البصرية (Brand Identity): تحديد باليت الألوان، الخطوط الرسمية (العربية والإنجليزية)، وعناصر التصميم المميزة للأكاديمية. 3. ...",
+      "description": "السلام عليكم ورحمة الله وبركاته، نبحث في أكاديمية كتاب (أكاديمية متخصصة في تحفيظ القرآن الكريم وتعليم اللغة العربية للعرب أونلاين) عن مصمم/ة جرافيك محترف لتطوير هويتنا البصرية. المطلوب تنفيذه في هذا المشروع: 1. تطوير الشعار الحالي (Logo): تحديث الشعار ليكون عصرياً، بسيطاً، ويعكس الطابع التعليمي والإسلامي الراقي. 2. دليل الهوية البصرية (Brand Identity): تحديد باليت الألوان، الخطوط الرسمية (العربية والإنجليزية)، وعناصر التصميم المميزة للأكاديمية. 3. تصاميم السوشيال ميديا: تصميم (6 إلى 8) قوالب وبوسترات إعلانية وتعريفية احترافية قابلة للتعديل (بصيغة مفتوحة المصدر) لمخاطبة أولياء الأمور في دول الخليج . نظام العمل والميزانية: * مرونة في الميزانية: الميزانية الموضوعة استرشادية، ولا مانع لدينا من زيادتها والاتفاق على سعر أعلى يتناسب مع كفاءة المصمم وجودة أعماله السابقة. * تعاقد شهري مستمر: المصمم الذي سيثبت كفاءته والتزامه في هذا المشروع ستكون له الأولوية للتعاقد الشهري المستمر براتب/باقة شهرية متفق عليها لإدارة تصاميم ومنشورات الأكاديمية (وإنتاج الفيديوهات القصيرة إن وُجدت خبرة في المونتاج). شروط أساسية للتقديم: * الأولوية القصوى لمن لديه سابقة أعمال في نفس المجال (تصميم هويات بصرية أو بوسترات سوشيال ميديا لأكاديميات تحفيظ القرآن الكريم، تعليم اللغة العربية، أو المنصات التعليمية). * يُرج",
+      "fit": 59,
+      "summary": "السلام عليكم ورحمة الله وبركاته، نبحث في أكاديمية كتاب (أكاديمية متخصصة في تحفيظ القرآن الكريم وتعليم اللغة العربية للعرب أونلاين) عن مصمم/ة جرافيك محترف لتطوير هويتنا البصرية. المطلوب تنفيذه في هذا المشروع: 1. تطوير الشعار الحالي (Logo): تحديث الشعار ليكون عصريا، بسيطا، ويعكس الطابع التعليمي والإسلامي الراقي. 2. دليل الهوية البصرية (Brand Identity): تحديد باليت الألوان، الخطوط الرسمية (العربية…",
+      "fitWhy": [
+        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
+        "عدد العروض 45 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
+        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
+        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
+        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
+        },
+        {
+          "t": "التسليم",
+          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
+        }
+      ],
+      "starter": [
+        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
+        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
+        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
+      ],
+      "deadline": "2027-01-05",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: تطوير شعار وهوية بصرية متكاملة لأكاديمية كتاب + قوالب سوشيال ميديا.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $100 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$100 مبلغ ثابت",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "khamsat-612797",
       "platform": "خمسات",
       "url": "https://khamsat.com/requests/612797-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D8%B9%D8%B1%D8%B6-%D8%AA%D9%82%D8%AF%D9%8A%D9%85%D9%8A-%D9%85%D9%88%D8%AC%D9%87-%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA",
@@ -2292,6 +3163,166 @@
         "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
       ],
       "proposal": "السلام عليكم،\n\nقرأت طلبك: شخص يعمل علي وصف وتصميم واخراج كتاب.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "غير معلن",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "mostaql-1301006",
+      "platform": "مستقل",
+      "url": "https://mostaql.com/project/1301006-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%88%D9%8A%D8%A8-%D8%B9%D8%B1%D8%A8%D9%8A-%D9%84%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1-%D9%88%D8%AC%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D9%85%D8%B9-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83",
+      "title": "إنشاء تطبيق ويب عربي لحاسبة تسعير وجبات المطاعم مع نظام اشتراك",
+      "cat": "برمجة",
+      "budget": 500.0,
+      "budgetText": "$500 مبلغ ثابت",
+      "duration": "21 يوم",
+      "bids": 98,
+      "age": "منذ 15 ساعة",
+      "published": "2026-12-26",
+      "type": "مبلغ ثابت",
+      "client": {
+        "name": "Saleh S.",
+        "role": "",
+        "since": "26 ديسمبر 2026",
+        "hire": "لم يحسب بعد",
+        "open": ""
+      },
+      "snippet": "أرغب في بناء تطبيق ويب بسيط ومتجاوب مع الجوال والكمبيوتر باللغة العربية (واجهة احترافية ونظيفة) ليكون أداة تساعد أصحاب المطاعم والأسر المنتجة على تسعير الوجبات.",
+      "description": "أرغب في بناء تطبيق ويب بسيط ومتجاوب مع الجوال والكمبيوتر باللغة العربية (واجهة احترافية ونظيفة) ليكون أداة تساعد أصحاب المطاعم والأسر المنتجة على تسعير الوجبات.",
+      "fit": 58,
+      "summary": "أرغب في بناء تطبيق ويب بسيط ومتجاوب مع الجوال والكمبيوتر باللغة العربية (واجهة احترافية ونظيفة) ليكون أداة تساعد أصحاب المطاعم والأسر المنتجة على تسعير الوجبات.",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 98 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2027-01-16",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: إنشاء تطبيق ويب عربي لحاسبة تسعير وجبات المطاعم مع نظام اشتراك.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $500 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$500 مبلغ ثابت",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "khamsat-612813",
+      "platform": "خمسات",
+      "url": "https://khamsat.com/requests/612813-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%83%D8%A7%D8%AA%D8%A8-%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D9%88%D9%88%D8%B1%D8%AF-%D8%A8%D8%B1%D9%8A%D8%B3-%D8%B4%D9%87%D8%B1%D9%8A",
+      "title": "مطلوب كاتب مقالات توظيف موقع وورد بريس شهري",
+      "cat": "برمجة",
+      "budget": null,
+      "budgetText": "غير معلن",
+      "duration": "غير محدد",
+      "bids": 6,
+      "age": "منذ 9 ساعات",
+      "published": "2026-12-26",
+      "type": "غير محدد",
+      "client": {
+        "name": "Mmd S",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "",
+      "fit": 58,
+      "summary": "مطلوب كاتب مقالات توظيف موقع وورد بريس شهري",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 6 — منافسة قليلة، دي فرصة تبعتها بسرعة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: مطلوب كاتب مقالات توظيف موقع وورد بريس شهري.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "غير معلن",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
@@ -4124,85 +5155,6 @@
       "auto": true
     },
     {
-      "id": "pph-4535871",
-      "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/software-testing/android-app-tester-needed-no-experience-required-4535871",
-      "title": "Android App Tester Needed – No Experience Required",
-      "cat": "برمجة",
-      "budget": 1.3,
-      "budgetText": "$1.3",
-      "duration": "غير محدد",
-      "bids": 31,
-      "age": "a day ago",
-      "published": "2026-12-26",
-      "type": "غير محدد",
-      "client": {
-        "name": "by Sergey D",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "We are seeking Android users to test a mobile app and provide clear, honest feedback. No previous testing experience is required; anyone with an Android phone is welcome. Install the app, explore its features, and check that everything works as expected. Report any bugs, crashes, performance issues, or confusing screens in concise notes, adding screenshots where helpful. Your observations will hel",
-      "fit": 50,
-      "summary": "We are seeking Android users to test a mobile app and provide clear, honest feedback. No previous testing experience is required; anyone with an Android phone is welcome. Install the app, explore its features, and check that everything works as expected. Report any bugs, crashes, performance issues, or confusing screens in concise notes, adding screenshots where helpful. Your observations will hel",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 31 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Android App Tester Needed – No Experience Required.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $1.3، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$1.3",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
       "id": "khamsat-612825",
       "platform": "خمسات",
       "url": "https://khamsat.com/requests/612825-%D9%83%D8%AA%D8%A7%D8%A8%D8%A9-%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D8%B5%D8%AD%D9%89",
@@ -4440,6 +5392,318 @@
       "auto": true
     },
     {
+      "id": "khamsat-612828",
+      "platform": "خمسات",
+      "url": "https://khamsat.com/requests/612828-%D8%A7%D8%B9%D9%84%D8%A7%D9%86-%D8%B9-vk-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A",
+      "title": "اعلان ع vk الروسي",
+      "cat": "برمجة",
+      "budget": null,
+      "budgetText": "غير معلن",
+      "duration": "غير محدد",
+      "bids": null,
+      "age": "منذ 4 ساعات",
+      "published": "2026-12-26",
+      "type": "غير محدد",
+      "client": {
+        "name": "Boles E",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "",
+      "fit": 50,
+      "summary": "اعلان ع vk الروسي",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: اعلان ع vk الروسي.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "غير معلن",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "khamsat-612827",
+      "platform": "خمسات",
+      "url": "https://khamsat.com/requests/612827-%D8%B4%D8%AE%D8%B5-%D9%8A%D8%AA%D9%84%D8%A7%D9%82%D9%8A-%D8%A7%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D8%AF%D8%B3%D9%86%D8%B3-%D8%A7%D9%88-%D9%8A%D9%88%D8%AA%D9%8A%D9%88%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA",
+      "title": "شخص يتلاقي ارباح ادسنس او يوتيوب في الامارات",
+      "cat": "برمجة",
+      "budget": null,
+      "budgetText": "غير معلن",
+      "duration": "غير محدد",
+      "bids": null,
+      "age": "منذ 4 ساعات",
+      "published": "2026-12-26",
+      "type": "غير محدد",
+      "client": {
+        "name": "ابو ا",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "",
+      "fit": 50,
+      "summary": "شخص يتلاقي ارباح ادسنس او يوتيوب في الامارات",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: شخص يتلاقي ارباح ادسنس او يوتيوب في الامارات.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "غير معلن",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "khamsat-612826",
+      "platform": "خمسات",
+      "url": "https://khamsat.com/requests/612826-%D8%B4%D9%8A%D9%84%D9%87-%D9%82%D8%B2%D9%88%D8%B9%D9%8A-%D8%B9%D9%86%D8%AF%D9%8A-%D9%83%D9%84%D9%85%D8%A7%D8%AA-%D8%A3%D8%A8%D9%8A-%D9%84%D8%AD%D9%86",
+      "title": "شيله قزوعي عندي كلمات أبي لحن",
+      "cat": "برمجة",
+      "budget": null,
+      "budgetText": "غير معلن",
+      "duration": "غير محدد",
+      "bids": null,
+      "age": "منذ 5 ساعات",
+      "published": "2026-12-26",
+      "type": "غير محدد",
+      "client": {
+        "name": "Kk K",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "",
+      "fit": 50,
+      "summary": "شيله قزوعي عندي كلمات أبي لحن",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: شيله قزوعي عندي كلمات أبي لحن.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "غير معلن",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "khamsat-612816",
+      "platform": "خمسات",
+      "url": "https://khamsat.com/requests/612816-%D8%B4%D8%AE%D8%B5-%D9%8A%D8%B5%D9%81-%D9%88%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%A5%D8%AE%D8%B1%D8%A7%D8%AC-%D9%83%D8%AA%D8%A7%D8%A8",
+      "title": "شخص يصف وتصميم وإخراج كتاب",
+      "cat": "تصميم وصور",
+      "budget": null,
+      "budgetText": "غير معلن",
+      "duration": "غير محدد",
+      "bids": null,
+      "age": "منذ 9 ساعات",
+      "published": "2026-12-26",
+      "type": "غير محدد",
+      "client": {
+        "name": "Mohamed A",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "",
+      "fit": 50,
+      "summary": "شخص يصف وتصميم وإخراج كتاب",
+      "fitWhy": [
+        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
+        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
+        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
+        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
+        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
+        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
+        },
+        {
+          "t": "التسليم",
+          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
+        }
+      ],
+      "starter": [
+        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
+        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
+        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: شخص يصف وتصميم وإخراج كتاب.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "غير معلن",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "kafiil-27004",
       "platform": "كاف",
       "url": "https://kafiil.com/project/27004-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%A8%D9%88%D8%AA-%D8%B3%D8%B1%D9%81%D8%B1-1",
@@ -4520,31 +5784,32 @@
       "auto": true
     },
     {
-      "id": "pph-4535302",
-      "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/systems-engineer-critical-infrastructure-secure-system-4535302",
-      "title": "Systems Engineer – Critical Infrastructure & Secure Systems",
+      "id": "mostaql-1301123",
+      "platform": "مستقل",
+      "url": "https://mostaql.com/project/1301123-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+      "title": "موقع الكتروني",
       "cat": "برمجة",
-      "budget": 32.0,
-      "budgetText": "$32",
+      "budget": 250.0,
+      "budgetText": "$250 مبلغ متجدد",
       "duration": "غير محدد",
-      "bids": 11,
-      "age": "5 days ago",
+      "bids": 76,
+      "age": "منذ 5 ساعات",
       "published": "2026-12-26",
-      "type": "غير محدد",
+      "type": "عقد متجدد",
       "client": {
-        "name": "by Stefan K",
+        "name": "Loai M.",
         "role": "",
-        "since": "",
-        "hire": "",
+        "since": "26 ديسمبر 2026",
+        "hire": "لم يحسب بعد",
         "open": ""
       },
-      "snippet": "Project Overview We are seeking an experienced Senior Systems Engineer to support the design, development, and implementation of secure, scalable, and reliable systems, with a focus on critical infrastructure, system architecture, backend engineering, and enterprise-level technology solutions. Priority Requirement - Criminal Record Verification - Government-issued criminal record documentation is ",
-      "fit": 47,
-      "summary": "Project Overview We are seeking an experienced Senior Systems Engineer to support the design, development, and implementation of secure, scalable, and reliable systems, with a focus on critical infrastructure, system architecture, backend engineering, and enterprise-level technology solutions. Priority Requirement - Criminal Record Verification - Government-issued criminal record documentation is",
+      "snippet": "أبحث عن مطور لإنشاء متجر إلكتروني لبيع الألعاب وإكسسوارات البلايستيشن (مثل أيادي التحكم والألعاب والسماعات)، بتصميم عصري متجاوب مع الجوال والكمبيوتر.",
+      "description": "أبحث عن مطور لإنشاء متجر إلكتروني لبيع الألعاب وإكسسوارات البلايستيشن (مثل أيادي التحكم والألعاب والسماعات)، بتصميم عصري متجاوب مع الجوال والكمبيوتر.",
+      "fit": 48,
+      "summary": "أبحث عن مطور لإنشاء متجر إلكتروني لبيع الألعاب وإكسسوارات البلايستيشن (مثل أيادي التحكم والألعاب والسماعات)، بتصميم عصري متجاوب مع الجوال والكمبيوتر.",
       "fitWhy": [
         "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 11 — منافسة متوسطة، العرض المميز بيفرق.",
+        "عدد العروض 76 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
         "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
       ],
       "questions": [
@@ -4580,9 +5845,9 @@
         "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
         "أي مفاتيح API في متغيرات بيئة، مش في الكود."
       ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Systems Engineer – Critical Infrastructure & Secure Systems.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $32، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: موقع الكتروني.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $250 مبلغ متجدد، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
-        "suggest": "$32",
+        "suggest": "$250 مبلغ متجدد",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -4663,85 +5928,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: Build Python API Workflow Automation -- 2.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $221، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$221",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "pph-4535366",
-      "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/cms-development/website-updates-4535366",
-      "title": "Website Updates",
-      "cat": "برمجة",
-      "budget": 128.0,
-      "budgetText": "$128",
-      "duration": "غير محدد",
-      "bids": 85,
-      "age": "7 days ago",
-      "published": "2026-12-26",
-      "type": "غير محدد",
-      "client": {
-        "name": "by Mark H",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I have used a company (Nettl) to manage my website, but the quote for some web updates they said would be approx. 2 hours was ridiculous I am looking for a better price. I will detail the changes below. I assume I will need some log-in details to work on it, so you will also need to tell me what I will need to request from Nettl. My website is www.hookways.co.uk Please update the Hookways catering",
-      "fit": 43,
-      "summary": "I have used a company (Nettl) to manage my website, but the quote for some web updates they said would be approx. 2 hours was ridiculous I am looking for a better price. I will detail the changes below. I assume I will need some log-in details to work on it, so you will also need to tell me what I will need to request from Nettl. My website is www.hookways.co.uk Please update the Hookways catering",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 85 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Website Updates.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $128، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$128",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -5062,85 +6248,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: AI Body Measurement System Development.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $121، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$121",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "pph-4535412",
-      "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/upload-my-website-to-the-domain-name-4535412",
-      "title": "Upload my website to the domain name",
-      "cat": "برمجة",
-      "budget": 80.0,
-      "budgetText": "$80",
-      "duration": "غير محدد",
-      "bids": 66,
-      "age": "6 days ago",
-      "published": "2026-12-26",
-      "type": "غير محدد",
-      "client": {
-        "name": "by Ansar A",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I need someone to upload my 8 chatgpt websites onto my domain names hosted with 123 reg",
-      "fit": 41,
-      "summary": "I need someone to upload my 8 chatgpt websites onto my domain names hosted with 123 reg",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 66 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Upload my website to the domain name.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $80، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$80",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -5858,86 +6965,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: Build Integrated Bullion Trading Platform.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $297، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$297",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-linux",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/nodejs/linux",
-      "title": "تطوير بوت اتصال غرفة Linux",
-      "cat": "برمجة",
-      "budget": 135.0,
-      "budgetText": "$135",
-      "duration": "غير محدد",
-      "bids": 123,
-      "age": "4 days left",
-      "published": "2026-12-26",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "أحتاج تطوير بوت باستخدام Python أو Node.js يعمل على سيرفر Linux أو بيئة طرفية، للاتصال بغرفة عبر البروتوكول المباشر دون استخدام محاكي أندرويد. المطلوب أن يبقى البوت متصلاً فقط مع إعادة الاتصال تلقائياً عند انقطاع الشبكة أو انتهاء الجلسة، مع سجل Logs واضح يوضح حالات الاتصال والفصل وأسباب أي فشل. لا تتوفر لدي حالياً معلومات كافية عن طريقة الاتصال أو البروتوكول، لذلك أحتاج تحديد آلية الاتصال المناسبة",
-      "fit": 31,
-      "summary": "أحتاج تطوير بوت باستخدام Python أو Node.js يعمل على سيرفر Linux أو بيئة طرفية، للاتصال بغرفة عبر البروتوكول المباشر دون استخدام محاكي أندرويد. المطلوب أن يبقى البوت متصلاً فقط مع إعادة الاتصال تلقائياً عند انقطاع الشبكة أو انتهاء الجلسة، مع سجل Logs واضح يوضح حالات الاتصال والفصل وأسباب أي فشل. لا تتوفر لدي حالياً معلومات كافية عن طريقة الاتصال أو البروتوكول، لذلك أحتاج تحديد آلية الاتصال المناسبة",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 123 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-30",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: تطوير بوت اتصال غرفة Linux.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $135، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$135",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -6899,86 +7926,6 @@
       "auto": true
     },
     {
-      "id": "freelancer-recreate-indian-momentum-stock-screener",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/data-analysis/recreate-indian-momentum-stock-screener",
-      "title": "Recreate Indian Momentum Stock Screener",
-      "cat": "برمجة",
-      "budget": 128.0,
-      "budgetText": "$128",
-      "duration": "غير محدد",
-      "bids": 42,
-      "age": "6 days left",
-      "published": "2026-12-25",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I need an existing spreadsheet reverse engineered and recreated for identifying explosive momentum stocks in the Indian stock market. The recreated tool must match the original spreadsheet&rsquo;s calculations, logic, and signals exactly. You may deliver the finished solution as a Python program, Excel spreadsheet, or Google Sheet. If using Python, it should pull Indian stock price and volume data",
-      "fit": 60,
-      "summary": "I need an existing spreadsheet reverse engineered and recreated for identifying explosive momentum stocks in the Indian stock market. The recreated tool must match the original spreadsheet&rsquo;s calculations, logic, and signals exactly. You may deliver the finished solution as a Python program, Excel spreadsheet, or Google Sheet. If using Python, it should pull Indian stock price and volume data",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 42 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-31",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Recreate Indian Momentum Stock Screener.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $128، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$128",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
       "id": "mostaql-1300846",
       "platform": "مستقل",
       "url": "https://mostaql.com/project/1300846-%D8%A7%D8%AE%D8%B1%D8%A7%D8%AC-%D9%88%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%84%D9%85%D8%AF%D8%A9-%D8%AF%D9%82%D8%A7%D8%A6%D9%82",
@@ -7040,166 +7987,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: اخراج وتصميم فيديو لمدة ٣ دقائق.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $250 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$250 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-set-hostinger-vps-hosting",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/virtual-private-server/set-hostinger-vps-hosting",
-      "title": "Set Up Hostinger VPS Hosting",
-      "cat": "برمجة",
-      "budget": 10.0,
-      "budgetText": "$10",
-      "duration": "غير محدد",
-      "bids": 23,
-      "age": "6 days left",
-      "published": "2026-12-25",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I have purchased a Hostinger VPS running Ubuntu and need it configured to move my projects from shared hosting. My projects use MySQL databases, Python Flask APIs, React Vite frontends, and PHP websites. I need the VPS set up to support all of these, including Python Flask API with MySQL, React Vite frontend with Python Flask API, and PHP website with MySQL. Please deploy at least one complete pro",
-      "fit": 58,
-      "summary": "I have purchased a Hostinger VPS running Ubuntu and need it configured to move my projects from shared hosting. My projects use MySQL databases, Python Flask APIs, React Vite frontends, and PHP websites. I need the VPS set up to support all of these, including Python Flask API with MySQL, React Vite frontend with Python Flask API, and PHP website with MySQL. Please deploy at least one complete pro",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 23 — منافسة متوسطة، العرض المميز بيفرق.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-31",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Set Up Hostinger VPS Hosting.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $10، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$10",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-teach-python-through-small-projects",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/teaching-lecturing/teach-python-through-small-projects",
-      "title": "Teach Python Through Small Projects",
-      "cat": "برمجة",
-      "budget": 17.0,
-      "budgetText": "$17",
-      "duration": "غير محدد",
-      "bids": 20,
-      "age": "6 days left",
-      "published": "2026-12-25",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I need 10 basic Python lessons delivered online via Zoom for a complete beginner with no coding experience. The lessons should introduce Python fundamentals in a clear, practical way and gradually help the learner build small projects such as a calculator or quiz. Please structure the sessions so the learner can understand the concepts, write simple code independently, and apply what they learn th",
-      "fit": 58,
-      "summary": "I need 10 basic Python lessons delivered online via Zoom for a complete beginner with no coding experience. The lessons should introduce Python fundamentals in a clear, practical way and gradually help the learner build small projects such as a calculator or quiz. Please structure the sessions so the learner can understand the concepts, write simple code independently, and apply what they learn th",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 20 — منافسة متوسطة، العرض المميز بيفرق.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2026-12-31",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Teach Python Through Small Projects.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $17، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$17",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -9105,395 +9892,6 @@
       "auto": true
     },
     {
-      "id": "mostaql-1300760",
-      "platform": "مستقل",
-      "url": "https://mostaql.com/project/1300760-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%84%D8%B9%D8%A8%D9%87-%D8%AD%D8%B1%D9%88%D8%A8-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84",
-      "title": "تطوير لعبه حروب استراتيجيه على الجوال",
-      "cat": "برمجة",
-      "budget": 250.0,
-      "budgetText": "$250 مبلغ ثابت",
-      "duration": "10 أيام",
-      "bids": 0,
-      "age": "منذ 11 دقيقة",
-      "published": "2026-12-24",
-      "type": "مبلغ ثابت",
-      "client": {
-        "name": "Oma A.",
-        "role": "",
-        "since": "16 يونيو 2026",
-        "hire": "50.00%",
-        "open": ""
-      },
-      "snippet": "تطوير لعبه حروب استراتيجيه على الجوال اريد مطور ممتاز يساعدني فيها",
-      "description": "تطوير لعبه حروب استراتيجيه على الجوال اريد مطور ممتاز يساعدني فيها",
-      "fit": 68,
-      "summary": "تطوير لعبه حروب استراتيجيه على الجوال اريد مطور ممتاز يساعدني فيها",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 0 — منافسة قليلة، دي فرصة تبعتها بسرعة.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2027-01-03",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: تطوير لعبه حروب استراتيجيه على الجوال.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $250 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$250 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "mostaql-1300753",
-      "platform": "مستقل",
-      "url": "https://mostaql.com/project/1300753-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%B4%D8%B9%D8%A7%D8%B1-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A-%D9%88%D9%85%D8%A8%D8%AA%D9%83%D8%B1-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A-liftna",
-      "title": "تصميم شعار احترافي ومبتكر لتطبيق رياضي LIFTNA",
-      "cat": "تصميم وصور",
-      "budget": 50.0,
-      "budgetText": "$50 مبلغ ثابت",
-      "duration": "3 أيام",
-      "bids": 24,
-      "age": "منذ 51 دقيقة",
-      "published": "2026-12-24",
-      "type": "مبلغ ثابت",
-      "client": {
-        "name": "محمد س.",
-        "role": "",
-        "since": "11 يوليو 2021",
-        "hire": "لم يحسب بعد",
-        "open": ""
-      },
-      "snippet": "نبحث عن مصمم مبدع لتصميم شعار لتطبيق LIFTNA، وهو تطبيق رياضي متخصص في تتبع التمارين ومتابعة التطور الرياضي ومشاركة الإنجازات مع الأصدقاء. نرغب بتصميم عصري وبسيط، يتميز بفكرة إبداعية وشخصية خاصة تعكس القوة والتطور وروح الفريق. المطلوب - تصميم شعار بأسلوب Modern Minimal. - إمكانية استخدام رمز الشعار كأيقونة للتطبيق. - مراعاة ظهور الشعار على الخلفيات الفاتحة والداكنة. - تسليم الشعار بصيغ PNG وSVG والملف المصدري. نترك للمصمم حرية اختيار الفكرة والألو...",
-      "description": "نبحث عن مصمم مبدع لتصميم شعار لتطبيق LIFTNA، وهو تطبيق رياضي متخصص في تتبع التمارين ومتابعة التطور الرياضي ومشاركة الإنجازات مع الأصدقاء. نرغب بتصميم عصري وبسيط، يتميز بفكرة إبداعية وشخصية خاصة تعكس القوة والتطور وروح الفريق. المطلوب - تصميم شعار بأسلوب Modern & Minimal. - إمكانية استخدام رمز الشعار كأيقونة للتطبيق. - مراعاة ظهور الشعار على الخلفيات الفاتحة والداكنة. - تسليم الشعار بصيغ PNG وSVG والملف المصدري. نترك للمصمم حرية اختيار الفكرة والألوان، مع تفضيل الابتعاد عن التصاميم الرياضية التقليدية والقوالب الجاهزة.",
-      "fit": 65,
-      "summary": "نبحث عن مصمم مبدع لتصميم شعار لتطبيق LIFTNA، وهو تطبيق رياضي متخصص في تتبع التمارين ومتابعة التطور الرياضي ومشاركة الإنجازات مع الأصدقاء. نرغب بتصميم عصري وبسيط، يتميز بفكرة إبداعية وشخصية خاصة تعكس القوة والتطور وروح الفريق. المطلوب - تصميم شعار بأسلوب Modern Minimal. - إمكانية استخدام رمز الشعار كأيقونة للتطبيق. - مراعاة ظهور الشعار على الخلفيات الفاتحة والداكنة. - تسليم الشعار بصيغ PNG وSVG…",
-      "fitWhy": [
-        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
-        "عدد العروض 24 — منافسة متوسطة، العرض المميز بيفرق.",
-        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
-        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
-        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
-        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
-        },
-        {
-          "t": "التسليم",
-          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
-        }
-      ],
-      "starter": [
-        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
-        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
-        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
-      ],
-      "deadline": "2026-12-27",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: تصميم شعار احترافي ومبتكر لتطبيق رياضي LIFTNA.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $50 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$50 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "mostaql-1300763",
-      "platform": "مستقل",
-      "url": "https://mostaql.com/project/1300763-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%87%D9%88%D9%8A%D8%A9-%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%B9%D9%84%D8%A7%D9%85%D8%A9-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B3%D9%84-%D9%88%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3",
-      "title": "تصميم هوية بصرية متكاملة لعلامة تجارية في قطاع المغاسل والعناية بالملابس",
-      "cat": "تصميم وصور",
-      "budget": 500.0,
-      "budgetText": "$500 مبلغ ثابت",
-      "duration": "5 أيام",
-      "bids": 32,
-      "age": "منذ 6 ساعات",
-      "published": "2026-12-24",
-      "type": "مبلغ ثابت",
-      "client": {
-        "name": "حسام خ.",
-        "role": "",
-        "since": "09 أكتوبر 2021",
-        "hire": "50.00%",
-        "open": ""
-      },
-      "snippet": "نبحث عن مصمم محترف ومتخصص في تصميم الهويات البصرية والهوية الرقمية (Brand Identity Digital Branding)، لتطوير هوية متكاملة لعلامة تجارية سعودية جديدة في قطاع غسيل الملابس والعناية بها، تقدم خدماتها من خلال تطبيق إلكتروني، وتستهدف الفئة العمرية من 18 إلى 35 عاما. نطمح إلى بناء هوية عصرية وشبابية ومبتكرة، بعيدة عن التصاميم التقليدية المتعارف عليها في قطاع المغاسل، وتعكس البساطة والنظافة وسهولة الاستخدام. نطاق العمل المطلوب: 1. الهوية البصرية (Visual...",
-      "description": "نبحث عن مصمم محترف ومتخصص في تصميم الهويات البصرية والهوية الرقمية (Brand Identity & Digital Branding)، لتطوير هوية متكاملة لعلامة تجارية سعودية جديدة في قطاع غسيل الملابس والعناية بها، تقدم خدماتها من خلال تطبيق إلكتروني، وتستهدف الفئة العمرية من 18 إلى 35 عامًا. نطمح إلى بناء هوية عصرية وشبابية ومبتكرة، بعيدة عن التصاميم التقليدية المتعارف عليها في قطاع المغاسل، وتعكس البساطة والنظافة وسهولة الاستخدام. نطاق العمل المطلوب: 1. الهوية البصرية (Visual Identity) * تصميم الشعار ونسخه المختلفة. * تحديد منظومة الألوان الأساسية والثانوية. * اختيار الخطوط العربية والإنجليزية. * تصميم العناصر البصرية والأنماط الخاصة بالعلامة التجارية. 2. الهوية الرقمية (Digital Branding) * تصميم أيقونة التطبيق (App Icon). * تصميم مجموعة أيقونات مخصصة لخدمات التطبيق (Custom Iconography). * تصميم الرسومات التوضيحية الخاصة بالعلامة التجارية (Brand Illustrations). * تطوير لغة بصرية متناسقة يمكن لفريق تصميم واجهات التطبيق UI/UX البناء عليها. 3. التغليف والمطبوعات (Packaging & Print) * تصميم أكياس استلام الملابس. * تصميم أكياس وأغلفة تسليم الملابس النظيفة. * تصميم البطاقات والملصقات. * تصميم علاقات وأغلفة الملابس. * تصميم الهوية على سيارات التوصيل والزي الموحد. 4. الهوية التسويقية (Marketing Identity) * تصميم نما",
-      "fit": 65,
-      "summary": "نبحث عن مصمم محترف ومتخصص في تصميم الهويات البصرية والهوية الرقمية (Brand Identity Digital Branding)، لتطوير هوية متكاملة لعلامة تجارية سعودية جديدة في قطاع غسيل الملابس والعناية بها، تقدم خدماتها من خلال تطبيق إلكتروني، وتستهدف الفئة العمرية من 18 إلى 35 عاما. نطمح إلى بناء هوية عصرية وشبابية ومبتكرة، بعيدة عن التصاميم التقليدية المتعارف عليها في قطاع المغاسل، وتعكس البساطة والنظافة وسهولة…",
-      "fitWhy": [
-        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
-        "عدد العروض 32 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
-        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
-        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
-        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
-        },
-        {
-          "t": "التسليم",
-          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
-        }
-      ],
-      "starter": [
-        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
-        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
-        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
-      ],
-      "deadline": "2026-12-29",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: تصميم هوية بصرية متكاملة لعلامة تجارية في قطاع المغاسل والعناية بالملابس.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $500 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$500 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "mostaql-1300143",
-      "platform": "مستقل",
-      "url": "https://mostaql.com/project/1300143-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%B1%D8%B3%D9%85-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%B9%D8%A7%D9%85%D9%88%D8%AF-%D8%A5%D9%86%D8%A7%D8%B1%D8%A9",
-      "title": "تعديلات على رسم تصميم عامود إنارة",
-      "cat": "تصميم وصور",
-      "budget": 50.0,
-      "budgetText": "$50 مبلغ ثابت",
-      "duration": "3 أيام",
-      "bids": 12,
-      "age": "منذ 8 ساعات",
-      "published": "2026-12-24",
-      "type": "مبلغ ثابت",
-      "client": {
-        "name": "Alradi A.",
-        "role": "",
-        "since": "14 يونيو 2022",
-        "hire": "70.37%",
-        "open": ""
-      },
-      "snippet": "تعديلات على مشروع رسم تصميم عامود الانارة السابق",
-      "description": "تعديلات على مشروع رسم تصميم عامود الانارة السابق",
-      "fit": 65,
-      "summary": "تعديلات على مشروع رسم تصميم عامود الانارة السابق",
-      "fitWhy": [
-        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
-        "عدد العروض 12 — منافسة متوسطة، العرض المميز بيفرق.",
-        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
-        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
-        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
-        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
-        },
-        {
-          "t": "التسليم",
-          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
-        }
-      ],
-      "starter": [
-        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
-        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
-        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
-      ],
-      "deadline": "2026-12-27",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: تعديلات على رسم تصميم عامود إنارة.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $50 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$50 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "mostaql-1300643",
-      "platform": "مستقل",
-      "url": "https://mostaql.com/project/1300643-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%87%D9%88%D9%8A%D8%A9-%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9",
-      "title": "تصميم هوية بصرية",
-      "cat": "تصميم وصور",
-      "budget": 100.0,
-      "budgetText": "$100 مبلغ ثابت",
-      "duration": "6 أيام",
-      "bids": 18,
-      "age": "منذ ساعة",
-      "published": "2026-12-24",
-      "type": "مبلغ ثابت",
-      "client": {
-        "name": "يوسف ا.",
-        "role": "",
-        "since": "23 ديسمبر 2026",
-        "hire": "لم يحسب بعد",
-        "open": ""
-      },
-      "snippet": "الكتابة السلام عليكم، أرغب في تصميم وتنفيذ هوية بصرية متكاملة لشركة جديدة، بحيث تكون الهوية احترافية وعصرية وتعكس شخصية شركة تجارية مؤسسية ذات طابع قوي وموثوق، مع مراعاة أن تكون قابلة للتوسع مستقبلا مع نمو أنشطة الشركة. أحتاج إلى تصميم وتطبيق الهوية البصرية على العناصر التالية: أولا: الهوية الأساسية - تصميم الشعار الرئيسي والرمز المختصر. - الشعار باللغة العربية والإنجليزية. - تحديد الألوان الرئيسية والثانوية وأكوادها. - اختيار الخطوط العربية والإ...",
-      "description": "",
-      "fit": 62,
-      "summary": "الكتابة السلام عليكم، أرغب في تصميم وتنفيذ هوية بصرية متكاملة لشركة جديدة، بحيث تكون الهوية احترافية وعصرية وتعكس شخصية شركة تجارية مؤسسية ذات طابع قوي وموثوق، مع مراعاة أن تكون قابلة للتوسع مستقبلا مع نمو أنشطة الشركة. أحتاج إلى تصميم وتطبيق الهوية البصرية على العناصر التالية: أولا: الهوية الأساسية - تصميم الشعار الرئيسي والرمز المختصر. - الشعار باللغة العربية والإنجليزية. - تحديد الألوان…",
-      "fitWhy": [
-        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
-        "عدد العروض 18 — منافسة متوسطة، العرض المميز بيفرق.",
-        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
-        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
-        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
-        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
-        },
-        {
-          "t": "التسليم",
-          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
-        }
-      ],
-      "starter": [
-        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
-        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
-        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
-      ],
-      "deadline": "2026-12-30",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: تصميم هوية بصرية.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة $100 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$100 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
       "id": "khamsat-612740",
       "platform": "خمسات",
       "url": "https://khamsat.com/requests/612740-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%B4%D8%B9%D8%A7%D8%B1",
@@ -9964,397 +10362,6 @@
       "auto": true
     },
     {
-      "id": "khamsat-612739",
-      "platform": "خمسات",
-      "url": "https://khamsat.com/requests/612739-%D9%85%D9%87%D9%85%D8%A9-%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9-%D9%84%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D9%86-%D8%AD%D9%88%D8%A7%D9%84%D9%8A-1900-%D9%85%D9%88%D9%82%D8%B9",
-      "title": "مهمة بسيطة لجمع البيانات من حوالي 1900 موقع",
-      "cat": "برمجة",
-      "budget": null,
-      "budgetText": "غير معلن",
-      "duration": "غير محدد",
-      "bids": null,
-      "age": "منذ ساعة",
-      "published": "2026-12-24",
-      "type": "غير محدد",
-      "client": {
-        "name": "Mustapha E",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "",
-      "fit": 55,
-      "summary": "مهمة بسيطة لجمع البيانات من حوالي 1900 موقع",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: مهمة بسيطة لجمع البيانات من حوالي 1900 موقع.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "غير معلن",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "khamsat-612746",
-      "platform": "خمسات",
-      "url": "https://khamsat.com/requests/612746-%D8%A7%D8%A8%D8%BA%D9%89-%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D9%85%D9%84%D9%81-%D8%AF%D8%B1%D8%A7%D8%B3%D8%AA%D9%8A-%D8%A7%D9%84%D8%AE%D8%B7-%D9%88%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D9%85%D9%84%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9-%D9%88%D8%A7%D9%8A%D8%B6%D8%A7-%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D8%A7%D9%84%D9%81%D9%82%D8%B1%D8%A7%D8%AA-%D8%A8%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9",
-      "title": "ابغى تنسيق ملف دراستي الخط والأخطاء الإملائية البسيطة وايضا تنسيق الفقرات بطريقة مناسبة",
-      "cat": "برمجة",
-      "budget": null,
-      "budgetText": "غير معلن",
-      "duration": "غير محدد",
-      "bids": null,
-      "age": "منذ 17 ساعة",
-      "published": "2026-12-24",
-      "type": "غير محدد",
-      "client": {
-        "name": "عبدالله ا",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "",
-      "fit": 55,
-      "summary": "ابغى تنسيق ملف دراستي الخط والأخطاء الإملائية البسيطة وايضا تنسيق الفقرات بطريقة مناسبة",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: ابغى تنسيق ملف دراستي الخط والأخطاء الإملائية البسيطة وايضا تنسيق الفقرات بطريقة مناسبة.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "غير معلن",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "khamsat-612727",
-      "platform": "خمسات",
-      "url": "https://khamsat.com/requests/612727-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D9%8A%D9%86",
-      "title": "مطلوب متابعين",
-      "cat": "برمجة",
-      "budget": null,
-      "budgetText": "غير معلن",
-      "duration": "غير محدد",
-      "bids": null,
-      "age": "منذ ساعة",
-      "published": "2026-12-24",
-      "type": "غير محدد",
-      "client": {
-        "name": "Mohammed A",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "",
-      "fit": 50,
-      "summary": "مطلوب متابعين",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: مطلوب متابعين.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "غير معلن",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "khamsat-612731",
-      "platform": "خمسات",
-      "url": "https://khamsat.com/requests/612731-%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AD%D9%8A-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9",
-      "title": "الناصرية حي الثورة",
-      "cat": "برمجة",
-      "budget": null,
-      "budgetText": "غير معلن",
-      "duration": "غير محدد",
-      "bids": null,
-      "age": "منذ ساعتين",
-      "published": "2026-12-24",
-      "type": "غير محدد",
-      "client": {
-        "name": "ماجد ش",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "",
-      "fit": 50,
-      "summary": "الناصرية حي الثورة",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: الناصرية حي الثورة.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "غير معلن",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "khamsat-612736",
-      "platform": "خمسات",
-      "url": "https://khamsat.com/requests/612736-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-10-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8-%D9%85%D8%B3%D8%AA%D9%82%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A2%D9%8A%D9%81%D9%88%D9%86-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%B4%D8%B9%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B1%D8%AF",
-      "title": "تشغيل 10 حسابات واتساب مستقلة على الآيفون مع الإشعارات والرد.",
-      "cat": "تصميم وصور",
-      "budget": null,
-      "budgetText": "غير معلن",
-      "duration": "غير محدد",
-      "bids": null,
-      "age": "منذ 3 ساعات",
-      "published": "2026-12-24",
-      "type": "غير محدد",
-      "client": {
-        "name": "الجوهره م",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "",
-      "fit": 50,
-      "summary": "تشغيل 10 حسابات واتساب مستقلة على الآيفون مع الإشعارات والرد.",
-      "fitWhy": [
-        "شغل تصميم/صور، وده مجال مهارتك الأساسي.",
-        "المنصة مش بتوري عدد العروض، فاعتبر المنافسة مجهولة وسعّر بتحفظ.",
-        "لو معاك نموذج قريب من المطلوب، ارفقه في العرض؛ الصورة بتفرق أكتر من الكلام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وكام قطعة/تصميم؟",
-        "عندك هوية بصرية (ألوان، خطوط، لوجو) ولا أصمم من الصفر؟",
-        "المحتوى النصي والصور جاهزين ولا محتاج تجهيز؟",
-        "الملفات النهائية بأي صيغة، وهل محتاج ملف قابل للتعديل؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل عن العدد والهوية، وجهّز نموذج واحد سريع ترفقه في العرض."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "تثبيت الاتجاه: ألوان، خطوط، وقالب موحد."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ التصاميم على القالب، ونسخة عربي/إنجليزي لو مطلوب."
-        },
-        {
-          "t": "التسليم",
-          "d": "تصدير الملفات بالصيغ المطلوبة + دليل صغير للاستخدام."
-        }
-      ],
-      "starter": [
-        "جهّز قالب تصميم موحد قبل ما تبدأ (مقاس 1080×1080 أو حسب الطلب).",
-        "استخدم خطين بس، ولوحة ٣ ألوان — ده اللي بيخلي الشغل يبان احترافي.",
-        "احفظ نسخة من كل تصميم باسمو ورقمه عشان التسليم يبقى منظم."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: تشغيل 10 حسابات واتساب مستقلة على الآيفون مع الإشعارات والرد..\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وكام قطعة/تصميم؟\n\nالميزانية المعلنة غير معلن، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "غير معلن",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
       "id": "kafiil-26974",
       "platform": "كاف",
       "url": "https://kafiil.com/project/26974-%D8%A3%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%B4%D8%AE%D8%B5-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-ai",
@@ -10753,7 +10760,7 @@
   ],
   "last_run": {
     "found": 279,
-    "added": 4,
+    "added": 20,
     "skipped": 23,
     "counts": {
       "mostaql": 69,
@@ -10764,9 +10771,9 @@
     },
     "kept": {
       "Freelancer": 30,
+      "PeoplePerHour": 20,
       "خمسات": 40,
       "مستقل": 40,
-      "PeoplePerHour": 20,
       "كاف": 6
     },
     "errors": [],
