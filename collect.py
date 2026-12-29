@@ -564,7 +564,7 @@ def main():
             prep(j)
     known = {j["id"] for j in jobs}
 
-    found, errors, counts = [], [], {}
+    found, errors, counts, blocked = [], [], {}, []
     for name, url in SOURCES:
         try:
             html = fetch(url)
@@ -578,6 +578,11 @@ def main():
                 items = parse_freelancer(html)
             else:
                 items = parse_pph(html)
+            tm_title = re.search(r"<title>([^<]*)</title>", html)
+            page_title = tm_title.group(1) if tm_title else ""
+            if not items and ("تسجيل الدخول" in page_title or "Sign in" in page_title):
+                blocked.append(name)
+                print("  %-8s محجوب بتسجيل دخول" % name, file=sys.stderr)
             found.extend(items)
             counts[name] = counts.get(name, 0) + len(items)
             print("  %-8s %-55s %d عنصر" % (name, url.split("//")[1], len(items)))
@@ -702,7 +707,7 @@ def main():
     db["jobs"] = kept
     db["updated"] = datetime.datetime.now().astimezone().replace(microsecond=0).isoformat()
     db["last_run"] = {"found": len(found), "added": added, "skipped": skipped,
-                      "counts": counts, "kept": per, "errors": errors,
+                      "counts": counts, "kept": per, "errors": errors, "blocked": blocked,
                       "zero": [k for k in ("mostaql", "khamsat", "kafiil", "freelancer", "pph")
                                if counts.get(k, 0) == 0]}
 
