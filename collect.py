@@ -18,19 +18,20 @@ import json, os, re, sys, time, datetime, urllib.request, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "jobs.json")
 
+# السريع الأول: لو مستقل أو كاف بيعطلوا، الباقي يكون خلص
 SOURCES = [
-    ("mostaql", "https://mostaql.com/projects/development"),
-    ("mostaql", "https://mostaql.com/projects/design"),
-    ("mostaql", "https://mostaql.com/projects/ai-machine-learning"),
-    ("khamsat", "https://khamsat.com/requests"),
-    ("kafiil", "https://kafiil.com/projects"),
-    ("kafiil", "https://kafiil.com/projects?page=2"),
-    ("kafiil", "https://kafiil.com/projects?page=3"),
     ("freelancer", "https://www.freelancer.com/jobs/python/"),
     ("freelancer", "https://www.freelancer.com/jobs/graphic-design/"),
     ("freelancer", "https://www.freelancer.com/jobs/website-design/"),
     ("pph", "https://www.peopleperhour.com/freelance-jobs/technology-programming"),
     ("pph", "https://www.peopleperhour.com/freelance-jobs/design"),
+    ("mostaql", "https://mostaql.com/projects/development"),
+    ("mostaql", "https://mostaql.com/projects/design"),
+    ("mostaql", "https://mostaql.com/projects/ai-machine-learning"),
+    ("kafiil", "https://kafiil.com/projects"),
+    ("kafiil", "https://kafiil.com/projects?page=2"),
+    ("kafiil", "https://kafiil.com/projects?page=3"),
+    ("khamsat", "https://khamsat.com/requests"),
 ]
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -59,7 +60,11 @@ PLATFORM_CAP = {"مستقل": 40, "خمسات": 40, "كاف": 30, "Freelancer": 
 MAX_AGE_DAYS = 14
 
 
-def fetch(url, timeout=40, retries=2):
+class WAFChallenge(Exception):
+    pass
+
+
+def fetch(url, timeout=20, retries=1):
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
         "Accept-Language": "ar,en;q=0.8",
@@ -70,7 +75,12 @@ def fetch(url, timeout=40, retries=2):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 raw = r.read()
+                # تحدي WAF: 202 وbody فاضي — مفيش فايدة من إعادة المحاولة
+                if getattr(r, "status", 200) == 202 and not raw:
+                    raise WAFChallenge("WAF challenge (202, empty body)")
             break
+        except WAFChallenge:
+            raise
         except Exception as e:
             last = e
             if attempt < retries:
@@ -565,9 +575,13 @@ def main():
     known = {j["id"] for j in jobs}
 
     found, errors, counts, blocked = [], [], {}, []
+    crawl_start = time.time()
     for name, url in SOURCES:
+        if time.time() - crawl_start > 80:
+            errors.append("تخطي %s: انتهت ميزانية وقت القراءة" % url)
+            continue
         try:
-            html = fetch(url)
+            html = fetch(url, timeout=10 if name == "kafiil" else 20)
             if name == "mostaql":
                 items = parse_mostaql(html)
             elif name == "khamsat":
