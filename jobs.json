@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T16:56:25+02:00",
+  "updated": "2027-01-02T18:10:49+00:00",
   "sources": [
     "مستقل",
     "خمسات",
@@ -74,6 +74,85 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: إعداد فانل على منصة Gohighlevel.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $250 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$250 مبلغ ثابت",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "pph-4536148",
+      "platform": "PeoplePerHour",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/entry-level-to-junior-software-developer-uk-us-canada-on-4536148",
+      "title": "Entry-Level to Junior Software Developer (UK, US & Canada Only)",
+      "cat": "برمجة",
+      "budget": 253.0,
+      "budgetText": "$253",
+      "duration": "غير محدد",
+      "bids": 10,
+      "age": "a day ago",
+      "published": "2027-01-02",
+      "type": "غير محدد",
+      "client": {
+        "name": "by Luis R",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "JOB SUMMARY I am looking for a motivated junior software developer to work with me on web and software development projects. The ideal candidate has a good foundation in JavaScript, basic development experience, and a willingness to learn and grow. RESPONSIBILITIES - Develop and maintain web applications. - Write clean and maintainable code. - Integrate APIs and work with databases. - Troubleshoot",
+      "fit": 68,
+      "summary": "JOB SUMMARY I am looking for a motivated junior software developer to work with me on web and software development projects. The ideal candidate has a good foundation in JavaScript, basic development experience, and a willingness to learn and grow. RESPONSIBILITIES - Develop and maintain web applications. - Write clean and maintainable code. - Integrate APIs and work with databases. - Troubleshoot",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 10 — منافسة قليلة، دي فرصة تبعتها بسرعة.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Entry-Level to Junior Software Developer (UK, US & Canada Only).\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $253، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$253",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -232,6 +311,85 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: تصميم واجهات وتجربة مستخدم (UI/UX) لتطبيق جوال يربط العملاء بمقدمي الخدمات.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $1000 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$1000 مبلغ ثابت",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
+      "id": "pph-4536138",
+      "platform": "PeoplePerHour",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/databases/data-engineering-and-dev-ops-project-4536138",
+      "title": "Data Engineering and Dev Ops Project",
+      "cat": "برمجة",
+      "budget": 534.0,
+      "budgetText": "$534",
+      "duration": "غير محدد",
+      "bids": 57,
+      "age": "3 days ago",
+      "published": "2027-01-02",
+      "type": "غير محدد",
+      "client": {
+        "name": "by Alistair M",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "We’re seeking an experienced Data Engineer and DevOps specialist to carry out a data centre hygiene project this week. The work will focus on reviewing the current environment, identifying data quality, infrastructure, and operational issues, and implementing agreed improvements to strengthen reliability, security, and efficiency. Applicants should have relevant hands-on experience, a methodical a",
+      "fit": 65,
+      "summary": "We’re seeking an experienced Data Engineer and DevOps specialist to carry out a data centre hygiene project this week. The work will focus on reviewing the current environment, identifying data quality, infrastructure, and operational issues, and implementing agreed improvements to strengthen reliability, security, and efficiency. Applicants should have relevant hands-on experience, a methodical a",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 57 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Data Engineering and Dev Ops Project.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $534، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$534",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -2377,6 +2535,86 @@
       "auto": true
     },
     {
+      "id": "freelancer-china-dominican-republic-logistics",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/logistics-shipping/china-dominican-republic-logistics",
+      "title": "China&ndash;Dominican Republic Logistics Coordinator",
+      "cat": "برمجة",
+      "budget": 18.0,
+      "budgetText": "$18",
+      "duration": "غير محدد",
+      "bids": 29,
+      "age": "6 days left",
+      "published": "2027-01-02",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "International Logistics Coordinator &ndash; China to Dominican Republic We are looking for a proactive, organized, and results-driven freelance logistics specialist to coordinate international shipments from manufacturers in China to the Dominican Republic. Responsibilities: - Coordinate cargo pickups directly from multiple factories and suppliers across China. - Organize inland transportation, wa",
+      "fit": 50,
+      "summary": "International Logistics Coordinator &ndash; China to Dominican Republic We are looking for a proactive, organized, and results-driven freelance logistics specialist to coordinate international shipments from manufacturers in China to the Dominican Republic. Responsibilities: - Coordinate cargo pickups directly from multiple factories and suppliers across China. - Organize inland transportation, wa",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 29 — منافسة متوسطة، العرض المميز بيفرق.",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2027-01-08",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: China&ndash;Dominican Republic Logistics Coordinator.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $18، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$18",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "freelancer-medicare-diagnostic-centre-management",
       "platform": "Freelancer",
       "url": "https://www.freelancer.com/projects/mongodb/medicare-diagnostic-centre-management",
@@ -3892,6 +4130,86 @@
       "auto": true
     },
     {
+      "id": "freelancer-improve-small-business-automations",
+      "platform": "Freelancer",
+      "url": "https://www.freelancer.com/projects/ai-automation/improve-small-business-automations",
+      "title": "Improve Small Business AI Automations",
+      "cat": "برمجة",
+      "budget": 29.0,
+      "budgetText": "$29",
+      "duration": "غير محدد",
+      "bids": 120,
+      "age": "6 days left",
+      "published": "2027-01-02",
+      "type": "غير محدد",
+      "client": {
+        "name": "غير معروف",
+        "role": "",
+        "since": "",
+        "hire": "",
+        "open": ""
+      },
+      "snippet": "I already have an existing AI automation system designed to help small businesses automate their daily operations and reduce manual work. I am looking for an experienced AI automation developer to review my existing system and update it with the latest AI tools, features, and technologies. Scope of work: 1. Review my existing AI automation system and identify improvement opportunities. 2. Update e",
+      "fit": 39,
+      "summary": "I already have an existing AI automation system designed to help small businesses automate their daily operations and reduce manual work. I am looking for an experienced AI automation developer to review my existing system and update it with the latest AI tools, features, and technologies. Scope of work: 1. Review my existing AI automation system and identify improvement opportunities. 2. Update e",
+      "fitWhy": [
+        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
+        "عدد العروض 120 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
+        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
+      ],
+      "questions": [
+        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
+        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
+        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
+        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
+      ],
+      "plan": [
+        {
+          "t": "قبل العرض",
+          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
+        },
+        {
+          "t": "اليوم ١",
+          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
+        },
+        {
+          "t": "اليوم ٢-٣",
+          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
+        },
+        {
+          "t": "اليوم ٤",
+          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
+        },
+        {
+          "t": "التسليم",
+          "d": "تسليم الكود + جولة تعديلات واحدة."
+        }
+      ],
+      "starter": [
+        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
+        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
+        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
+      ],
+      "deadline": "2027-01-08",
+      "proposal": "السلام عليكم،\n\nقرأت طلبك: Improve Small Business AI Automations.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $29، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
+      "price": {
+        "suggest": "$29",
+        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
+        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
+      },
+      "terms": [
+        "الدفع كله جوه المنصة.",
+        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
+        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
+      ],
+      "next": [
+        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
+        "ابعت أسئلة التوضيح في أول رسالة.",
+        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
+      ],
+      "auto": true
+    },
+    {
       "id": "freelancer-custom-optical-lens-erp-portal",
       "platform": "Freelancer",
       "url": "https://www.freelancer.com/projects/erp/custom-optical-lens-erp-portal",
@@ -3956,164 +4274,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: Custom Optical Lens ERP & B2B Portal.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $323، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$323",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "pph-4535960",
-      "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/web-design-4535960",
-      "title": "Web design",
-      "cat": "برمجة",
-      "budget": 5.0,
-      "budgetText": "$5",
-      "duration": "غير محدد",
-      "bids": 132,
-      "age": "4 days ago",
-      "published": "2027-01-02",
-      "type": "غير محدد",
-      "client": {
-        "name": "by Stephan V",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "I’m seeking an experienced web designer and developer to create a polished, user-friendly car rental portal with a complete back-end system. The website should make it easy for customers to browse available vehicles, view rental details, check availability, and manage bookings. The back end should support vehicle listings, reservations, pricing, customer records, and administrative controls. The d",
-      "fit": 38,
-      "summary": "I’m seeking an experienced web designer and developer to create a polished, user-friendly car rental portal with a complete back-end system. The website should make it easy for customers to browse available vehicles, view rental details, check availability, and manage bookings. The back end should support vehicle listings, reservations, pricing, customer records, and administrative controls. The d",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 132 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Web design.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $5، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$5",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "pph-4535884",
-      "platform": "PeoplePerHour",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development/club-app-for-android-and-ios-4535884",
-      "title": "Club app for Android and iOS",
-      "cat": "برمجة",
-      "budget": 1.2,
-      "budgetText": "$1.2",
-      "duration": "غير محدد",
-      "bids": 76,
-      "age": "5 days ago",
-      "published": "2027-01-02",
-      "type": "غير محدد",
-      "client": {
-        "name": "by Sertan O",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "# SDVCC – Android & iOS Mobile App Development ## Project Overview We are looking for an experienced developer to design and build a bespoke mobile application for the Shefford & District Vermin Control Club (SDVCC), an established UK shooting and pest-control club with approximately 100 members and multiple farm permissions. We require an easy-to-use, secure application for both Android and Apple",
-      "fit": 38,
-      "summary": "# SDVCC – Android & iOS Mobile App Development ## Project Overview We are looking for an experienced developer to design and build a bespoke mobile application for the Shefford & District Vermin Control Club (SDVCC), an established UK shooting and pest-control club with approximately 100 members and multiple farm permissions. We require an easy-to-use, secure application for both Android and Apple",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 76 — منافسة عالية، ابعت بس لو معاك حاجة تفرق (نموذج شغل قريب من المطلوب أو خطة واضحة).",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Club app for Android and iOS.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $1.2، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$1.2",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -5309,166 +5469,6 @@
       "proposal": "السلام عليكم،\n\nقرأت طلبك: برمجة تطبيق أذكار المنير لأندرويد وآيفون.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $100 مبلغ ثابت، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
       "price": {
         "suggest": "$100 مبلغ ثابت",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-smart-price-tracker-deals-app",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/flutter/smart-price-tracker-deals-app",
-      "title": "Smart Price Tracker & Deals App",
-      "cat": "برمجة",
-      "budget": 41.0,
-      "budgetText": "$41",
-      "duration": "غير محدد",
-      "bids": 18,
-      "age": "6 days left",
-      "published": "2027-01-01",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "PROJECT: Budget-Friendly Smart Price Tracker & Deals App (Android + iOS) 1. Goal Build a clean, fast, production-ready mobile app (Flutter for Android & iOS) that tracks product prices across major Indian shopping platforms: - Amazon India () - Flipkart () - Myntra () - Nykaa () (Architecture must be modular so new stores like Ajio/Meesho can be added later.) 2. Core User Flow 1. User copies a pro",
-      "fit": 59,
-      "summary": "PROJECT: Budget-Friendly Smart Price Tracker & Deals App (Android + iOS) 1. Goal Build a clean, fast, production-ready mobile app (Flutter for Android & iOS) that tracks product prices across major Indian shopping platforms: - Amazon India () - Flipkart () - Myntra () - Nykaa () (Architecture must be modular so new stores like Ajio/Meesho can be added later.) 2. Core User Flow 1. User copies a pro",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 18 — منافسة متوسطة، العرض المميز بيفرق.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2027-01-07",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: Smart Price Tracker & Deals App.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $41، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$41",
-        "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
-        "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
-      },
-      "terms": [
-        "الدفع كله جوه المنصة.",
-        "اتفق كتابةً على جولة تعديلات واحدة بعد التسليم.",
-        "حدد في العرض اللي مش داخل في النطاق، مش اللي داخل بس."
-      ],
-      "next": [
-        "افتح صفحة المشروع واقرأ التفاصيل والعروض.",
-        "ابعت أسئلة التوضيح في أول رسالة.",
-        "راجع مسودة العرض، عدّلها بأسلوبك، وابعت من حسابك."
-      ],
-      "auto": true
-    },
-    {
-      "id": "freelancer-development-team-looking-for-business",
-      "platform": "Freelancer",
-      "url": "https://www.freelancer.com/projects/business-development/development-team-looking-for-business",
-      "title": "IT Development Team Looking for Business Partners &ndash; Earn 40% Commission on Every Project**",
-      "cat": "برمجة",
-      "budget": 8.0,
-      "budgetText": "$8",
-      "duration": "غير محدد",
-      "bids": 6,
-      "age": "6 days left",
-      "published": "2027-01-01",
-      "type": "غير محدد",
-      "client": {
-        "name": "غير معروف",
-        "role": "",
-        "since": "",
-        "hire": "",
-        "open": ""
-      },
-      "snippet": "We are an experienced IT development team looking to collaborate with freelancers, business development professionals, marketing agencies, and individuals who can bring us IT projects and clients. We handle the complete technical development and project delivery, while you focus on finding clients and bringing business opportunities. **Our IT Services Include:** - Website Design & Development - Wo",
-      "fit": 58,
-      "summary": "We are an experienced IT development team looking to collaborate with freelancers, business development professionals, marketing agencies, and individuals who can bring us IT projects and clients. We handle the complete technical development and project delivery, while you focus on finding clients and bringing business opportunities. **Our IT Services Include:** - Website Design & Development - Wo",
-      "fitWhy": [
-        "مشروع برمجة، وممكن تبدأ بنسخة صغيرة سريعة توريها للعميل بدري.",
-        "عدد العروض 6 — منافسة قليلة، دي فرصة تبعتها بسرعة.",
-        "العرض اللي فيه سؤال ذكي واحد أفضل من عرض طويل كلامه عام."
-      ],
-      "questions": [
-        "المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟",
-        "التقنيات المستخدمة إيه، وفيه كود موجود أقدر أراجعه؟",
-        "مين هيستضيف المشروع، ومين هيدفع اشتراكات أي خدمات مطلوبة؟",
-        "الموعد النهائي إمتى، وإيه اللي يعتبر «تم التسليم»؟"
-      ],
-      "plan": [
-        {
-          "t": "قبل العرض",
-          "d": "اسأل الأسئلة الأربعة، ولو فيه كود موجود اطلبه قبل ما تسعّر."
-        },
-        {
-          "t": "اليوم ١",
-          "d": "هيكل المشروع وأول شاشة شغالة (Prototype) توريها للعميل."
-        },
-        {
-          "t": "اليوم ٢-٣",
-          "d": "تنفيذ المطلوب الأساسي، واختبار على موبايل."
-        },
-        {
-          "t": "اليوم ٤",
-          "d": "تلميع + ملف README يشرح التشغيل والتعديل."
-        },
-        {
-          "t": "التسليم",
-          "d": "تسليم الكود + جولة تعديلات واحدة."
-        }
-      ],
-      "starter": [
-        "ابدأ بأصغر نسخة شغالة (MVP) بدل ما تبني كل حاجة مرة واحدة.",
-        "خد نسخة احتياطية من أي كود موجود قبل التعديل.",
-        "أي مفاتيح API في متغيرات بيئة، مش في الكود."
-      ],
-      "deadline": "2027-01-07",
-      "proposal": "السلام عليكم،\n\nقرأت طلبك: IT Development Team Looking for Business Partners &ndash; Earn 40% Commission on Every Project**.\n\nخطتي:\n1) أبدأ بتوضيح سريع للنطاق عشان نتفق على اللي هيتسلم بالظبط.\n2) أنفّذ نسخة أولى سريعة تشوفها وتقول رأيك قبل ما أكمل.\n3) تسليم نهائي مع شرح، وجولة تعديلات واحدة.\n\nمحتاج أعرف: المطلوب بالظبط إيه، وإيه أهم حاجة لازم تشتغل أول؟\n\nالميزانية المعلنة $8، وأقدر ألتزم بخطة واضحة من يوم الاتفاق.\n\nتحياتي",
-      "price": {
-        "suggest": "$8",
         "why": "السعر المعلن في الطلب. لو النطاق طلع أكبر، قسّمه لمراحل بسعر لكل مرحلة.",
         "floor": "احسب ساعاتك قبل ما تنزل عن السعر — الشغل الرخيص بيستهلك وقتك."
       },
@@ -11167,13 +11167,13 @@
     }
   ],
   "last_run": {
-    "found": 254,
-    "added": 20,
-    "skipped": 27,
+    "found": 182,
+    "added": 4,
+    "skipped": 2,
     "counts": {
-      "freelancer": 142,
+      "freelancer": 138,
       "pph": 40,
-      "mostaql": 68,
+      "mostaql": 0,
       "kafiil": 4,
       "khamsat": 0
     },
@@ -11185,10 +11185,9 @@
       "خمسات": 40
     },
     "errors": [],
-    "blocked": [
-      "khamsat"
-    ],
+    "blocked": [],
     "zero": [
+      "mostaql",
       "khamsat"
     ]
   }
